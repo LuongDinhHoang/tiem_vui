@@ -1,0 +1,207 @@
+{
+  "puzzles": [
+    {
+      "id": "t3e001",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tighten_loose_screw",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Tay nắm cửa tủ nhà tôi bị lỏng con ốc, cho tôi món để tháo con ốc ra siết lại nhé.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "day_thun"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít đúng là dụng cụ vặn lỏng hoặc siết chặt ốc vít, tháo con ốc ra siết lại được ngay.",
+      "wrongExplanations": {
+        "bua_nho": "Búa dùng để đóng và gỡ đinh, không dùng cho ốc vít.",
+        "dao_roc_giay": "Dao rọc giấy chỉ cắt vật liệu mỏng, không dùng để vặn ốc.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán cố định hai bề mặt, không tháo và siết được con ốc như khách cần.",
+        "keo_dan_giay": "Keo dán giấy chỉ dán vật nhẹ, không siết được con ốc lỏng.",
+        "day_thun": "Dây thun buộc chặt đồ lại với nhau, không tác động được vào con ốc."
+      }
+    },
+    {
+      "id": "t3e002",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hammer_loose_nail",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Cái khung ảnh treo tường bị tuột một cái đinh, tôi cần món đóng cái đinh ấy lại cho chắc.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "day_thun"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "Búa nhỏ đúng là dụng cụ đóng và gỡ đinh, đóng lại cái đinh khung ảnh rất vừa tầm.",
+      "wrongExplanations": {
+        "tua_vit": "Tua vít chỉ vặn ốc, không đóng được đinh.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không đóng được đinh.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán hai bề mặt vào nhau, không đóng được cái đinh như khách yêu cầu.",
+        "keo_dan_giay": "Keo dán giấy chỉ chịu vật nhẹ, không thay được việc đóng đinh.",
+        "day_thun": "Dây thun buộc và cột đồ, không đóng được đinh vào tường."
+      }
+    },
+    {
+      "id": "t3e003",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_without_battery",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Khu nhà tôi vừa mất điện, mà pin trong nhà thì hết sạch. Có món nào sáng lên được mà không cần pin hay điện không?",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "hop_quet",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "nen",
+      "explanation": "Nến cháy sáng khi mất điện mà không cần pin hay điện, đúng điều kiện khách hỏi.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin soi sáng tốt nhưng cần pin để hoạt động, mà nhà khách hết sạch pin rồi.",
+        "den_doi_dau": "Đèn đội đầu cũng cần pin mới sáng được.",
+        "pin_tieu": "Pin tiểu là nguồn điện cho thiết bị, bản thân nó không tự phát sáng.",
+        "hop_quet": "Hộp quẹt tạo lửa nhỏ để đốt vật cháy, không tự phát sáng.",
+        "binh_xit_da_nang": "Bình xịt đa năng phun dung dịch làm sạch, không phát sáng được."
+      }
+    },
+    {
+      "id": "t3e004",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "ignite_campfire_outdoors",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Cuối tuần nhóm tôi đi cắm trại, nghe nói chỗ đó gió lắm. Cho tôi món nhỏ gọn bỏ túi để nhóm bếp lửa trại.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "binh_nuoc",
+        "dao_roc_giay",
+        "bua_nho"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "Hộp quẹt tạo lửa để nhóm bếp cắm trại, rất nhỏ gọn bỏ túi được, đúng ý khách.",
+      "wrongExplanations": {
+        "nen": "Nến thắp sáng khi đứng yên và sợ gió, không phải món nhóm bếp lửa trại ngoài trời.",
+        "den_pin": "Đèn pin soi sáng một hướng, không tạo lửa để nhóm bếp.",
+        "binh_nuoc": "Bình nước đựng nước uống, không nhóm được lửa.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không tạo ra lửa.",
+        "bua_nho": "Búa nhỏ đóng gỡ đinh, không nhóm được bếp lửa."
+      }
+    },
+    {
+      "id": "t3e005",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "spray_glass_cleaner",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Cửa kính phòng khách bám bụi cả tuần rồi, cho tôi món phun được dung dịch lau kính lên bề mặt với.",
+      "choices": [
+        "binh_xit_da_nang",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "khan_uot",
+        "tui_zip",
+        "kep_tui"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "Bình xịt đa năng có vòi phun dung dịch làm sạch, lau kính dạng sương đều lên bề mặt.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau sạch không để vệt nhưng không phun được dung dịch lên kính.",
+        "tam_bong_hai": "Tấm bọt biển cọ rửa với nước và tạo bọt, không phun được dung dịch.",
+        "khan_uot": "Khăn ướt đã tẩm sẵn dung dịch dùng một lần, không phun thêm dung dịch lên bề mặt được.",
+        "tui_zip": "Túi zip đựng đồ nhỏ chống nước, không liên quan việc phun dung dịch.",
+        "kep_tui": "Kẹp túi kẹp kín miệng túi, không phun được gì."
+      }
+    },
+    {
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_tighten_door_hinge",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cái cửa phòng tôi kêu cót két mỗi lần mở, nhìn bản lề thì ốc lỏng mấy con. Cho tôi món siết ốc lại cho cửa im lặng.",
+      "choices": [
+        "day_thun",
+        "tua_vit",
+        "keo_nho",
+        "bua_nho",
+        "dao_roc_giay",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít đúng đầu ốc, siết lại vài vòng là cửa hết kêu, mở êm ru.",
+      "wrongExplanations": {
+        "bua_nho": "Búa nhỏ đóng đinh thì được, siết ốc là làm sứt đầu ốc.",
+        "keo_dan_giay": "Keo dán giấy không siết được ốc.",
+        "dao_roc_giay": "Dao rọc giấy không siết ốc.",
+        "day_thun": "Dây thun không siết ốc.",
+        "keo_nho": "Kéo nhỏ không siết ốc."
+      },
+      "id": "t3e006"
+    },
+    {
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_open_toy_battery_lid",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Chiếc máy bay đồ chơi của em hết pin, nắp lưng bịt bằng mấy con ốc nhỏ xíu. Cho em món mở ốc ra thay pin bà ơi.",
+      "choices": [
+        "dao_roc_giay",
+        "bua_nho",
+        "tua_vit",
+        "keo_dan_giay",
+        "day_thun",
+        "bang_keo_hai_mat"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít mũi nhỏ đúng cỡ ốc đồ chơi, mở nắp thay pin nhẹ nhàng.",
+      "wrongExplanations": {
+        "bua_nho": "Búa nhỏ gõ thì ốc không ra mà đồ chơi còn nứt.",
+        "dao_roc_giay": "Dao rọc giấy không mở được ốc.",
+        "keo_dan_giay": "Keo dán giấy không mở ốc.",
+        "day_thun": "Dây thun không mở ốc.",
+        "bang_keo_hai_mat": "Băng keo hai mặt không mở ốc."
+      },
+      "id": "t3e007"
+    }
+  ]
+}

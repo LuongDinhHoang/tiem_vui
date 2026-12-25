@@ -1,0 +1,555 @@
+{
+  "puzzles": [
+    {
+      "id": "t2e001",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "sun_shade_neck_hands_free",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Chiều nay cả nhà tôi ra bãi cỏ picnic, nắng gắt cả buổi. Tôi cần che nắng cho mặt và cổ, mà hai tay phải rảnh để bày đồ ăn.",
+      "choices": [
+        "mu_rong_vanh",
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "khan_uot",
+        "binh_nuoc",
+        "kep_tui"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "Mũ rộng vành đội trên đầu che nắng cho mặt, cổ, gáy mà hai tay hoàn toàn rảnh.",
+      "wrongExplanations": {
+        "o_che_mua": "Ô che nắng tốt nhưng phải một tay cầm, trong khi cô cần hai tay bày đồ ăn.",
+        "ao_mua_co_mu": "Áo mưa để che mưa, mặc giữa nắng thì nóng bức và không che được mặt, cổ.",
+        "khan_uot": "Khăn ướt lau tay mặt cho sạch, không che nắng được.",
+        "binh_nuoc": "Bình nước để uống, không giúp che nắng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không liên quan việc che nắng."
+      }
+    },
+    {
+      "id": "t2e002",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "carry_drinking_water_leakproof",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Tôi đi làm bằng xe buýt, balo đựng cả laptop. Muốn mang theo nước uống mà không lo đổ ướt đồ.",
+      "choices": [
+        "binh_nuoc",
+        "tui_giu_nhiet",
+        "tui_vai",
+        "kep_tui",
+        "khan_uot",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "Bình nước nắp kín, đựng nước uống mang theo không sợ đổ ra ngoài.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ độ nóng lạnh cho đồ ăn, không phải vật đựng nước uống mang theo người.",
+        "tui_vai": "Túi vải không kín nước, nước đổ vào sẽ thấm ướm cả balo.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không đựng được nước.",
+        "khan_uot": "Khăn ướt để lau sạch, không đựng nước được.",
+        "dao_roc_giay": "Dao rọc giấy để cắt vật liệu mỏng, không liên quan việc đựng nước."
+      }
+    },
+    {
+      "id": "t2e003",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "wipe_hands_without_sink",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Con vừa ăn bánh mì kẹp trong phòng trọ, tay dính sốt mà bồn rửa ở tận cuối hành lang. Có gì lau tay cho sạch nhanh ngay tại chỗ không?",
+      "choices": [
+        "khan_uot",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "gang_tay_cao_su",
+        "binh_nuoc",
+        "kep_tui"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "Khăn ướt tẩm sẵn dung dịch, lau tay sạch nhanh mà không cần nước.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber phải dùng kèm nước hoặc chất lau, không lau sạch được sốt dính khi không có nước.",
+        "tam_bong_hai": "Tấm bọt biển phải cọ rửa với nước, không dùng được khi không có bồn rửa gần đó.",
+        "gang_tay_cao_su": "Găng tay giữ tay khô khi rửa, không làm sạch được tay đang dính sốt.",
+        "binh_nuoc": "Bình nước để uống, không phải để rửa tay tại chỗ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không lau được tay."
+      }
+    },
+    {
+      "id": "t2e004",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "scrub_greasy_container_soap",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Trước khi đóng gói đồ ăn cho buổi mai, tôi rửa mấy hộp đựng dính lớp dầu đóng cứng bằng nước ấm pha xà phòng. Cần vật nào cọ cho sạch?",
+      "choices": [
+        "tam_bong_hai",
+        "khan_microfiber",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "day_thun",
+        "kep_tui"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "Tấm bọt biển cọ rửa bề mặt với nước và xà phòng, tạo bọt tốt để làm sạch lớp dầu đóng cứng.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau bụi và vết nước, không tạo bọt và không chà được lớp dầu đóng cứng trên hộp.",
+        "khan_uot": "Khăn ướt lau nhanh không cần nước, không cọ rửa được vật cứng cần lực chà.",
+        "gang_tay_cao_su": "Găng tay chỉ giữ tay khô khi rửa, bản thân nó không cọ được.",
+        "day_thun": "Dây thun để buộc cột đồ, không cọ rửa được gì.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không dùng để cọ rửa."
+      }
+    },
+    {
+      "id": "t2e005",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "glue_paper_craft_invisible",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Tôi đang làm thiệp giấy tặng bạn, cần dán giấy màu lên bìa cho chắc, khô nhanh, mà không muốn thấy vệt keo trên mặt thiệp.",
+      "choices": [
+        "keo_dan_giay",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "day_thun",
+        "keo_nho",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "keo_dan_giay",
+      "explanation": "Keo dán giấy dán giấy với giấy chắc và khô nhanh, keo nằm giữa hai lớp nên không lộ vệt trên mặt thiệp.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dán lên bề mặt nên keo nhìn thấy được, không kín như ý anh muốn.",
+        "bang_keo_hai_mat": "Băng keo hai mặt để dán cố định hai bề mặt, không dùng để dán giấy lên giấy như keo dán giấy.",
+        "day_thun": "Dây thun buộc cột được nhưng không dính bề mặt, giữ giấy không chắc.",
+        "keo_nho": "Kéo cắt giấy vải, không dán được.",
+        "dao_roc_giay": "Dao rọc giấy để cắt rọc, không dán được hai lớp giấy vào nhau."
+      }
+    },
+    {
+      "id": "t2e006",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "cut_cord_marked_length",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Đi cắm trại, tôi cần cắt dây dù thành từng đoạn đúng độ dài đã đánh dấu để buộc bạt, muốn cắt gọn gàng không sợ lệch.",
+      "choices": [
+        "keo_nho",
+        "dao_roc_giay",
+        "day_thun",
+        "bang_keo_trong",
+        "kep_tui",
+        "binh_nuoc"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Kéo nhỏ cắt được dây, chỉ, vải theo đường thẳng hoặc cong, cắt đúng chỗ đánh dấu gọn gàng.",
+      "wrongExplanations": {
+        "dao_roc_giay": "Dao rọc giấy rọc vật liệu mỏng phẳng như giấy, carton; dây dù tròn, rọc dễ trượt lệch không gọn như kéo.",
+        "day_thun": "Dây thun để buộc chặt, không cắt được dây dù.",
+        "bang_keo_trong": "Băng keo trong để dán, không cắt được.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không cắt được gì.",
+        "binh_nuoc": "Bình nước để đựng nước uống, không liên quan việc cắt dây."
+      }
+    },
+    {
+      "id": "t2e007",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flooded_alley",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Mưa to từ đêm qua, ngõ vào nhà tôi ngập gần đến mắt cá chân. Sáng nay tôi vẫn phải ra chợ, có gì giữ chân tôi khô không?",
+      "choices": [
+        "ung_cao_su",
+        "mu_rong_vanh",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "kep_tui",
+        "binh_nuoc"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Ủng cao su giữ chân khô hoàn toàn, đi được qua đường ngập và bùn lầy.",
+      "wrongExplanations": {
+        "mu_rong_vanh": "Mũ rộng vành che nắng cho mặt cổ, không che được mưa to và không giữ chân khô.",
+        "ao_mua_co_mu": "Áo mưa che thân và đầu, nhưng nước ngập dâng từ dưới chân lên thì áo mưa không giúp được.",
+        "o_che_mua": "Ô che mưa rơi từ trên xuống, không chặn được nước ngập dưới chân.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không liên quan việc giữ chân khô.",
+        "binh_nuoc": "Bình nước để uống, không giúp gì khi đường ngập."
+      }
+    },
+    {
+      "id": "t2e008",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_hands_free_outage",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Tối nay khu tôi mất điện, tôi phải lần vào kho lấy đồ mà hai tay đang ôm cả hộp sách. Có món nào soi sáng mà tay vẫn bận được không?",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "khan_uot",
+        "mu_rong_vanh"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "Đèn đội đầu gắn trên trán, ánh sáng theo hướng mặt nhìn, hai tay hoàn toàn rảnh để ôm hộp.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin phải cầm bằng tay để hướng ánh sáng, trong khi hai tay ông đang bận ôm hộp.",
+        "pin_tieu": "Pin chỉ cấp điện cho đèn, bản thân không tự phát sáng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không soi sáng được.",
+        "khan_uot": "Khăn ướt để lau sạch, không phát sáng.",
+        "mu_rong_vanh": "Mũ rộng vành che nắng, không có đèn để soi kho tối."
+      }
+    },
+    {
+      "id": "t2e009",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "reseal_snack_bag_in_place",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Tôi mở gói bánh quy ăn dở, muốn đậy kín ngay miệng gói lại cho bánh không ỉu, mà không muốn đổ bánh sang vật khác.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "day_thun",
+        "khan_uot",
+        "binh_nuoc"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "Kẹp túi kẹp chặt ngay miệng gói đã mở cho kín lại, không phải chuyển bánh đi đâu cả.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip phải đổ bánh sang túi khác, trong khi cô muốn đậy ngay miệng gói gốc.",
+        "hop_kin": "Hộp kín cũng phải chuyển bánh sang hộp, chưa kể chiếm chỗ cố định trong tủ.",
+        "day_thun": "Dây thun buộc được miệng gói nhưng không kín chặt như kẹp, dây dễ hở ra.",
+        "khan_uot": "Khăn ướt để lau sạch, không đậy được miệng gói bánh.",
+        "binh_nuoc": "Bình nước để đựng nước uống, không bảo quản được bánh."
+      }
+    },
+    {
+      "id": "t2e010",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "rigid_container_protect_food",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi mang cơm và vài trái cherry đi làm, balo hay bị ép giữa chuyến tàu. Cần vật đựng cứng có nắp kín để đồ ăn không bị bẹp.",
+      "choices": [
+        "hop_kin",
+        "tui_giu_nhiet",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "binh_nuoc"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín có thành cứng giữ nguyên hình dáng, bị ép cũng không móp đồ ăn bên trong, nắp kín lại không đổ nước trái cây.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ được độ nóng lạnh nhưng thành mềm, không bảo vệ đồ ăn khỏi bị ép bẹp.",
+        "tui_zip": "Túi zip thành mềm, bị ép mạnh có thể móp nát cơm và cherry bên trong.",
+        "tui_vai": "Túi vải không có thành cứng, không bảo vệ được đồ dễ bẹp khi balo bị ép.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, tự nó không đựng được đồ ăn.",
+        "binh_nuoc": "Bình nước để đựng nước uống, không đựng được cơm và trái cây."
+      }
+    },
+    {
+      "id": "t2e011",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "keep_documents_dry_rain",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Mỗi chiều tôi đi gặp khách mang theo hồ sơ giấy, hay gặp mưa bất chợt trên đường. Cần gì giữ bộ hồ sơ luôn khô ráo trong cặp?",
+      "choices": [
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "tui_giu_nhiet",
+        "binh_nuoc",
+        "mu_rong_vanh"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip kéo khóa kín miệng, chống nước tốt, đựng vừa hồ sơ giấy tờ trong cặp.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải không kín nước, hồ sơ để bên trong vẫn ướt khi mưa thấm vào cặp.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không kín nước hoàn toàn, không bảo vệ được hồ sơ.",
+        "tui_giu_nhiet": "Túi giữ nhiệt để giữ đồ ăn nóng lạnh, không phải để chống nước cho giấy tờ.",
+        "binh_nuoc": "Bình nước đựng nước uống, không đựng được hồ sơ giấy.",
+        "mu_rong_vanh": "Mũ rộng vành che nắng khi đội đầu, không giữ được hồ sơ khô."
+      }
+    },
+    {
+      "id": "t2e012",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "carry_water_hot_day_trip",
+      "customer": {
+        "name": "Bác Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Cả nhà tôi đi dã ngoại cả ngày ngoài trời, trời nắng nóng. Cần mang theo nước cho cháu uống dần mà không sợ đổ trong thùng xe.",
+      "choices": [
+        "binh_nuoc",
+        "tui_giu_nhiet",
+        "tui_zip",
+        "khan_uot",
+        "mu_rong_vanh",
+        "day_thun"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "Bình nước nắp kín không đổ khi để trong thùng xe, cháu uống dần cả ngày được.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ nóng lạnh cho đồ ăn, không phải vật để uống nước từng ngụm.",
+        "tui_zip": "Túi zip đựng đồ nhỏ như giấy tờ, không có nắp vặn để uống dần, bị bóp dễ bể nước tràn ra thùng xe.",
+        "khan_uot": "Khăn ướt lau sạch tay mặt, không đựng nước uống được.",
+        "mu_rong_vanh": "Mũ rộng vành che nắng cho cháu, không giải quyết việc mang nước.",
+        "day_thun": "Dây thun để buộc cột đồ, không đựng được nước."
+      }
+    },
+    {
+      "id": "t2e013",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "wipe_counter_no_water",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Cháu phụ bà đóng gói bánh ở quầy, mặt quầy hay dính dầu bột. Giữa các mẻ cần lau sạch nhanh mà không thể đổ nước lên quầy có sẵn bánh.",
+      "choices": [
+        "khan_uot",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "gang_tay_cao_su",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "Khăn ướt tẩm sẵn dung dịch, lau bề mặt sạch nhanh mà không cần đổ nước lên quầy.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber phải dùng kèm nước hoặc chất lau mới sạch được vết dầu bột.",
+        "tam_bong_hai": "Tấm bọt biển phải cọ rửa với nước, không dùng được khi không được đổ nước lên quầy.",
+        "gang_tay_cao_su": "Găng tay giữ tay khô khi rửa, không lau sạch được mặt quầy.",
+        "kep_tui": "Kẹp túi kẹp miệng túi bánh, không lau được quầy.",
+        "day_thun": "Dây thun để buộc cột, không lau chùi được gì."
+      }
+    },
+    {
+      "id": "t2e014",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "trim_loose_thread_precise",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Quai túi vải của tôi sờn chỉ, thò ra mấy đoạn chỉ thừa. Cần gì cắt bỏ cho gọn mà không cắt nhầm vào vải?",
+      "choices": [
+        "keo_nho",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "keo_dan_giay",
+        "day_thun",
+        "bang_keo_hai_mat"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Kéo nhỏ cắt chỉ, vải chính xác theo ý, cắt từng đoạn chỉ thừa gọn gàng không sợ lệch vào vải.",
+      "wrongExplanations": {
+        "dao_roc_giay": "Dao rọc giấy rọc vật mỏng phẳng, cắt chỉ lắt nhắt trên quai túi dễ trượt trúng vải.",
+        "bang_keo_trong": "Băng keo trong để dán, không cắt được chỉ.",
+        "keo_dan_giay": "Keo dán giấy để dán, không cắt bỏ được chỉ thừa.",
+        "day_thun": "Dây thun buộc được đồ nhưng không cắt được chỉ.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán hai bề mặt vào nhau, không cắt được chỉ."
+      }
+    },
+    {
+      "id": "t2e015",
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "scrub_no_scratch_tray",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Ở phòng trọ tôi rửa cốc và khay nhựa bằng nước ấm pha xà phòng, cần vật chà cho sạch vết trà mà không làm xước khay.",
+      "choices": [
+        "tam_bong_hai",
+        "khan_microfiber",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "binh_nuoc",
+        "kep_tui"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "Tấm bọt biển cọ rửa với nước và xà phòng, mềm nên không làm xước bề mặt khay nhựa.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau bụi và vết nước, không tạo bọt và không chà được vết trà đóng cứng trong cốc.",
+        "khan_uot": "Khăn ướt lau nhanh không cần nước, không cọ rửa được vết trà cần lực chà.",
+        "gang_tay_cao_su": "Găng tay chỉ giữ tay khô khi rửa, không chà sạch được vết trà.",
+        "binh_nuoc": "Bình nước để đựng nước uống, không dùng để cọ rửa.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không liên quan việc rửa cốc."
+      }
+    },
+    {
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "glue_fix_toy_car_wheel",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Bánh xe chiếc xe đồ chơi của em gãy đôi, em muốn dán lại cho chạy tiếp. Món nào dán nhựa chắc nhất bà ơi?",
+      "choices": [
+        "keo_dan_giay",
+        "keo_nho",
+        "bang_keo_hai_mat",
+        "dao_roc_giay",
+        "day_thun",
+        "gang_tay_cao_su"
+      ],
+      "correctItemId": "keo_dan_giay",
+      "explanation": "Keo dán giấy dính chắc nhựa, dán bánh xe xong chờ khô là xe chạy lại được.",
+      "wrongExplanations": {
+        "keo_nho": "Kéo nhỏ cắt đồ, không dán được bánh xe.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán tường thì được, bánh xe quay liên tục thì bong.",
+        "dao_roc_giay": "Dao rọc giấy không dán được.",
+        "day_thun": "Dây thun buộc tạm được nhưng xe chạy bánh lại văng.",
+        "gang_tay_cao_su": "Găng tay không dán đồ chơi."
+      },
+      "id": "t2e016"
+    },
+    {
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "wide_hat_farm_sun_all_day",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Tôi ra đồng làm cả ngày, nắng chang chang, hai tay phải bưng mớ cỏ và dắt con bê. Cần món che nắng mà không chiếm tay.",
+      "choices": [
+        "o_che_mua",
+        "mu_rong_vanh",
+        "kep_tui",
+        "ao_mua_co_mu",
+        "den_doi_dau",
+        "khan_microfiber"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "Mũ rộng vành đội lên đầu che nắng cả ngày, hai tay thoải mái làm việc.",
+      "wrongExplanations": {
+        "o_che_mua": "Ô che nắng được nhưng chiếm một tay, tôi hai tay đều bận.",
+        "ao_mua_co_mu": "Áo mưa mặc cả ngày ngoài nắng thì nóng bức, mồ hôi không thoát.",
+        "den_doi_dau": "Đèn đội đầu không che nắng.",
+        "khan_microfiber": "Khăn microfiber lau mồ hôi được, không che nắng đủ.",
+        "kep_tui": "Kẹp túi không che nắng."
+      },
+      "id": "t2e017"
+    },
+    {
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "wet_wipe_clean_table_after_kids",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Hai đứa nhỏ nhà tôi ăn cơm rơi vãi tung tóe, bàn ăn dính cơm với canh. Tôi cần món lau nhanh cho sạch, không cần lôi khăn giặt phơi phức tạp.",
+      "choices": [
+        "tui_zip",
+        "gang_tay_cao_su",
+        "khan_uot",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "kep_tui"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "Khăn ướt lau một phát sạch cơm canh, lau xong vứt luôn, bàn thơm tho.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau được nhưng phải giặt phơi lại, không tiện bằng khăn dùng một lần.",
+        "tam_bong_hai": "Tấm bọt biển cọ chén thì tốt, lau bàn ăn thì để lại nước dơ.",
+        "gang_tay_cao_su": "Găng tay không lau bàn.",
+        "tui_zip": "Túi zip không lau bàn được.",
+        "kep_tui": "Kẹp túi không lau bàn."
+      },
+      "id": "t2e018"
+    },
+    {
+      "tier": 2,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "sponge_wash_nonstick_pans",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Chảo chống dính nhà tôi trầy là hỏng luôn lớp chống dính. Món nào rửa chảo mà không làm trầy lớp đó?",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "khan_microfiber",
+        "day_thun",
+        "tam_bong_hai",
+        "khan_uot"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "Tấm bọt biển mềm mại, cọ sạch dầu mỡ mà không trầy lớp chống dính của chảo.",
+      "wrongExplanations": {
+        "khan_uot": "Khăn ướt lau tay và bàn, cọ chảo dầu mỡ không nổi.",
+        "khan_microfiber": "Khăn microfiber lau bụi thì mịn, cọ vết cháy chảo thì không đủ sức.",
+        "dao_roc_giay": "Dao rọc giấy không dùng để rửa chảo.",
+        "bang_keo_trong": "Băng keo trong không rửa chảo.",
+        "day_thun": "Dây thun không rửa chảo."
+      },
+      "id": "t2e019"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "puzzles": [
+    {
+      "id": "t1h001",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_leakproof_hot_food_transport",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Chị ơi, tôi chở bát canh nóng đi xe buýt nửa tiếng, túi xách chắc chắn bị người ta đè lên. Cho tôi vật đựng sao cho canh không đổ ra ngoài mà bát cũng không bị bẹp.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "tui_vai",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín có nắp kín giữ canh không đổ ra ngoài, lại có thành cứng nên dù túi bị đè, bát canh bên trong vẫn nguyên vẹn.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip đóng kín chống nước tốt, nhưng thành mềm nên khi túi bị người khác đè lên, bát canh bên trong vẫn có thể bị móp vỡ.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ được độ nóng cho canh, nhưng thành mềm nên không bảo vệ bát canh khỏi bị đè bẹp như hộp cứng.",
+        "tui_vai": "Túi vải không kín nước, canh nóng sẽ thấm ra ngoài trong lúc đi xe buýt.",
+        "kep_tui": "Kẹp túi chỉ kẹp kín miệng túi có sẵn, bản thân nó không phải vật đựng nên không giữ được bát canh.",
+        "day_thun": "Dây thun buộc được đồ nhưng không đựng được chất lỏng, canh sẽ đổ hết ra ngoài."
+      }
+    },
+    {
+      "id": "t1h002",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "attach_two_surfaces_no_visible_adhesive",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cái móc treo khăn trong nhà tắm rơi mất ốc rồi, mà tường vừa sơn lại xong. Tôi cần gắn móc trở lại mà không đục lỗ mới, và nhìn lên tường không thấy keo.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "den_pin",
+        "khan_microfiber"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Băng keo hai mặt dán cố định móc vào tường mà keo nằm giữa hai bề mặt, không đục lỗ và nhìn từ ngoài không thấy keo.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dán một mặt nên quấn quanh móc thì keo lộ rõ ra ngoài, khách lại vừa sơn tường mới.",
+        "day_thun": "Dây thun buộc được đồ nhưng không dính vào bề mặt tường, không gắn móc lên được.",
+        "dao_roc_giay": "Dao rọc giấy chỉ cắt và rọc vật liệu mỏng, không dán hay gắn được móc lên tường.",
+        "den_pin": "Đèn pin để soi sáng trong tối, không giúp gắn móc lên tường.",
+        "khan_microfiber": "Khăn microfiber để lau sạch bề mặt, không dán được móc vào tường."
+      }
+    },
+    {
+      "id": "t1h003",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "light_hands_free_confined_work",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tối nay tôi phải luồn tay xuống khe sau bồn cầu để siết lại ống nước, chỗ đó tối om. Cho tôi thứ chiếu sáng mà cả hai tay tôi đều phải làm việc liên tục.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "gang_tay_cao_su",
+        "pin_tieu",
+        "nut_tai_chong_on",
+        "day_thun"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "Đèn đội đầu gắn trên trán nên ánh sáng theo hướng mặt nhìn, cả hai tay hoàn toàn rảnh để luồn vào khe làm việc.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin soi sáng tốt nhưng phải cầm bằng một tay, trong khi khách cần cả hai tay làm việc liên tục.",
+        "gang_tay_cao_su": "Găng tay cao su bảo vệ tay khô khi làm việc với nước, nhưng không phát sáng nên không chiếu sáng được khe tối.",
+        "pin_tieu": "Pin tiểu chỉ cấp điện cho đèn, bản thân nó không tự phát sáng.",
+        "nut_tai_chong_on": "Nút tai chống ồn giúp giảm tiếng ồn, không liên quan việc chiếu sáng.",
+        "day_thun": "Dây thun để buộc đồ, không chiếu sáng được chỗ tối."
+      }
+    },
+    {
+      "id": "t1h004",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "keep_food_warm_soft_packable",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Nhóm tôi cắm trại cả ngày, thịt nướng xong để dành cho bữa tối. Cho tôi vật giữ thịt còn ấm đến tối, mà phải mềm mềm để nhét vào balo đang chật cứng.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "ao_mua_co_mu",
+        "o_che_mua"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "Túi giữ nhiệt giữ đồ ăn còn nóng trong nhiều giờ, lại có thành mềm nên nhét vừa vào balo đang chật.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng đồ ăn tốt nhưng thành cứng, chiếm chỗ cố định nên khó nhét vào balo đang chật cứng.",
+        "tui_zip": "Túi zip đóng kín được nhưng không có lớp cách nhiệt, thịt nướng sẽ nguội lạnh trước buổi tối.",
+        "kep_tui": "Kẹp túi chỉ kẹp kín miệng túi có sẵn, không giữ được độ nóng cho thịt nướng.",
+        "ao_mua_co_mu": "Áo mưa có mũ để che mưa, không giữ nhiệt được cho đồ ăn.",
+        "o_che_mua": "Ô che mưa che nắng mưa cho người, không giữ được thịt còn ấm."
+      }
+    },
+    {
+      "id": "t1h005",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "bundle_items_no_adhesive_residue",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Dọn phòng chung xong, tôi gom mấy cuộn áp phích với hai cây gậy cầu lông thành một bó dựng góc phòng. Cho tôi thứ buộc bó chặt mà tháo ra không để lại vết keo trên đồ.",
+      "choices": [
+        "day_thun",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "Dây thun co giãn buộc chặt nhiều vật thành một bó, không dính bề mặt nên tháo ra không để lại vết keo.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong quấn quanh bó thì dán được, nhưng tháo ra sẽ để lại vết keo dính trên áp phích và gậy.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán cố định hai bề mặt vào nhau, tháo ra rất khó và có thể bóc theo bề mặt áp phích.",
+        "kep_tui": "Kẹp túi kẹp được miệng túi mềm, không buộc chặt được các vật dài thành một bó.",
+        "tui_vai": "Túi vải đựng được đồ nhưng không bó chặt áp phích với gậy thành một bó gọn để dựng góc phòng.",
+        "dao_roc_giay": "Dao rọc giấy chỉ cắt vật liệu mỏng, không buộc hay bó được đồ."
+      }
+    },
+    {
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "earplugs_focus_archery_practice",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Em tập bắn cung ở sân, cần tĩnh tâm hoàn toàn, nhưng tiếng chim và đám bạn nghịch ồn quá. Có món nào giúp em tập trung không?",
+      "choices": [
+        "gang_tay_cao_su",
+        "day_thun",
+        "nut_tai_chong_on",
+        "kep_tui",
+        "den_doi_dau",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Nút tai chống ồn vơi bớt tiếng ồn xung quanh, giữ được sự tĩnh lặng cần cho ngắm bắn.",
+      "wrongExplanations": {
+        "den_doi_dau": "Đèn đội đầu chiếu sáng, còn tiếng ồn thì không giảm được.",
+        "gang_tay_cao_su": "Găng tay bảo vệ tay, không giúp tập trung.",
+        "day_thun": "Dây thun không bịt tai.",
+        "tui_giu_nhiet": "Túi giữ nhiệt không liên quan.",
+        "kep_tui": "Kẹp túi không giúp tập trung."
+      },
+      "id": "t1h006"
+    },
+    {
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "double_tape_fix_slipping_doormat",
+      "customer": {
+        "name": "Bác Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Tấm thảm lót chân cửa nhà tôi cứ trượt qua trượt lại, bà nhà tôi suýt ngã lần nào cũng vì nó. Có món nào cố định thảm xuống sàn không?",
+      "choices": [
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "bang_keo_hai_mat",
+        "kep_tui",
+        "day_thun",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Băng keo hai mặt dán bốn góc thảm xuống sàn, giẫy bao nhiêu cũng không trượt.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dính giấy thì được, dán thảm đi lại nhiều lần là bong.",
+        "day_thun": "Dây thun không dán thảm xuống sàn được.",
+        "gang_tay_cao_su": "Găng tay không cố định thảm.",
+        "khan_microfiber": "Khăn microfiber lót dưới thảm thì trượt thêm.",
+        "kep_tui": "Kẹp túi không giữ thảm được."
+      },
+      "id": "t1h007"
+    }
+  ]
+}

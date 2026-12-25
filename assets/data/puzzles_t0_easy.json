@@ -1,0 +1,1135 @@
+{
+  "puzzles": [
+    {
+      "id": "t0e001",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_body_hands_free",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Tôi đang xách đồ bằng cả hai tay. Có món nào che được đầu lẫn người khi đi qua sân không?",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_vai",
+        "den_pin",
+        "pin_tieu"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "Áo mưa có mũ che được cả người lẫn đầu mà không cần tay cầm.",
+      "wrongExplanations": {
+        "o_che_mua": "Ô che mưa tốt nhưng cần một tay cầm, trong khi khách đang xách đồ bằng cả hai tay.",
+        "ung_cao_su": "Ủng chỉ giữ chân khô, không che được đầu và người.",
+        "tui_vai": "Túi vải đựng đồ được nhưng không che mưa.",
+        "den_pin": "Đèn pin soi đường, không che mưa.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không liên quan việc che mưa."
+      }
+    },
+    {
+      "id": "t0e002",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_compact_carry",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tôi đi bộ đến trạm xe bus mỗi sáng. Cho tôi món che mưa gấp thật gọn để bỏ trong túi xách nhỏ nhé.",
+      "choices": [
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_zip",
+        "kep_tui",
+        "den_pin"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "Ô che mưa gấp gọn bỏ được vào túi xách, vừa che mưa khi đi bộ.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa gấp lại được nhưng cồng hơn ô, khó bỏ gọn trong túi xách nhỏ.",
+        "ung_cao_su": "Ủng giữ chân khô chứ không che mưa cho người.",
+        "tui_zip": "Túi zip đựng đồ nhỏ chống nước, không che mưa cho người.",
+        "kep_tui": "Kẹp túi dùng kẹp miệng túi đồ ăn, không che mưa.",
+        "den_pin": "Đèn pin soi sáng, không che mưa."
+      }
+    },
+    {
+      "id": "t0e003",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flood",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Cổng nhà tôi hay ngập nước mỗi khi mưa to, vũng sâu lội mãi không hết. Cho tôi món giữ cho đôi chân khô ráo khi ra ngõ.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_vai",
+        "dao_roc_giay",
+        "pin_tieu"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Ủng cao su giữ chân khô hoàn toàn và đi được qua vũng ngập, bùn lầy.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa che thân và đầu nhưng không giúp gì khi đường ngập nước.",
+        "o_che_mua": "Ô che mưa từ trên xuống, không giữ chân khô khi lội vũng.",
+        "tui_vai": "Túi vải đựng đồ, không giữ chân khô.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không liên quan việc lội nước.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không giữ chân khô."
+      }
+    },
+    {
+      "id": "t0e004",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "protect_documents_waterproof",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Trưa nay tôi phải mang hồ sơ giấy tờ đi giao, trời mưa rất lớn. Cho tôi món bọc giấy tờ cho gọn trong balo mà nước không thấm vào được.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip kéo khóa đóng kín miệng túi, chống nước tốt, thành mềm gọn trong balo.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng được giấy tờ nhưng thành cứng chiếm chỗ cố định trong balo, không gọn như túi zip.",
+        "tui_vai": "Túi vải không kín nước, giấy tờ vẫn ướt khi mưa dính vào.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải túi bọc chống nước.",
+        "khan_microfiber": "Khăn microfiber thấm hút nước, bọc giấy tờ bằng khăn này nước vẫn thấm qua.",
+        "den_pin": "Đèn pin soi sáng, không bảo vệ giấy tờ khỏi nước."
+      }
+    },
+    {
+      "id": "t0e005",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "dry_off_after_rain",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Về tới nhà tôi ướt như chuột lột, muốn lau khô người và balo thật nhanh cho đỡ lạnh. Có khăn nào thấm hút khỏe không?",
+      "choices": [
+        "khan_microfiber",
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "tui_vai",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "Khăn microfiber thấm hút nước mạnh, lau sạch vết nước không để vệt và khô nhanh.",
+      "wrongExplanations": {
+        "o_che_mua": "Ô che mưa khi đi ngoài, không lau khô được người.",
+        "ao_mua_co_mu": "Áo mưa che mưa khi đi, không thấm hút nước trên người.",
+        "tui_vai": "Túi vải đựng đồ, không phải khăn lau.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không lau khô người.",
+        "ung_cao_su": "Ủng mang chân, không lau khô người và balo."
+      }
+    },
+    {
+      "id": "t0e006",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "rigid_container_squeeze_proof",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi mang hộp sốt chấm đi làm bằng xe bus, túi hay bị người ta ép vào. Cho tôi vật đựng cứng có nắp kín để bị ép cũng không làm bẹp đồ bên trong.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín có thành cứng giữ nguyên hình dáng, bị ép cũng không móp đồ bên trong, nắp kín không đổ.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip đóng kín được nhưng thành mềm, bị ép mạnh có thể móp đồ đựng bên trong.",
+        "tui_vai": "Túi vải không có thành cứng, sốt trong túi vải bị ép là bẹp và đổ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không phải vật đựng cứng.",
+        "khan_microfiber": "Khăn microfiber lau sạch, không đựng được đồ ăn.",
+        "den_pin": "Đèn pin soi sáng, không liên quan việc đựng đồ ăn."
+      }
+    },
+    {
+      "id": "t0e007",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "dust_wipe_no_scratch",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Màn hình máy tính ở công ty tôi dính một lớp bụi mỏng. Cho tôi thứ lau sạch bụi mà không làm xước mặt kính.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "pin_tieu",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "Khăn microfiber lau sạch bụi không để vệt và không làm xước bề mặt.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải đựng đồ, chất liệu không chuyên lau kính, dễ để lại vệt và vụn vải.",
+        "dao_roc_giay": "Dao rọc giấy dùng cắt vật liệu mỏng, lưỡi sắc sẽ làm xước kính.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không lau sạch bụi được.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không dùng lau được.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc lau màn hình."
+      }
+    },
+    {
+      "id": "t0e008",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "cut_packing_tape",
+      "customer": {
+        "name": "Bác Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Phòng kế toán tôi có đống thùng carton dán băng keo kín mít. Cho tôi món cắt được băng keo và rọc nắp thùng cho nhanh.",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "kep_tui",
+        "den_pin",
+        "tui_zip",
+        "ung_cao_su"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "Dao rọc giấy cắt và rọc được vật liệu mỏng như băng keo, thùng carton.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dùng để dán, không cắt được băng keo hay rọc thùng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không cắt được gì.",
+        "den_pin": "Đèn pin soi sáng, không cắt được.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không phải dụng cụ cắt.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc cắt rọc."
+      }
+    },
+    {
+      "id": "t0e009",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "carry_shopping_compact",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Chiều nay tan làm tôi hay ghé chợ mua rau. Cho tôi cái túi gấp thật gọn để bỏ sẵn trong cặp, mua nhiều đồ cũng chắc.",
+      "choices": [
+        "tui_vai",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "ao_mua_co_mu",
+        "pin_tieu"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "Túi vải gấp gọn mang theo khi đi chợ, đựng được nhiều đồ và chịu lực tốt.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín cứng, chiếm chỗ cố định trong cặp kể cả khi rỗng, không gấp gọn được.",
+        "tui_zip": "Túi zip chỉ phù hợp đồ nhỏ như giấy tờ, không đựng được nhiều rau như túi đi chợ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải túi đựng đồ.",
+        "ao_mua_co_mu": "Áo mưa che mưa, không đựng được đồ chợ.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không phải túi."
+      }
+    },
+    {
+      "id": "t0e010",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "light_path_dark",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Tối nay nhóm tôi dã ngoại xong phải đi bộ về qua đoạn đường vắng không có đèn. Cho tôi món soi đường trong bóng tối.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin soi sáng một hướng trong bóng tối, gọn bỏ túi mang theo khi đi đường vắng.",
+      "wrongExplanations": {
+        "pin_tieu": "Pin tiểu không tự phát sáng, phải lắp vào đèn pin mới có ánh sáng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không soi sáng được.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không phát sáng.",
+        "o_che_mua": "Ô che mưa nắng, không soi đường trong tối.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không liên quan việc soi đường."
+      }
+    },
+    {
+      "id": "t0e011",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "seal_opened_snack_bag",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Túi bánh mì của nhóm vừa mở ra ăn dở, để trong giỏ xóc mãi sợ bánh đổ văng ra. Cho tôi món kẹp miệng chính túi bánh này lại, tôi không muốn chuyển bánh sang túi khác.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "Kẹp túi kẹp chặt miệng túi mềm đã mở cho kín lại, giữ đồ không đổ ra, không cần chuyển đồ sang túi khác.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip là túi riêng, muốn dùng phải đổ bánh sang túi khác, trong khi khách muốn giữ nguyên túi bánh.",
+        "hop_kin": "Hộp kín phải chuyển bánh sang hộp, không kẹp được miệng túi bánh.",
+        "tui_vai": "Túi vải đựng đồ, không kẹp kín được miệng túi bánh đã mở.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không bịt được miệng túi.",
+        "den_pin": "Đèn pin soi sáng, không giữ bánh trong túi được."
+      }
+    },
+    {
+      "id": "t0e012",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "sun_shade_portable",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Nắng trưa ở bãi cắm trại gắt quá, tôi cần món che nắng cho mình khi ngồi ngoài này.",
+      "choices": [
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_vai",
+        "den_pin",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "Ô che mưa che nắng tốt, dựng lên che cho người ngồi ngoài nắng.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa mặc lên người vừa nóng khi trời nắng, lại không che được khu vực đang ngồi.",
+        "ung_cao_su": "Ủng mang chân, không che nắng cho người.",
+        "tui_vai": "Túi vải đựng đồ, không che nắng.",
+        "den_pin": "Đèn pin soi sáng, không che nắng.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không che nắng được."
+      }
+    },
+    {
+      "id": "t0e013",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "absorb_spill",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Ai làm đổ cả chai nước lên thảm picnic của tôi rồi! Cho tôi thứ thấm hút nước thật nhanh mà lau lên.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "hop_kin",
+        "dao_roc_giay",
+        "kep_tui"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "Khăn microfiber thấm hút nước mạnh, lau sạch vết nước không để vệt.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải đựng đồ, không thấm hút được nước đổ trên thảm.",
+        "o_che_mua": "Ô che mưa nắng, không thấm nước đổ ra thảm.",
+        "hop_kin": "Hộp kín đựng đồ ăn, không thấm hút được nước.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không lau được nước.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không thấm hút nước."
+      }
+    },
+    {
+      "id": "t0e014",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_leakproof_container",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Tôi mang một ít sốt trong túi. Cho tôi vật đựng cứng, có nắp kín để túi bị ép cũng không làm bẹp hộp.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "pin_tieu"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín có thành cứng giữ nguyên hình khi bị ép, nắp kín giữ sốt không tràn ra.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip có thể đóng kín nhưng không có thành cứng, túi bị ép sốt bên trong vẫn bị bẹp.",
+        "tui_vai": "Túi vải không có thành cứng, không kín, sốt bị ép là tràn hết.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không phải vật đựng cứng có nắp.",
+        "khan_microfiber": "Khăn microfiber lau sạch, không đựng được sốt.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không liên quan việc đựng sốt."
+      }
+    },
+    {
+      "id": "t0e015",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "seal_snacks_visible",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Tôi gói bánh quy đi chơi, cần túi đóng kín cho bánh khỏi ẩm mà nhìn xuyên qua vẫn thấy được bên trong đựng bánh gì.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "dao_roc_giay",
+        "ung_cao_su"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip kéo khóa đóng kín chống ẩm, vỏ trong suốt nhìn thấy được đồ bên trong.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đóng kín tốt nhưng không trong suốt, không nhìn thấy được bánh bên trong.",
+        "tui_vai": "Túi vải không kín nước và không trong suốt, bánh dễ bị ẩm.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải túi đựng bánh.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không đựng được bánh.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc gói bánh."
+      }
+    },
+    {
+      "id": "t0e016",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "seal_box_gap",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Hộp giấy đựng bánh của tôi bị hở một khe ở góc, tôi cần bịt kín khe đó để bụi không lọt vào bánh.",
+      "choices": [
+        "bang_keo_trong",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "den_pin",
+        "ung_cao_su"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Băng keo trong dán bịt được chỗ rách nhẹ, che mối nối trên hộp giấy cho kín.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip là túi đựng riêng, không bịt được khe hở trên hộp giấy.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không dán được khe hộp.",
+        "tui_vai": "Túi vải đựng đồ, không bịt được khe hở của hộp.",
+        "den_pin": "Đèn pin soi sáng, không bịt được khe.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc bịt khe hộp."
+      }
+    },
+    {
+      "id": "t0e017",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "heavy_groceries_bag",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Tôi vừa mua cả giỏ đồ ăn nặng chịch, cần túi đựng chắc chắn chịu được sức nặng đó mà không rách.",
+      "choices": [
+        "tui_vai",
+        "tui_zip",
+        "hop_kin",
+        "kep_tui",
+        "den_pin",
+        "pin_tieu"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "Túi vải đựng được nhiều đồ và chịu lực tốt, dùng lại được nhiều lần.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip chỉ phù hợp đồ nhỏ, không đựng được cả giỏ đồ ăn to nặng.",
+        "hop_kin": "Hộp kín đựng được nhưng cứng, chiếm chỗ và không đựng vừa những món to dài như cây cải.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không phải túi đựng.",
+        "den_pin": "Đèn pin soi sáng, không đựng đồ được.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không phải túi."
+      }
+    },
+    {
+      "id": "t0e018",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "open_carton_box",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Tôi cần rọc nắp thùng carton đựng bánh pía ra để lấy từng hộp bên trong, không làm xước bánh. Cho tôi món rọc giấy gọn.",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "pin_tieu"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "Dao rọc giấy rọc được giấy, thùng carton gọn gàng theo đường mong muốn.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dùng dán, không rọc mở được thùng carton.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không rọc được giấy.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không phải dụng cụ rọc.",
+        "o_che_mua": "Ô che mưa nắng, không mở được thùng.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không rọc được gì."
+      }
+    },
+    {
+      "id": "t0e019",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "keep_snacks_fresh_airlock",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Túi bánh quy nhà tôi đã mở rồi, để vài hôm là bánh bị mềm vì không khí vào. Cho tôi món kẹp miệng túi lại cho kín không khí.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "bang_keo_trong",
+        "den_pin"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "Kẹp túi kẹp chặt miệng túi đã mở cho kín lại, hạn chế không khí vào giữ bánh không bị mềm.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip là túi đựng riêng, phải đổ bánh sang túi khác, không kẹp kín được chính túi bánh đang dùng.",
+        "hop_kin": "Hộp kín phải chuyển bánh sang hộp, không tác dụng trực tiếp lên túi bánh đã mở.",
+        "tui_vai": "Túi vải đựng đồ, không kẹp kín được miệng túi bánh.",
+        "bang_keo_trong": "Băng keo trong dán giấy, dán lên túi bánh thì mỗi lần lấy bánh phải xé keo, không tiện dùng lại.",
+        "den_pin": "Đèn pin soi sáng, không bảo quản bánh được."
+      }
+    },
+    {
+      "id": "t0e020",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "store_documents_damp_proof",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Giấy tờ nhà đất của tôi để trong tủ, mùa này nhà hơi ẩm sợ giấy bị mốc. Cho tôi món bọc kín giấy tờ chống ẩm, gọn trong tủ.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "o_che_mua"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip đóng kín chống nước tốt, bọc giấy tờ nhỏ gọn trong tủ, ẩm không lọt vào được.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín cứng, đựng giấy tờ được nhưng chiếm chỗ cố định trong tủ, không gọn bằng túi zip.",
+        "tui_vai": "Túi vải không kín nước, hơi ẩm vẫn vào được.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải túi bọc kín.",
+        "khan_microfiber": "Khăn microfiber thấm hút nước, bọc giấy tờ bằng khăn hơi ẩm vẫn xuyên qua.",
+        "o_che_mua": "Ô che mưa nắng, không bảo quản giấy tờ được."
+      }
+    },
+    {
+      "id": "t0e021",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "contain_smell_fridge",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Canh cá nấu tối nay để dành mai ăn, tôi cần vật đựng để tủ lạnh mà mùi cá không thoát ra ám vào đồ ăn khác.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín có nắp kín giữ hơi nước và mùi không lọt ra ngoài, đựng được món nước như canh.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip đựng đồ nhỏ và đồ khô là chủ yếu, đựng canh nước lỏng trong túi mềm dễ đổ khi xếp trong tủ lạnh.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không đựng được món nước như canh.",
+        "tui_vai": "Túi vải không kín, canh không đựng được và mùi vẫn thoát ra.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không đựng canh được.",
+        "den_pin": "Đèn pin soi sáng, không liên quan việc đựng canh."
+      }
+    },
+    {
+      "id": "t0e022",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "protect_fragile_storage",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi phải đóng vài cái ly thủy tinh vào vali gửi xe, sợ vali bị quăng quật làm vỡ ly. Cho tôi vật đựng bảo vệ đồ dễ vỡ.",
+      "choices": [
+        "hop_kin",
+        "tui_vai",
+        "tui_zip",
+        "khan_microfiber",
+        "bang_keo_trong",
+        "kep_tui"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín thành cứng bảo vệ đồ dễ vỡ tốt, bị ép bên ngoài cũng không móp đồ bên trong.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải không bảo vệ đồ dễ vỡ khi bị ép, ly trong túi vải vẫn vỡ.",
+        "tui_zip": "Túi zip thành mềm, không bảo vệ ly thủy tinh khỏi va đập.",
+        "khan_microfiber": "Khăn microfiber thấm hút nước, bọc ngoài không chống được va đập mạnh.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không bảo vệ đồ dễ vỡ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không bảo vệ được đồ dễ vỡ."
+      }
+    },
+    {
+      "id": "t0e023",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tape_poster_corner",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Mép áp phích dán tường nhà tôi bị bóc lên rồi. Cho tôi món dán mép giấy đó lại cho chắc.",
+      "choices": [
+        "bang_keo_trong",
+        "dao_roc_giay",
+        "tui_zip",
+        "kep_tui",
+        "ung_cao_su",
+        "pin_tieu"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Băng keo trong dán được giấy lên tường, bịt mép áp phích bị bóc cho dính lại.",
+      "wrongExplanations": {
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không dán được mép áp phích.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không dán giấy lên tường được.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không dán được áp phích.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc dán giấy.",
+        "pin_tieu": "Pin cấp điện cho thiết bị, không dán được gì."
+      }
+    },
+    {
+      "id": "t0e024",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "power_flashlight",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Đèn pin nhà tôi vẫn tốt, nhưng tối qua mất điện lấy ra thì không sáng lên được. Cho tôi mua thứ để đèn pin sáng lại.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Pin tiểu là nguồn điện cho đèn pin, thay pin mới là đèn sáng lại được.",
+      "wrongExplanations": {
+        "den_pin": "Khách đã có đèn pin rồi, đèn không hỏng, chỉ thiếu nguồn điện để đèn sáng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không cấp điện được.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không làm đèn sáng.",
+        "o_che_mua": "Ô che mưa nắng, không liên quan đèn pin.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không sửa được đèn."
+      }
+    },
+    {
+      "id": "t0e025",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "light_tight_spot",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Tôi thò tay sửa vòi nước dưới bồn rửa, trong đó tối om. Cần món soi sáng góc đó mà tay kia vẫn giữ được ống.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin cầm bằng một tay, hướng được ánh sáng theo ý vào góc tối dưới bồn rửa.",
+      "wrongExplanations": {
+        "pin_tieu": "Pin tiểu không tự phát sáng, phải lắp vào đèn mới có ánh sáng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không soi sáng được góc tối.",
+        "tui_vai": "Túi vải đựng đồ, không phát sáng.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không chiếu sáng.",
+        "ung_cao_su": "Ủng mang chân, không liên quan việc sửa ống nước."
+      }
+    },
+    {
+      "id": "t0e026",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "mount_paper_no_nail",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Tôi muốn treo tờ lịch giấy lên tường mà không chịu đục lỗ hay đóng đinh. Cho tôi món dán tờ lịch lên tường được.",
+      "choices": [
+        "bang_keo_trong",
+        "dao_roc_giay",
+        "tui_zip",
+        "kep_tui",
+        "den_pin",
+        "tui_vai"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Băng keo trong dán giấy lên tường được mà không cần đục lỗ hay đóng đinh.",
+      "wrongExplanations": {
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không dán được lịch lên tường.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không dán giấy lên tường.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không treo được lịch.",
+        "den_pin": "Đèn pin soi sáng, không dán được lịch.",
+        "tui_vai": "Túi vải đựng đồ, không dán giấy lên tường được."
+      }
+    },
+    {
+      "id": "t0e027",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_walkaround_outage",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Mất điện rồi, tôi phải đi khắp nhà kiểm tra cửa sổ và lấy nến ở phòng khác. Cho tôi món cầm theo đi lại trong tối được.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin cầm tay, soi sáng một hướng theo bước đi, gọn mang đi khắp nhà trong tối.",
+      "wrongExplanations": {
+        "pin_tieu": "Pin tiểu không tự phát sáng, cầm pin đi trong tối vẫn không thấy đường.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không chiếu sáng.",
+        "tui_vai": "Túi vải đựng đồ, không phát sáng.",
+        "o_che_mua": "Ô che mưa nắng, không giúp thấy đường trong tối.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không soi sáng."
+      }
+    },
+    {
+      "id": "t0e028",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "stock_backup_power",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tối nay mất điện mới nhớ là không dự trữ gì cả. Cho tôi mua sẵn thứ để lần mất điện sau đèn pin nhà tôi vẫn sáng được.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_vai",
+        "khan_microfiber",
+        "ung_cao_su"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Pin tiểu dự trữ được lâu, là nguồn điện cho đèn pin khi mất điện.",
+      "wrongExplanations": {
+        "den_pin": "Khách đã có đèn pin, cần dự trữ nguồn điện chứ không phải thêm đèn.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không dự trữ điện được.",
+        "tui_vai": "Túi vải đựng đồ, không cấp điện.",
+        "khan_microfiber": "Khăn microfiber lau sạch, không liên quan điện.",
+        "ung_cao_su": "Ủng mang chân, không giúp đèn pin sáng."
+      }
+    },
+    {
+      "id": "t0e029",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "absorb_melt_water",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Mất điện lâu quá, đá trong tủ lạnh tan chảy nước chảy lênh láng xuống sàn. Cho tôi thứ lau sạch đống nước đó không để vệt.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "Khăn microfiber thấm hút nước mạnh, lau sạch vết nước không để vệt, khô nhanh.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải đựng đồ, không thấm hút được nước trên sàn.",
+        "o_che_mua": "Ô che mưa nắng, không lau nước được.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không lau nước.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không thấm hút nước.",
+        "ung_cao_su": "Ủng mang chân, không lau được nước."
+      }
+    },
+    {
+      "id": "t0e030",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "emergency_kit_waterproof",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tôi lập một túi đồ khẩn cấp để trong ngăn balo: đèn pin với vài viên pin. Cho tôi túi nhỏ chống ẩm, nhìn xuyên qua thấy ngay đồ bên trong.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip chống nước tốt cho đồ nhỏ, vỏ trong suốt nhìn thấy ngay đèn pin và pin bên trong, gọn trong balo.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín không trong suốt, không nhìn thấy được đồ bên trong, lại cứng chiếm chỗ cố định trong balo.",
+        "tui_vai": "Túi vải không kín nước, đồ bên trong dễ bị ẩm.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải túi đựng.",
+        "khan_microfiber": "Khăn microfiber lau sạch, không phải túi đựng đồ.",
+        "den_pin": "Đèn pin là đồ cần đựng, không phải túi."
+      }
+    },
+    {
+      "id": "t0e031",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "dry_food_pest_proof",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Bọn trọ tôi để bánh khô trên kệ, kiến cứ bò vào túi. Cho tôi một cái túi đựng bánh, kéo kín lại cho kiến không lọt vào được.",
+      "choices": [
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "hop_kin",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip là túi có khóa kéo, đóng kín miệng túi chống nước và côn trùng không lọt vào.",
+      "wrongExplanations": {
+        "kep_tui": "Kẹp túi chỉ kẹp được miệng túi khác đã mở, không phải túi đựng bánh.",
+        "tui_vai": "Túi vải không kín, miệng túi vẫn hở cho kiến bò vào.",
+        "hop_kin": "Hộp kín đựng được nhưng cứng, chiếm chỗ cố định trên kệ, không phải túi kéo kín gọn.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không đựng bánh.",
+        "den_pin": "Đèn pin soi sáng, không đựng được đồ ăn."
+      }
+    },
+    {
+      "id": "t0e032",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "seal_window_gap",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Cửa sổ phòng trọ tôi có khe hở, gió lùa ban đêm rít lên ù ù. Cho tôi món bịt khe cửa sổ đó lại.",
+      "choices": [
+        "bang_keo_trong",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Băng keo trong che được mối nối, bịt khe hở trên khung cửa sổ cho kín.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip là túi đựng đồ nhỏ, không bịt được khe cửa sổ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đồ ăn, không bịt được khe cửa.",
+        "tui_vai": "Túi vải đựng đồ, không bịt kín được khe hở.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không bịt được khe.",
+        "den_pin": "Đèn pin soi sáng, không bịt khe cửa sổ được."
+      }
+    },
+    {
+      "id": "t0e033",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "keep_feet_dry_indoor",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Bạn cùng phòng vừa làm đổ cả xô nước ra sàn, tôi phải lau dọn mà muốn đôi chân vẫn khô ráo. Cho tôi món giữ chân khô khi lau nhà ướt.",
+      "choices": [
+        "ung_cao_su",
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay",
+        "kep_tui"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Ủng cao su giữ chân khô hoàn toàn khi đi trên sàn ngập nước, mang khi cần lau dọn rất hợp.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber dùng lau nước trên sàn, không che được chân bạn khỏi ướt.",
+        "tui_vai": "Túi vải đựng đồ, không giữ chân khô.",
+        "o_che_mua": "Ô che mưa từ trên xuống, không giữ chân khô trên sàn nước.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không liên quan việc lau nhà.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không giữ chân khô."
+      }
+    },
+    {
+      "id": "t0e034",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "light_keyhole_dark",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Hành lang khu trọ tôi tối om, tối về cứ mò mãi mới thấy ổ khóa cửa. Cho tôi món soi sáng ổ khóa lúc đêm về.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "o_che_mua",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin soi sáng một hướng, cầm hướng thẳng ổ khóa là thấy ngay, gọn bỏ túi mang theo lúc đêm về.",
+      "wrongExplanations": {
+        "pin_tieu": "Pin tiểu không tự phát sáng, không soi được ổ khóa.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không chiếu sáng.",
+        "tui_vai": "Túi vải đựng đồ, không phát sáng.",
+        "o_che_mua": "Ô che mưa nắng, không giúp thấy ổ khóa trong tối.",
+        "bang_keo_trong": "Băng keo trong dán giấy, không chiếu sáng được."
+      }
+    },
+    {
+      "id": "t0e035",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "power_desk_lamp",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Cái đèn học bàn của phòng tôi chạy bằng pin tiểu, tối nay ôn bài thì đèn lù mù không sáng. Cho tôi mua thứ để đèn học sáng lại.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_vai",
+        "ung_cao_su",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Pin tiểu là nguồn điện cho các thiết bị dùng pin tiểu, thay pin mới là đèn học sáng lại.",
+      "wrongExplanations": {
+        "den_pin": "Khách đã có đèn học bàn, cần nguồn điện cho đèn chứ không cần thêm đèn khác.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không cấp điện cho đèn.",
+        "tui_vai": "Túi vải đựng đồ, không làm đèn sáng.",
+        "ung_cao_su": "Ủng mang chân, không liên quan đèn học.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu, không sửa được đèn."
+      }
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_shelter_two_people_share",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Tôi dẫn cháu nội đi học về, trời đổ mưa bất chợt. Bà cháu tôi dừng lại núp chung một món cho đỡ ướt, chọn giúp tôi nào.",
+      "choices": [
+        "den_pin",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_vai",
+        "o_che_mua",
+        "kep_tui"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "Ô to đủ rộng cho hai bà cháu đứng chung một chỗ, vừa che vừa chuyện trò.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa có mũ mỗi người phải mặc một cái, bà cháu không dùng chung được.",
+        "ung_cao_su": "Ủng giữ chân khô thôi, mưa vẫn tạt vào người.",
+        "den_pin": "Đèn pin soi đường chứ không che mưa.",
+        "tui_vai": "Túi vải đựng đồ được, không che mưa cho hai người.",
+        "kep_tui": "Kẹp túi bịt miệng túi đồ ăn, không che mưa được."
+      },
+      "id": "t0e036"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "sun_shade_walk_market_noon",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Trưa nay nắng gắt, tôi bộ hành đi chợ vòng qua chợ cá. Cần món che nắng gọn nhẹ, cầm tay được, gấp lại nhét giỏ được.",
+      "choices": [
+        "den_pin",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_vai",
+        "dao_roc_giay",
+        "ao_mua_co_mu"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "Ô che mưa che được cả nắng, gấp gọn cầm tay, về nhà gác cửa sổ tiện lắm.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Trời nắng mà mặc áo mưa thì bí nóng, mồ hôi còn nhiều hơn nắng.",
+        "ung_cao_su": "Ủng đi mưa chứ không chống được nắng.",
+        "den_pin": "Đèn pin không che nắng.",
+        "tui_vai": "Túi vải đội lên đầu trông không ổn, vải thấm nóng.",
+        "dao_roc_giay": "Dao rọc giấy để cắt carton, không che nắng."
+      },
+      "id": "t0e037"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "bag_strong_carry_rice_5kg",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Cho tôi cái túi đựng 5 ký gạo, xách bộ hành về tận xóm, đường xa. Túi mỏng rách là toi công gạo.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "dao_roc_giay",
+        "den_pin",
+        "kep_tui",
+        "tui_vai"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "Túi vải dày, quai may chắc, xách 5 ký gạo đi xa không lo rách, dùng lại được.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip nhỏ xíu đựng đồ để tủ, 5 ký gạo là bung khoé ngay.",
+        "hop_kin": "Hộp kín cứng cáp nhưng đựng gạo đổ vào là khó lấy ra, vác cũng nặng thêm.",
+        "dao_roc_giay": "Dao rọc giấy là dao, không phải túi.",
+        "den_pin": "Đèn pin không đựng được gạo.",
+        "kep_tui": "Kẹp túi chỉ kẹp miệng túi, không phải túi."
+      },
+      "id": "t0e038"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "battery_for_wall_clock",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Cái đồng hồ treo tường nhà tôi đứng im từ hôm qua. Mở lưng ra thấy hết pin cỡ nhỏ. Cho tôi đúng loại pin thay vào.",
+      "choices": [
+        "ung_cao_su",
+        "den_pin",
+        "bang_keo_trong",
+        "pin_tieu",
+        "dao_roc_giay",
+        "tui_zip"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Pin tiểu đúng cỡ pin đồng hồ treo tường, thay vào là chạy ngay.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin là cái đèn, không phải pin thay cho đồng hồ.",
+        "dao_roc_giay": "Dao rọc giấy không phải pin.",
+        "bang_keo_trong": "Băng keo trong không phải pin.",
+        "tui_zip": "Túi zip không phải pin.",
+        "ung_cao_su": "Ủng cao su không phải pin."
+      },
+      "id": "t0e039"
+    }
+  ]
+}

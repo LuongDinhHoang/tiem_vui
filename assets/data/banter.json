@@ -1,0 +1,43 @@
+{
+  "intro": [
+    "Nhanh tay lên nhé, tôi chờ đó!",
+    "Câu này dễ hề, thử xẹt xem!",
+    "Đoán xem tôi cần gì nào!",
+    "Ai nhanh tay người đó được khen nha!",
+    "Món tôi cần đang nằm trên kệ đó đó!",
+    "Làm ơn cho nhanh, tôi còn việc!",
+    "Cố lên, tôi tin bạn tìm được!",
+    "Kệ hàng đó, nhìn kỹ vào nha!"
+  ],
+  "hurry": [
+    "Ơơ, sắp hết giờ rồi đó nha!",
+    "Nhanh nhanh, còn ít giây thôi!",
+    "Hết giờ là tôi đi liền đó!",
+    "Sao bạn nhìn lâu vậy?",
+    "Tick tock tick tock...",
+    "Chớp mắt cái là hết giờ đó!"
+  ],
+  "correct": [
+    "Giỏi ghê chưa!",
+    "Chuẩn luôn, quá đỉnh!",
+    "Đúng rồi, bạn tinh ghê!",
+    "Tuyệt vời, tôi lấy món này!",
+    "Hiệu ghê, tôi thích!",
+    "Đúng cái bốp, mười điểm!"
+  ],
+  "wrong": [
+    "Ui, tiếc quá!",
+    "Hơi tiếc, món khác đó!",
+    "Gần rồi, nhưng chưa đúng nha!",
+    "Ơ, món này chưa hợp đâu!",
+    "Không sao, câu sau chắc bạn đúng!",
+    "Thử cẩn thận hơn xíu nha!"
+  ],
+  "timeout": [
+    "Hết giờ rồi cà!",
+    "Chậm tay một nhịp thôi!",
+    "Tiếc quá, hết giờ mất rồi!",
+    "Tôi phải đi trước vậy!",
+    "Lần sau nhanh tay hơn nha!"
+  ]
+}

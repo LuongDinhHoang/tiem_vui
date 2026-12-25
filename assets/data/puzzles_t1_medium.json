@@ -1,0 +1,729 @@
+{
+  "puzzles": [
+    {
+      "id": "t1m001",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flooded_yard",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Sân nhà tôi ngập sau trận mưa to, tôi phải ra cổng đón con mà trên người đã mặc áo mưa rồi. Cho tôi món giữ chân khô, đi vũng bùn không trơn trượt nhé.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet",
+        "den_pin",
+        "gang_tay_cao_su"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Ủng cao su giữ chân khô hoàn toàn khi đi đường ngập, đế bám tốt nên qua vũng bùn không trơn trượt.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Khách đã mặc áo mưa sẵn rồi, áo mưa che thân và đầu nhưng không giữ được chân khô khi đi qua nước ngập.",
+        "o_che_mua": "Ô che mưa từ trên xuống, nhưng nước vũng dưới chân vẫn tràn vào giày, không giữ chân khô.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ đồ ăn nóng lạnh, không giúp gì cho việc đi đường ngập.",
+        "den_pin": "Đèn pin soi đường trong tối, không giữ chân khô khi đi vũng.",
+        "gang_tay_cao_su": "Găng tay bảo vệ tay khô, không bảo vệ được chân."
+      }
+    },
+    {
+      "id": "t1m002",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "aim_light_independent_of_gaze",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tối nay mưa, tôi xách túi đồ bằng một tay, tay còn lại cầm đèn. Tôi vừa phải nhìn thẳng canh đường, vừa cần soi ánh sáng vào hốc tường bên cạnh để tìm số nhà.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin cầm bằng tay nên xoay hướng ánh sáng thoải mái: mắt nhìn thẳng canh đường, tay đưa đèn soi hốc tường tìm số nhà.",
+      "wrongExplanations": {
+        "den_doi_dau": "Đèn đội đầu chiếu theo hướng mặt quay, đang nhìn thẳng canh đường thì không thể đồng thời soi hốc tường bên cạnh.",
+        "pin_tieu": "Pin tiểu cấp điện cho đèn nhưng không tự phát sáng, không soi được gì.",
+        "ao_mua_co_mu": "Áo mưa che đầu lẫn người, không phát sáng để soi số nhà.",
+        "o_che_mua": "Ô che mưa che cho người, không chiếu sáng hốc tường.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ nhiệt độ đồ ăn, không liên quan việc soi sáng."
+      }
+    },
+    {
+      "id": "t1m003",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "keep_lunch_warm_soft_packable",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Tôi mang cơm nhà đi làm, muốn tới trưa cơm còn nóng ngon. Balo của tôi chật, không nhét nổi đồ to cứng, cho tôi thứ gói mềm mà.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "Túi giữ nhiệt giữ đồ ăn còn nóng suốt nhiều giờ, thành dày nhưng mềm nên gói gọn nhét vừa balo chật.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín thành cứng giữ hình dáng nhưng không giữ nóng được nhiều giờ, lại cứng thếch khó nhét vào balo chật.",
+        "tui_zip": "Túi zip đóng kín chống nước cho đồ nhỏ nhưng không giữ được độ nóng của cơm tới trưa.",
+        "kep_tui": "Kẹp túi giữ đồ trong túi không đổ ra, không giữ nóng được phần nào.",
+        "tui_vai": "Túi vải đựng nhiều đồ nhưng không kín, cơm nguội rất nhanh.",
+        "day_thun": "Dây thun buộc gọn được túi cơm nhưng không giữ nhiệt, cơm vẫn nguội."
+      }
+    },
+    {
+      "id": "t1m004",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "block_noise_tiny_pocket_size",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Phòng làm việc của tôi sát mặt đường, ô tô xe máy chạy rền cả ngày, làm tôi không tập trung nổi. Cho tôi thứ bịt tai bớt ồn, mà ngăn bàn thì nhỏ xíu thôi.",
+      "choices": [
+        "nut_tai_chong_on",
+        "gang_tay_cao_su",
+        "den_doi_dau",
+        "tui_zip",
+        "khan_microfiber",
+        "day_thun"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Nút tai chống ồn bịt vào tai giảm tiếng ồn quanh giúp tập trung, lại rất nhỏ gọn bỏ vừa ngăn bàn chật.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Găng tay bảo vệ tay khô khi rửa, không bịt tai nên không giảm được tiếng ồn.",
+        "den_doi_dau": "Đèn đội đầu soi sáng khi làm việc trong tối, không liên quan việc giảm ồn.",
+        "tui_zip": "Túi zip đựng đồ nhỏ kín nước, không làm giảm tiếng ồn bên ngoài.",
+        "khan_microfiber": "Khăn microfiber lau bụi và vết nước, không bịt tai được.",
+        "day_thun": "Dây thun buộc cột đồ, không giúp gì cho việc bịt tai."
+      }
+    },
+    {
+      "id": "t1m005",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "wipe_screen_reusable_no_streak",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Màn hình máy ở cơ quan dính đầy vết tay. Tôi cần lau sạch mà không để lại vệt, và muốn dùng đi dùng lại chứ không bỏ rác mỗi lần lau.",
+      "choices": [
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "den_doi_dau",
+        "tui_zip",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "Khăn microfiber lau bụi và vết tay không để lại vệt, giặt được dùng lại nhiều lần nên không sinh rác.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Găng tay giữ tay khô khi rửa, không lau được vết bẩn trên màn hình.",
+        "den_doi_dau": "Đèn đội đầu soi sáng, không lau sạch được màn hình.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không dùng để lau được.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không lau được vết tay trên màn hình.",
+        "day_thun": "Dây thun buộc đồ, không liên quan việc lau màn hình."
+      }
+    },
+    {
+      "id": "t1m006",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "light_hands_free_carrying_pot",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Tối nay nhóm chúng tôi đi đường rừng về trại, trời nhá nhem rồi. Tôi được giao phụ trách đèn, nhưng hai tay phải bưng cả cái nồi lẩu nặng.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "Đèn đội đầu gắn trên trán, hai tay hoàn toàn rảnh để bưng nồi, ánh sáng tự chiếu theo hướng đi.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin phải cầm bằng tay, mà hai tay đang bưng nồi nên không rảnh tay nào cầm đèn.",
+        "pin_tieu": "Pin tiểu cấp điện cho đèn nhưng bản thân không phát sáng, không soi được đường.",
+        "ao_mua_co_mu": "Áo mưa che mưa cho người, không phát sáng soi đường rừng.",
+        "o_che_mua": "Ô che mưa cần một tay cầm, không giúp soi đường và còn chiếm tay.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ đồ ăn nóng lạnh, không liên quan việc soi sáng."
+      }
+    },
+    {
+      "id": "t1m007",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "keep_ice_cold_soft_packable",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Nhóm tôi mua đá lạnh mang lên cắm trại hai ngày, cần thứ giữ cho đá đỡ tan nhanh. Mà xếp vào balo thì phải mềm dẻo chứ đồ cứng thếch là không nhét nổi đâu.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "Túi giữ nhiệt giữ đá lạnh nhiều giờ nhờ thành cách nhiệt, thành mềm nên gói gọn nhét vừa balo.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín nắp kín nhưng không cách nhiệt nên không giữ được đá lạnh lâu, thành cứng cũng khó nhét vào balo chật.",
+        "tui_zip": "Túi zip kín nước nhưng thành mỏng không cách nhiệt, đá tan nhanh.",
+        "tui_vai": "Túi vải đựng đồ được nhưng không giữ lạnh, đá tan hết trên đường đi.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không giữ được nhiệt độ lạnh.",
+        "day_thun": "Dây thun buộc chặt túi đá lại nhưng không cách nhiệt, đá vẫn tan."
+      }
+    },
+    {
+      "id": "t1m008",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "waterproof_see_through_small_items",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Đi cắm trại phải lội qua suối, em sợ giấy tờ và điện thoại bị ướt. Em muốn thứ đựng kín nước, mà nhìn xuyên qua được để lấy đồ nhanh không phải mở ra dò.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "ao_mua_co_mu"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip kéo khóa kín chống nước tốt cho đồ nhỏ, túi trong suốt nhìn thấy đồ bên trong nên lấy nhanh không cần mở dò.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín nắp kín chống nước, nhưng thành đục không nhìn xuyên qua được để lấy đồ nhanh.",
+        "tui_vai": "Túi vải không kín nước, giấy tờ điện thoại lội suối vẫn ướt hết.",
+        "tui_giu_nhiet": "Túi giữ nhiệt cách nhiệt cho đồ ăn nhưng không kín nước, cũng không trong suốt.",
+        "kep_tui": "Kẹp túi kẹp túi mềm đã mở, không kín nước hoàn toàn để lội suối.",
+        "ao_mua_co_mu": "Áo mưa mặc lên người che mưa, không phải vật đựng giấy tờ điện thoại."
+      }
+    },
+    {
+      "id": "t1m009",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_container_protect_delicate_food",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Cháu gói mấy cái bánh su kem dễ vỡ mang cho cô đồng nghiệp, mà túi xách chắc chắn sẽ bị ai đó ép vào. Cho cháu vật đựng kín mà bánh không bị bẹp nát.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín thành cứng giữ nguyên hình dáng, túi xách bị ép bao nhiêu bánh bên trong cũng không bẹp, nắp kín lại giữ bánh tươi.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip đóng kín được nhưng thành mềm, túi xách bị ép là bánh su kem bên trong móp hết.",
+        "tui_giu_nhiet": "Túi giữ nhiệt thành mềm, không bảo vệ được bánh dễ vỡ khi bị ép.",
+        "kep_tui": "Kẹp túi giữ đồ không đổ ra nhưng không có thành cứng, bánh vẫn bị ép bẹp.",
+        "tui_vai": "Túi vải không có thành cứng, không bảo vệ bánh dễ vỡ khi túi xách bị ép.",
+        "day_thun": "Dây thun buộc gọn túi bánh lại nhưng không chống được lực ép từ ngoài."
+      }
+    },
+    {
+      "id": "t1m010",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "reseal_open_snack_bag_quickly",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Túi bánh bông lan nhà tôi mở rồi, tôi hay ăn vặt cả buổi. Cần thứ giữ miệng túi kín cho bánh khỏi đổ ra, mà mỗi lần đóng mở lại phải nhanh, một cái là xong.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_giu_nhiet",
+        "day_thun",
+        "tui_vai"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "Kẹp túi kẹp chặt miệng túi đã mở cho kín lại, giữ bánh không đổ, muốn ăn chỉ cần gỡ kẹp ra rồi kẹp lại ngay một cái.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip kín thật nhưng phải chuyển bánh sang túi zip khác, túi bánh to không nhét vừa, mỗi lần lấy lại phải kéo khóa.",
+        "hop_kin": "Hộp kín đựng được bánh nhưng phải đổ bánh ra khỏi túi sang hộp, không giữ ngay được miệng túi.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ nhiệt độ đồ ăn, không kẹp kín được miệng túi bánh.",
+        "day_thun": "Dây thun buộc được miệng túi nhưng mỗi lần ăn lại phải thắt nút buộc lại, không nhanh gọn được.",
+        "tui_vai": "Túi vải đựng thêm được đồ nhưng không kín miệng túi bánh đã mở."
+      }
+    },
+    {
+      "id": "t1m011",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "keep_food_warm_long_delivery",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tôi mua hai hộp cơm nóng gửi cho bà ngoại cách mấy bốn cây số, đi xe buýt lâu lắm. Cần thứ giữ cơm còn ấm tới nơi, mà thứ mềm mại gói thoải mái thôi, không cần cứng cáp gì.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "Túi giữ nhiệt giữ đồ ăn nóng suốt chặng đường dài, thành mềm gói thoải mái ôm sát hai hộp cơm.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng được cơm nhưng không giữ nóng được suốt chặng xe buýt dài.",
+        "tui_zip": "Túi zip kín nước nhưng không giữ nhiệt, cơm nguội lạnh trên đường.",
+        "kep_tui": "Kẹp túi giữ đồ trong túi không đổ, không giữ được độ ấm của cơm.",
+        "tui_vai": "Túi vải đựng đồ được nhưng không giữ nóng, cơm tới nơi đã nguội.",
+        "day_thun": "Dây thun buộc chặt túi cơm lại nhưng không cách nhiệt, cơm nguội dần trên đường."
+      }
+    },
+    {
+      "id": "t1m012",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "mount_hook_no_hole_no_visible_adhesive",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi muốn gắn cái móc nhựa nhỏ lên mặt trong cửa tủ để treo chìa khóa. Tủ gỗ mới tôi không nỡ đục lỗ, mà nhìn từ ngoài phải sạch sẽ, không thấy keo.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "den_doi_dau"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Băng keo hai mặt dán cố định móc vào tủ, keo nằm kín giữa hai bề mặt nên không đục lỗ mà ngoài nhìn không thấy keo.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dán một mặt, quấn quanh móc thì keo lộ rõ ra ngoài, mất thẩm mỹ.",
+        "day_thun": "Dây thun buộc móc lên tay nắm thì được, nhưng không dán phẳng móc lên bề mặt tủ được.",
+        "dao_roc_giay": "Dao rọc giấy cắt và rọc vật liệu, không dán móc lên tủ được.",
+        "gang_tay_cao_su": "Găng tay bảo vệ tay khi làm việc, không giúp gắn móc lên tủ.",
+        "den_doi_dau": "Đèn đội đầu soi sáng khi làm việc, không liên quan việc gắn móc."
+      }
+    },
+    {
+      "id": "t1m013",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "bundle_boxes_no_adhesive_residue",
+      "customer": {
+        "name": "Bác Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Góc nhà tôi chất đống thùng carton rỗng, tôi muốn bó chúng lại thành từng bó gọn để đẩy vào kệ. Nhưng không được dán keo gì lên thùng hết, vì còn đem đi tặng người ta.",
+      "choices": [
+        "day_thun",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "tui_vai",
+        "kep_tui",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "Dây thun co giãn buộc chặt nhiều thùng lại thành bó gọn, không dính bề mặt nên thùng carton vẫn sạch sẽ đem tặng được.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dán dính lên thùng carton, để lại vết keo khi gỡ, vi phạm yêu cầu không dán keo.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán cố định lên thùng, tháo ra khó và còn bóc theo bề mặt carton.",
+        "tui_vai": "Túi vải đựng đồ nhỏ vừa, không bó chặt được đống thùng carton to.",
+        "kep_tui": "Kẹp túi kẹp miệng túi mềm, không bó được các thùng carton cứng.",
+        "dao_roc_giay": "Dao rọc giấy cắt thùng carton được chứ không bó chúng lại với nhau."
+      }
+    },
+    {
+      "id": "t1m014",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "light_hands_free_dark_corner",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Gầm bồn cầu nhà tôi tối om, hôm nay phải lau rửa và kiểm tra mấy mối nối dưới đó. Hai tay phải làm việc liên tục, không rảnh cầm gì hết.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "gang_tay_cao_su",
+        "tui_zip",
+        "kep_tui"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "Đèn đội đầu gắn trên trán chiếu theo hướng mặt nhìn, hai tay hoàn toàn rảnh để lau rửa và kiểm tra mối nối dưới gầm.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin phải cầm bằng tay, mà hai tay đang bận làm việc nên không rảnh tay nào cầm đèn.",
+        "pin_tieu": "Pin tiểu cấp điện cho đèn nhưng không tự phát sáng, không thắp sáng gầm bồn cầu được.",
+        "gang_tay_cao_su": "Găng tay bảo vệ tay khi rửa, không phát sáng soi góc tối.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không liên quan việc thắp sáng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không giúp gì cho góc tối dưới gầm bồn cầu."
+      }
+    },
+    {
+      "id": "t1m015",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "bond_flat_surfaces_hidden_glue",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cái gương soi nhỏ nhà tôi tuột khỏi khung gỗ. Tôi cần dán phẳng mặt sau gương vào khung, keo phải nằm kín giữa hai bề mặt, nhìn ngoài không thấy viền keo xấu xí.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "den_doi_dau"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Băng keo hai mặt dán phẳng hai bề mặt vào nhau, keo nằm kín giữa gương và khung nên ngoài nhìn không thấy viền keo.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong dán một mặt, phải quấn quanh mép gương thì keo lộ rõ viền ngoài.",
+        "day_thun": "Dây thun buộc quanh gương thì lộ ra ngoài, không dán phẳng mặt sau gương vào khung được.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không dán gương vào khung.",
+        "gang_tay_cao_su": "Găng tay bảo vệ tay khi thao tác, không phải vật liệu dán.",
+        "den_doi_dau": "Đèn đội đầu soi sáng khi làm việc, không giúp dán gương."
+      }
+    },
+    {
+      "id": "t1m016",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "keep_hands_dry_wet_repair",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Đai ốc dưới bồn rửa nhà tôi rò nước, tôi phải tháo ra thay cái mới, tay phải ngâm vào nước bẩn mãi. Da tay tôi đang bị nấm, tuyệt đối không được dầm nước.",
+      "choices": [
+        "gang_tay_cao_su",
+        "khan_microfiber",
+        "tui_zip",
+        "den_doi_dau",
+        "day_thun",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Găng tay cao su chống nước giữ tay khô suốt lúc tháo đai ốc trong nước bẩn, ôm sát tay nên vẫn cầm nắm được đồ.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau khô tay sau khi làm, nhưng khi tháo đai ốc tay vẫn phải ngâm trong nước, không bảo vệ được.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không bảo vệ tay khỏi nước.",
+        "den_doi_dau": "Đèn đội đầu soi sáng, không giúp tay khô khi làm dưới nước.",
+        "day_thun": "Dây thun buộc đồ, không chống nước cho tay.",
+        "bang_keo_trong": "Băng keo trong bịt chỗ rách nhẹ được, nhưng việc chính là tháo đai ốc ngâm tay trong nước, keo không bảo vệ da tay."
+      }
+    },
+    {
+      "id": "t1m017",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_zero_hands_free_blackout",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Mất điện buổi tối, tôi phải dắt hai đứa nhỏ xuống nhà kho tìm đèn dầu dự phòng. Một tay dắt cháu, tay kia vịn cầu thang, chẳng rảnh tay nào.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "tui_giu_nhiet",
+        "ao_mua_co_mu",
+        "o_che_mua"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "Đèn đội đầu gắn trên trán không cần tay cầm, hai tay thoải mái dắt cháu và vịn cầu thang, ánh sáng chiếu sẵn đường xuống kho.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin phải cầm bằng tay, mà một tay dắt cháu một tay vịn thì không còn tay rảnh nào.",
+        "pin_tieu": "Pin tiểu cấp điện cho đèn nhưng không tự phát sáng, không thắp sáng cầu thang.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ đồ ăn nóng lạnh, không liên quan lúc mất điện.",
+        "ao_mua_co_mu": "Áo mưa che mưa, không phát sáng để đi cầu thang tối.",
+        "o_che_mua": "Ô che mưa cần tay cầm, không giúp gì khi mất điện."
+      }
+    },
+    {
+      "id": "t1m018",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "reach_light_into_tight_space",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Mất điện, tôi phải tìm cuốn sổ nhỏ màu đen trong tủ quần áo xếp chồng nhiều ngăn. Cần thứ đưa được ánh sáng sâu vào từng khe ngăn hẹp, chỗ mặt người không thể nhét vào.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "tui_zip",
+        "kep_tui",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "Đèn pin cầm bằng tay nên đưa sâu vào từng khe ngăn hẹp, xoay hướng ánh sáng khắp nơi mà không cần nhét mặt vào tủ.",
+      "wrongExplanations": {
+        "den_doi_dau": "Đèn đội đầu chiếu theo hướng mặt quay, mặt không nhét vào được các ngăn tủ hẹp thì không soi được bên trong.",
+        "pin_tieu": "Pin tiểu cấp điện cho đèn nhưng không tự phát sáng, không soi được ngăn tủ.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không phát sáng để tìm sổ.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không giúp gì cho việc tìm đồ trong tối.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ nhiệt độ đồ ăn, không liên quan lúc mất điện."
+      }
+    },
+    {
+      "id": "t1m019",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "block_snoring_sleep_tiny",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Tôi ở phòng trọ chung, bạn cùng phòng ngáy như búa bổ cả đêm, sáng nào cũng dại người vì thiếu ngủ. Cho tôi thứ nhỏ xíu bỏ gối đầu giường, bịt tai bớt tiếng ngáy.",
+      "choices": [
+        "nut_tai_chong_on",
+        "gang_tay_cao_su",
+        "tui_zip",
+        "den_doi_dau",
+        "day_thun",
+        "kep_tui"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Nút tai chống ồn bịt vào tai giảm tiếng ồn quanh giúp ngủ ngon, rất nhỏ xíu bỏ cạnh gối hay mang theo đều gọn.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Găng tay đeo tay khi rửa, không bịt tai nên tiếng ngáy vẫn ồn àu.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không làm giảm được tiếng ngáy.",
+        "den_doi_dau": "Đèn đội đầu soi sáng, không giúp ngủ khi phòng ồn.",
+        "day_thun": "Dây thun buộc đồ, không bịt tai được.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không liên quan việc ngủ."
+      }
+    },
+    {
+      "id": "t1m020",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "protect_hands_shared_sink",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Phòng trọ của tôi chỉ có một cái bồn rửa chung, người trước rửa bát để bẩn ngập nước. Tôi ghét dấm tay vào nước bẩn đó, nhưng vẫn phải cầm nắm rửa cho sạch.",
+      "choices": [
+        "gang_tay_cao_su",
+        "khan_microfiber",
+        "tui_zip",
+        "day_thun",
+        "kep_tui",
+        "den_doi_dau"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Găng tay cao su chống nước giữ tay khô khi rửa trong nước bẩn, ôm sát tay nên vẫn cầm nắm bát đĩa rửa được sạch.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau khô tay sau khi rửa, nhưng trong lúc rửa tay vẫn phải ngâm vào nước bẩn.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không bảo vệ tay khi rửa bát.",
+        "day_thun": "Dây thun buộc đồ, không chống nước cho tay.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không giúp gì khi rửa bát.",
+        "den_doi_dau": "Đèn đội đầu soi sáng, không liên quan việc rửa."
+      }
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "gloves_unclog_sink_hair",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Bồn rửa chén nhà tôi thoát nước chậm, tôi lội tay vào gỡ búi tóc trong ống. Nghĩ đến đã nổi hết da gà. Cho tôi món để tay không chạm mấy thứ đó.",
+      "choices": [
+        "khan_microfiber",
+        "tui_zip",
+        "day_thun",
+        "den_doi_dau",
+        "gang_tay_cao_su",
+        "kep_tui"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Găng tay cao su đeo vào thò tay gỡ thoải mái, bẩn thì tháo bỏ rửa, tay không chạm gì hết.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau bồn được, không dám thò vào ống thoát nước.",
+        "day_thun": "Dây thun không gỡ được tóc trong ống.",
+        "tui_zip": "Túi zip không giúp gì cho ống thoát nước.",
+        "den_doi_dau": "Đèn đội đầu chiếu sáng trong ống được nhưng tay vẫn phải chạm.",
+        "kep_tui": "Kẹp túi không gỡ được búi tóc."
+      },
+      "id": "t1m021"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "gloves_sort_fresh_chili",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Sáng nay tôi nhận mớ ớt tươi về phân loại đóng giỏ. ớt tươi bóp nhiều là tay rát bỏng cả buổi. Cho tôi món để tay đỡ rát.",
+      "choices": [
+        "bang_keo_trong",
+        "day_thun",
+        "tui_giu_nhiet",
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "tui_zip"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Găng tay cao su cách được dầu cay của ớt, phân loại cả giỏ tay vẫn bình thường.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau mồ hôi được, không chống được cay ớt.",
+        "tui_zip": "Túi zip đựng ớt được, không bảo vệ tay khi bóp.",
+        "day_thun": "Dây thun buộc giỏ ớt được, không che tay.",
+        "tui_giu_nhiet": "Túi giữ nhiệt đựng đồ nóng lạnh, không đeo tay được.",
+        "bang_keo_trong": "Băng keo trong không che tay khi bóp ớt."
+      },
+      "id": "t1m022"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "earplugs_day_sleep_night_shift",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Tôi làm ca đêm ở xí nghiệp, về nhà ngủ ban ngày mà phố xe cộ, tiếng chợ ồn ào. Cần món cho ngủ ngày được sâu giấc.",
+      "choices": [
+        "pin_tieu",
+        "nut_tai_chong_on",
+        "bang_keo_hai_mat",
+        "o_che_mua",
+        "den_doi_dau",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Nút tai chống ôn bịt tiếng xe cộ chợ búa, ngủ ban ngày vẫn sâu giấc.",
+      "wrongExplanations": {
+        "den_doi_dau": "Đèn đội đầu không giúp ngủ ngày.",
+        "tui_giu_nhiet": "Túi giữ nhiệt không bịt tai.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán đồ, không bịt tai.",
+        "pin_tieu": "Pin tiểu không giảm tiếng ồn.",
+        "o_che_mua": "Ô che mưa không giúp ngủ."
+      },
+      "id": "t1m023"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rubber_band_bundle_spring_rolls",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Tôi chiên chả giò vànem cho đám giỗ, muốn bó từng đám nhỏ cho chắc chắn khi xếp vào giỏ mang đi. Món nào bó được đồ ăn nóng ấm đó?",
+      "choices": [
+        "tui_vai",
+        "bang_keo_trong",
+        "tui_zip",
+        "dao_roc_giay",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "Dây thun chịu được đồ ăn nóng, bó từng đám chả giò gọn gàng, tháo ra không dính gì.",
+      "wrongExplanations": {
+        "kep_tui": "Kẹp túi kẹp miệng túi, không bó chả giò được.",
+        "bang_keo_trong": "Băng keo trong không dùng cho đồ ăn được.",
+        "tui_vai": "Túi vải đựng cả giỏ được, không chia bó nhỏ được.",
+        "tui_zip": "Túi zip đựng được nhưng không bó từng đám.",
+        "dao_roc_giay": "Dao rọc giấy không bó được chả giò."
+      },
+      "id": "t1m024"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "rubber_band_improve_tool_grip",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cán tua vít nhà tôi bị mòn trơn, tay mồ hôi là tuột. Tôi không muốn mua mới, chỉ cần quấn gì đó quanh cán cho cầm chắc. Bà có món nào không?",
+      "choices": [
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "kep_tui",
+        "bang_keo_trong",
+        "day_thun",
+        "bang_keo_hai_mat"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "Dây thun quấn nhiều vòng quanh cán, cao su tăng ma sát, cầm chắc không tuột.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Băng keo trong quấn được nhưng trơn, không tăng độ bám.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán dính cả tay, xoay tua vít không nổi.",
+        "gang_tay_cao_su": "Găng tay đeo tay được nhưng cán tua vít vẫn trơn.",
+        "dao_roc_giay": "Dao rọc giấy không giúp cán tua vít.",
+        "kep_tui": "Kẹp túi không quấn quanh cán được."
+      },
+      "id": "t1m025"
+    }
+  ]
+}

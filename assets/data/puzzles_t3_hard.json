@@ -1,0 +1,816 @@
+{
+  "puzzles": [
+    {
+      "id": "t3h001",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hang_coat_drive_nail",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Chiếc áo khoác dày của tôi không có chỗ treo. Cho tôi món để đóng một cây đinh vào khung cửa gỗ, đinh thì tôi mua sẵn rồi.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "thuong_day",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "Búa nhỏ đóng được đinh vào khung cửa gỗ — bác đã có đinh sẵn, chỉ thiếu mỗi cây búa.",
+      "wrongExplanations": {
+        "tua_vit": "Tua vít chỉ vặn ốc, không đóng được đinh vào gỗ.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng như giấy, không đóng được đinh.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán hai bề mặt vào nhau, không phải dụng cụ đóng đinh — bác đã có đinh, cần đúng vật để đóng.",
+        "thuong_day": "Thước dây đo độ dài, không đóng được đinh.",
+        "keo_dan_giay": "Keo dán giấy chỉ dán vật nhẹ, không chịu nổi lực treo áo khoác dày."
+      }
+    },
+    {
+      "id": "t3h002",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tighten_loose_fan_base_screws",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Chiếc quạt bàn ở góc làm việc cứ rung lắc, tôi liếc thấy bốn con ốc ở đế đã lỏng ra. Cho tôi món để siết chúng lại cho chắc.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "bang_keo_hai_mat",
+        "dao_roc_giay",
+        "thuong_day",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít vặn siết ốc — bốn con ốc lỏng ở đế quạt cần đúng nó.",
+      "wrongExplanations": {
+        "bua_nho": "Búa đóng và gỡ đinh, không dùng cho ốc vít.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán cố định hai bề mặt, không siết được ốc, sau này tháo ra còn khó.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không vặn được ốc.",
+        "thuong_day": "Thước dây đo độ dài, không siết được ốc.",
+        "keo_dan_giay": "Keo dán giấy dán vật nhẹ, không thay được việc siết ốc."
+      }
+    },
+    {
+      "id": "t3h003",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_table_no_power",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Cả khu cúp điện tối om, pin trong nhà cạn sạch, may là bếp còn nguyên hộp quẹt. Bà muốn thứ thắp lên là sáng, để yên một chỗ trên bàn ăn, không cần pin hay điện.",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "hop_quet",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "nen",
+      "explanation": "Nến thắp bằng lửa từ hộp quẹt là sáng, không cần pin hay điện, đứng yên trên bàn ăn.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin cần pin để sáng, mà pin trong nhà bà đã cạn sạch.",
+        "den_doi_dau": "Đèn đội đầu cũng cần pin, không thắp lên được khi pin cạn.",
+        "pin_tieu": "Pin không tự phát sáng, lại không còn đèn nào để gắn vào.",
+        "hop_quet": "Hộp quẹt chỉ tạo lửa nhỏ, không tự phát sáng — bà cần vật cháy sáng lâu trên bàn.",
+        "binh_xit_da_nang": "Bình xịt phun dung dịch làm sạch, không phát ra ánh sáng."
+      }
+    },
+    {
+      "id": "t3h004",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "ignite_large_candle_no_lighter",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Tối nay mất điện, tôi định thắp cây nến cỡ lớn cho đỡ tối, sắp tới bàn mới nhớ là không còn gì để châm lửa. Cho tôi món tạo được lửa, nhỏ gọn thôi.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "binh_xit_da_nang",
+        "bua_nho",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "Hộp quẹt tạo lửa nhỏ để châm nến, lại rất gọn — đúng thứ chị vừa phát hiện là thiếu.",
+      "wrongExplanations": {
+        "nen": "Nến là vật cháy, cần lửa mới sáng — lấy thêm nến thì vẫn không châm được cây nến lớn.",
+        "den_pin": "Đèn pin không tạo ra lửa, lại cần pin — không châm được nến.",
+        "binh_xit_da_nang": "Bình xịt phun dung dịch làm sạch, không tạo lửa.",
+        "bua_nho": "Búa đóng đinh, không tạo được lửa.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không tạo được lửa."
+      }
+    },
+    {
+      "id": "t3h005",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "measure_wall_fit_shelf",
+      "customer": {
+        "name": "Anh Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "Tôi cần biết chính xác bức tường hẹp cạnh bàn làm việc còn bao nhiêu centimet để đặt thêm kệ sách. Cho tôi món đo độ dài ra con số chuẩn, xong cuộn gọn bỏ túi được.",
+      "choices": [
+        "thuong_day",
+        "day_thun",
+        "bang_keo_trong",
+        "tui_zip",
+        "tua_vit",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "Thước dây đo độ dài chính xác theo vạch đo, xong cuộn gọn bỏ túi — đúng ý anh.",
+      "wrongExplanations": {
+        "day_thun": "Dây thun co giãn, kéo căng bao nhiêu cũng không ra con số chính xác.",
+        "bang_keo_trong": "Băng keo trong không có vạch đo, không đọc được centimet.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không đo được độ dài.",
+        "tua_vit": "Tua vít vặn ốc, không đo độ dài.",
+        "keo_dan_giay": "Keo dán giấy dán vật nhẹ, không đo được."
+      }
+    },
+    {
+      "id": "t3h006",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "spray_glass_cleaner_one_wipe",
+      "customer": {
+        "name": "Em Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "Cửa kính phòng khách chung toàn vết tay của mấy bạn cùng phòng. Cho tôi món phun dung dịch làm sạch lên kính, xịt xong lau một lượt là sạch.",
+      "choices": [
+        "binh_xit_da_nang",
+        "khan_microfiber",
+        "khan_uot",
+        "tam_bong_hai",
+        "binh_nuoc",
+        "nen"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "Bình xịt đa năng phun dung dịch làm sạch dạng sương đều lên kính, xịt xong lau là hết vết.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau sạch không vệt, nhưng không có sẵn dung dịch — em cần món phun dung dịch lên kính trước đã.",
+        "khan_uot": "Khăn ướt đã tẩm sẵn dung dịch, lau tay mặt thì nhanh, nhưng không phun được lên mặt kính cao rộng.",
+        "tam_bong_hai": "Tấm bọt biển cọ rửa cùng nước, không phun được dung dịch.",
+        "binh_nuoc": "Bình nước đựng nước uống, không có vòi xịt dung dịch làm sạch.",
+        "nen": "Nến thắp sáng khi mất điện, không làm sạch được kính."
+      }
+    },
+    {
+      "id": "t3h007",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "assemble_bamboo_grill_nails",
+      "customer": {
+        "name": "Anh Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tôi dựng giàn tre để treo đồ nướng ngoài bãi cỏ, đinh đã mua sẵn đầy đủ. Cho tôi món đóng được đinh xuyên qua tre.",
+      "choices": [
+        "bua_nho",
+        "day_thun",
+        "tua_vit",
+        "bang_keo_hai_mat",
+        "dao_roc_giay",
+        "thuong_day"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "Búa nhỏ đóng đinh xuyên qua tre để dựng giàn — anh có đinh sẵn, chỉ thiếu búa.",
+      "wrongExplanations": {
+        "day_thun": "Dây thun buộc được tre, nhưng anh đã mua sẵn đinh và muốn đóng đinh — dây thun không đóng đinh được.",
+        "tua_vit": "Tua vít vặn ốc, không đóng được đinh xuyên tre.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán hai bề mặt, không đóng được đinh.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không đóng đinh được.",
+        "thuong_day": "Thước dây đo độ dài, không đóng được đinh."
+      }
+    },
+    {
+      "id": "t3h008",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "relight_camping_stove",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Bếp cắm trại vừa tắt phụt, may là chỗ để bếp đã được che gió kỹ. Cho tôi món nhỏ gọn nhét túi áo được, tạo lửa để nhóm lại bếp.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "binh_xit_da_nang",
+        "dao_roc_giay",
+        "thuong_day"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "Hộp quẹt tạo lửa để nhóm lại bếp, nhỏ gọn nhét túi áo — chỗ bếp đã che gió nên không lo tắt.",
+      "wrongExplanations": {
+        "nen": "Nến cần lửa mới cháy, không tự tạo ra lửa để nhóm bếp.",
+        "den_pin": "Đèn pin không tạo lửa, lại cần pin — không nhóm được bếp.",
+        "binh_xit_da_nang": "Bình xịt phun dung dịch làm sạch, không tạo lửa.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không tạo được lửa.",
+        "thuong_day": "Thước dây đo độ dài, không tạo được lửa."
+      }
+    },
+    {
+      "id": "t3h009",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "group_light_no_hands_holding",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Tối ở bãi trại, cả nhóm ngồi kể chuyện, không ai muốn cầm đèn suốt buổi. Cho tôi thứ thắp lên là sáng, đặt giữa vòng là cả nhóm thấy nhau, đồ châm lửa thì nhóm tôi có sẵn.",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "hop_quet",
+        "pin_tieu",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nen",
+      "explanation": "Nến thắp lên đặt giữa vòng là cả nhóm thấy nhau, đứng yên một chỗ không ai phải cầm.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin phải có người cầm suốt buổi — ông nói cả nhóm không ai muốn cầm đèn.",
+        "den_doi_dau": "Đèn đội đầu sáng theo hướng mặt người đội, không chiếu sáng giữa vòng cho cả nhóm.",
+        "hop_quet": "Hộp quẹt chỉ tạo lửa nhỏ để châm, không tự phát sáng — không phải thứ soi sáng được.",
+        "pin_tieu": "Pin không tự phát sáng, cần gắn vào đèn — mà nhóm ông không muốn cầm đèn.",
+        "tui_giu_nhiet": "Túi giữ nhiệt giữ đồ ăn nóng lạnh, không phát ra ánh sáng."
+      }
+    },
+    {
+      "id": "t3h010",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "protect_soft_pastry_rigid_lid",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi mua bánh su kem đi tặng người quen, túi sẽ bị xếp chồng với đồ khác trong xe. Cho tôi món đựng có thành cứng giữ bánh không bị bẹp, nắp phải khít để kem không chảy lọt ra.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "tui_vai",
+        "kep_tui",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín thành cứng giữ nguyên hình dáng, nắp khít giữ kem không chảy — bánh su kem đến nơi còn nguyên.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip kín nhưng thành mềm, túi bị xếp chồng là bánh su kem bị bẹp.",
+        "tui_giu_nhiet": "Túi giữ nhiệt thành mềm, giữ nhiệt được nhưng không bảo vệ bánh khỏi bị ép bẹp.",
+        "tui_vai": "Túi vải không có thành cứng, cũng không kín, kem có thể chảy ra.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải món đựng có thành cứng.",
+        "binh_xit_da_nang": "Bình xịt đa năng phun dung dịch làm sạch, không đựng được đồ ăn."
+      }
+    },
+    {
+      "id": "t3h011",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "reseal_opened_snack_bag",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Túi bánh quy nhà tôi mở ra rồi ăn dở, muốn miệng túi kín lại cho bánh khỏi bị ẩm, chứ không định chuyển bánh sang túi khác đâu.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "day_thun",
+        "hop_kin",
+        "tui_vai",
+        "nen"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "Kẹp túi kẹp chặt miệng túi bánh đang mở cho kín lại, bánh không bị ẩm, không cần chuyển đi đâu.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip là cái túi khác — cô nói không chuyển bánh sang túi khác, nên nó không giúp được túi bánh đang mở.",
+        "day_thun": "Dây thun buộc được miệng túi nhưng không kín như kẹp, bánh vẫn dễ bị ẩm.",
+        "hop_kin": "Hộp kín đựng bánh được nhưng phải chuyển bánh sang hộp — cô muốn giữ nguyên túi đang mở.",
+        "tui_vai": "Túi vải là túi đựng khác, không làm kín được miệng túi bánh quy.",
+        "nen": "Nến thắp sáng, không giúp miệng túi kín lại."
+      }
+    },
+    {
+      "id": "t3h012",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "portion_snacks_see_through_sealed",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Tôi chia phần hạt điều cho mỗi người một gói nhỏ, cần túi nhìn thấy bên trong để dán tên, kéo khóa kín cho hạt không bị ẩm, gọn nhẹ nhét balo được.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "tui_giu_nhiet",
+        "thuong_day"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip trong suốt nhìn thấy hạt để dán tên, kéo khóa kín chống ẩm, mỏng gọn nhét balo.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng được nhưng thành cứng chiếm chỗ cố định, không gọn nhẹ nhét balo khi chia nhiều phần.",
+        "tui_vai": "Túi vải không trong suốt để nhìn thấy bên trong, cũng không kín khóa.",
+        "kep_tui": "Kẹp túi kẹp miệng túi có sẵn, không phải túi để đựng phần hạt điều.",
+        "tui_giu_nhiet": "Túi giữ nhiệt thành dày cồng, không trong suốt, không gọn để chia nhiều phần nhỏ.",
+        "thuong_day": "Thước dây đo độ dài, không đựng được hạt điều."
+      }
+    },
+    {
+      "id": "t3h013",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "block_food_smell_rigid_stackable",
+      "customer": {
+        "name": "Bác Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Tôi cất hành khô thái sẵn trong tủ lạnh, không muốn cả tủ ám mùi hành. Cho tôi món đựng kín mùi, thành cứng để chồng lên nhau được.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_giu_nhiet",
+        "tui_vai",
+        "tua_vit"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "Hộp kín nắp khít giữ mùi không lọt ra, thành cứng chồng lên nhau chắc chắn trong tủ lạnh.",
+      "wrongExplanations": {
+        "tui_zip": "Túi zip kín mùi được nhưng thành mềm, không chồng đè chắc chắn như đồ thành cứng.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã mở, không phải món đựng có thành cứng.",
+        "tui_giu_nhiet": "Túi giữ nhiệt thành mềm, giữ nhiệt được nhưng không cứng để chồng lên nhau.",
+        "tui_vai": "Túi vải không kín, mùi hành vẫn ám ra tủ lạnh.",
+        "tua_vit": "Tua vít vặn ốc, không đựng được đồ ăn."
+      }
+    },
+    {
+      "id": "t3h014",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "keep_documents_dry_flat",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Hộ chiếu và giấy tờ quan trọng của tôi để ngăn tủ sợ ẩm mốc. Cho tôi món mỏng phẳng nhét vừa ngăn kéo, kéo kín chống nước cho giấy tờ.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "tui_giu_nhiet",
+        "nen"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "Túi zip mỏng phẳng nhét vừa ngăn kéo, kéo kín chống nước, hộ chiếu không sợ ẩm mốc.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng kín được nhưng thành cứng cồng, không mỏng phẳng như cô muốn.",
+        "tui_vai": "Túi vải không kín nước, giấy tờ vẫn bị ẩm.",
+        "kep_tui": "Kẹp túi kẹp miệng túi đã có sẵn, không phải món đựng giấy tờ.",
+        "tui_giu_nhiet": "Túi giữ nhiệt thành dày cồng, không mỏng phẳng để cất giấy tờ.",
+        "nen": "Nến thắp sáng, không bảo quản được giấy tờ."
+      }
+    },
+    {
+      "id": "t3h015",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "keep_fish_cold_hours",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tôi mua cá về nhưng tối mới kịp nấu, cần món giữ cá lạnh được vài tiếng chờ tới tối, mang vác càng nhẹ càng tốt.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "binh_nuoc",
+        "tui_vai",
+        "kep_tui",
+        "thuong_day"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "Túi giữ nhiệt giữ cá lạnh được nhiều giờ tới tối, thành dày cách nhiệt mà vẫn nhẹ.",
+      "wrongExplanations": {
+        "hop_kin": "Hộp kín đựng cá được nhưng không giữ lạnh được nhiều giờ — nó kín mùi chứ không cách nhiệt.",
+        "binh_nuoc": "Bình nước đựng nước uống, không giữ được cá lạnh.",
+        "tui_vai": "Túi vải không kín, không giữ lạnh được cá.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không giữ được cá lạnh nhiều giờ.",
+        "thuong_day": "Thước dây đo độ dài, không bảo quản được thực phẩm."
+      }
+    },
+    {
+      "id": "t3h016",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_mua",
+      "intentKey": "cover_body_head_riding_hands_free",
+      "customer": {
+        "name": "Cậu Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "Tôi chở cháu nhỏ sau xe máy trong mưa to, tay phải giữ lái. Cho tôi món che được cả người lẫn đầu cho tôi, mà hai tay vẫn làm chủ được xe.",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_zip",
+        "den_doi_dau",
+        "bua_nho"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "Áo mưa có mũ che cả thân và đầu, hai tay rảnh hoàn toàn để giữ lái.",
+      "wrongExplanations": {
+        "o_che_mua": "Ô che mưa cần ít nhất một tay cầm — cậu đang giữ lái thì không cầm ô được.",
+        "ung_cao_su": "Ủng chỉ giữ chân khô, không che được người và đầu.",
+        "tui_zip": "Túi zip đựng đồ nhỏ, không che mưa được.",
+        "den_doi_dau": "Đèn đội đầu soi sáng, không che mưa.",
+        "bua_nho": "Búa nhỏ đóng đinh, không che mưa được."
+      }
+    },
+    {
+      "id": "t3h017",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_mua",
+      "intentKey": "wade_knee_deep_flood_dry_feet",
+      "customer": {
+        "name": "Cô Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "Con hẻm về nhà tôi ngập nước tới gần gối, đầu tôi đã có mũ áo mưa che rồi, chỉ lo mỗi đôi chân. Cho tôi món giữ chân khô hoàn toàn khi lội qua.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "gang_tay_cao_su",
+        "kep_tui",
+        "thuong_day"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Ủng cao su giữ chân khô hoàn toàn, đi qua nước ngập bùn lầy không trơn trượt.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa che thân và đầu nhưng không giúp gì khi đường ngập — chân cô vẫn ướt.",
+        "o_che_mua": "Ô che mưa từ trên xuống, không giữ chân khô khi lội trong nước.",
+        "gang_tay_cao_su": "Găng tay cao su bảo vệ tay, không giữ được chân khô.",
+        "kep_tui": "Kẹp túi kẹp miệng túi, không liên quan việc lội nước.",
+        "thuong_day": "Thước dây đo độ dài, không giữ chân khô."
+      }
+    },
+    {
+      "id": "t3h018",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "cut_fabric_curved_pattern",
+      "customer": {
+        "name": "Cô Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "Tôi cần cắt tấm vải lót theo đường cong đã vẽ sẵn để vá chiếc túi đi làm, đường cắt phải chính xác từng li theo nét vẽ.",
+      "choices": [
+        "keo_nho",
+        "dao_roc_giay",
+        "keo_dan_giay",
+        "day_thun",
+        "tua_vit",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Kéo nhỏ cắt vải theo đường thẳng hay cong đều được, tạo mẫu chính xác theo nét vẽ là sở trường của nó.",
+      "wrongExplanations": {
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng như giấy, băng keo, thùng carton — cắt vải theo đường cong chính xác từng li không phải việc của nó.",
+        "keo_dan_giay": "Keo dán giấy dán vật nhẹ, không cắt được tấm vải theo nét vẽ.",
+        "day_thun": "Dây thun buộc cột, không cắt được vải.",
+        "tua_vit": "Tua vít vặn ốc, không cắt được vải.",
+        "bang_keo_trong": "Băng keo trong dán một mặt, không cắt được tấm vải theo đường cong."
+      }
+    },
+    {
+      "id": "t3h019",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "remove_screws_replace_hinge",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cái bản lề tủ đồ ở phòng làm việc đã lệch hẳn, tôi định tháo bốn con ốc ra để thay bản lề mới. Cho tôi món tháo được ốc.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "bang_keo_hai_mat",
+        "dao_roc_giay",
+        "keo_dan_giay",
+        "thuong_day"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít tháo và siết ốc — bốn con ốc của bản lề cần đúng nó để tháo ra thay mới.",
+      "wrongExplanations": {
+        "bua_nho": "Búa đóng và gỡ đinh, không dùng cho ốc vít.",
+        "bang_keo_hai_mat": "Băng keo hai mặt dán cố định, không tháo được ốc, sau này muốn thay bản lề còn khó gỡ.",
+        "dao_roc_giay": "Dao rọc giấy cắt vật liệu mỏng, không tháo được ốc.",
+        "keo_dan_giay": "Keo dán giấy dán vật nhẹ, không tháo được ốc.",
+        "thuong_day": "Thước dây đo độ dài, không tháo được ốc."
+      }
+    },
+    {
+      "id": "t3h020",
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "keep_hands_dry_washing_firm_grip",
+      "customer": {
+        "name": "Chị Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi phụ trách rửa cốc ly ở pantry công ty, nước bẩn ngấm vào móng tay suốt. Cho tôi món giữ tay khô khi rửa, mà vẫn cầm nắm cốc chắc chắn.",
+      "choices": [
+        "gang_tay_cao_su",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "khan_uot",
+        "binh_nuoc",
+        "nen"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Găng tay cao su chống nước giữ tay khô khi rửa, ôm sát tay nên vẫn cầm nắm cốc chắc.",
+      "wrongExplanations": {
+        "khan_microfiber": "Khăn microfiber lau khô tay sau khi rửa, không giữ tay khô trong lúc rửa — chị cần thứ mang vào tay trước khi chạm nước bẩn.",
+        "tam_bong_hai": "Tấm bọt biển cọ rửa cùng nước, không bảo vệ tay khỏi ngấm nước bẩn.",
+        "khan_uot": "Khăn ướt lau sạch tay mặt, không giữ tay khô khi rửa cốc.",
+        "binh_nuoc": "Bình nước đựng nước uống, không bảo vệ tay khi rửa.",
+        "nen": "Nến thắp sáng, không giúp gì việc rửa cốc."
+      }
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_fix_glasses_hinge",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Cái kính lão của tôi bản lề lỏng, kính cứ xệ xuống nhìn mờ mắt. Ốc nhỏ như hạt cát, cần món siết lại cho kính ngồi chắc trên mặt.",
+      "choices": [
+        "day_thun",
+        "tua_vit",
+        "bua_nho",
+        "keo_nho",
+        "dao_roc_giay",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "Tua vít mũi nhỏ siết được con ốc bản lề kính, kính ngồi chắc, gập gọn như cũ.",
+      "wrongExplanations": {
+        "bua_nho": "Búa nhỏ thô quá, gõ vào kính là nứt gọng.",
+        "keo_dan_giay": "Keo dán giấy dán được nhưng bản lề cứng luôn, kính không gập lên được.",
+        "dao_roc_giay": "Dao rọc giấy không siết được ốc nhỏ.",
+        "keo_nho": "Kéo nhỏ không siết ốc.",
+        "day_thun": "Dây thun buộc tạm được nhưng đeo lên mặt thì kỳ lắm."
+      },
+      "id": "t3h021"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "tape_measure_clothes_rack_height",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Tôi định tự làm giàn phơi đồ ngoài ban công, muốn phơi chăn gối mà không quét đất, nhưng cao quá thì với không tới. Món nào giúp tôi tính đúng độ cao giàn?",
+      "choices": [
+        "thuong_day",
+        "bua_nho",
+        "day_thun",
+        "tam_bong_hai",
+        "keo_dan_giay",
+        "tua_vit"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "Thước dây đo từ sàn lên trần chính xác, tính độ cao giàn phơi vừa phơi chăn vừa với tới.",
+      "wrongExplanations": {
+        "tua_vit": "Tua vít vặn ốc giàn được, không đo được độ cao.",
+        "bua_nho": "Búa nhỏ đóng giàn được, không đo được.",
+        "keo_dan_giay": "Keo dán giấy không đo được.",
+        "day_thun": "Dây thun co giãn, đo độ cao thì sai số.",
+        "tam_bong_hai": "Tấm bọt biển không đo được."
+      },
+      "id": "t3h022"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "lighter_seal_rope_end_fraying",
+      "customer": {
+        "name": "Chú Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tôi buộc dây dù cho mái hiên, đầu dây cứ tưa ra từng sợi, lọt qua nút thắt. Cần món hơ đầu dây cho chảy dính lại, không tưa nữa.",
+      "choices": [
+        "nen",
+        "bua_nho",
+        "tua_vit",
+        "keo_dan_giay",
+        "dao_roc_giay",
+        "hop_quet"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "Hộp quẹt lửa chỉnh được ngọn lửa nhỏ, hơ đều đầu dây dù cho chảy dính, không tưa.",
+      "wrongExplanations": {
+        "nen": "Nến lửa nhỏ và rung, hơ đầu dây dù không đủ nóng đều.",
+        "bua_nho": "Búa nhỏ không hơ được dây.",
+        "tua_vit": "Tua vít không hơ được dây.",
+        "dao_roc_giay": "Dao rọc giấy cắt lại được nhưng đầu dây vẫn tưa tiếp.",
+        "keo_dan_giay": "Keo dán giấy dán tạm được nhưng ra nắng mưa là bong."
+      },
+      "id": "t3h023"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "lighter_light_oil_lamp_outage",
+      "customer": {
+        "name": "Ông Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Mưa bão tối qua, điện cắt từ chiều tới giờ chưa có. Nhà tôi còn cái đèn dầu cũ của ba tôi để lại, muốn thắp lên cho có ánh sáng đọc báo.",
+      "choices": [
+        "bua_nho",
+        "hop_quet",
+        "pin_tieu",
+        "den_doi_dau",
+        "den_pin",
+        "nen"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "Hộp quẹt châm tim đèn dầu, đèn lên ngọn vàng ấm, đọc báo thoải mái cả buổi bão.",
+      "wrongExplanations": {
+        "nen": "Nến tự cháy được nhưng không châm được ngọn đèn dầu, lửa quẹt mới châm được vào tim.",
+        "bua_nho": "Búa nhỏ không thắp đèn được.",
+        "den_pin": "Đèn pin pin nhà tôi yếu rồi, chiếu được một lúc lại lụt.",
+        "den_doi_dau": "Đèn đội đầu cũng ăn pin, đang bão không có pin mới mà thay.",
+        "pin_tieu": "Pin tiểu không thắp được đèn dầu."
+      },
+      "id": "t3h024"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "spray_bottle_oil_baking_mold",
+      "customer": {
+        "name": "Chị Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Tôi hay nướng bánh bằng khuôn hoa, bánh dính khuôn là nát mất hình. Cần món phun dầu mỏng đều lòng khuôn trước khi đổ bột.",
+      "choices": [
+        "binh_nuoc",
+        "tam_bong_hai",
+        "binh_xit_da_nang",
+        "khan_uot",
+        "tui_zip",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "Bình xịt đa năng phun dầu thành lớp sương mỏng đều khắp lòng khuôn, bánh ra trọn hình.",
+      "wrongExplanations": {
+        "binh_nuoc": "Bình nước không phun được dầu.",
+        "tam_bong_hai": "Tấm bọt biển thấm dầu quét được nhưng lớp dầu dày không đều, bánh vẫn dính.",
+        "khan_uot": "Khăn ướt có sẵn nước, quét dầu được nhưng lớp dầu loang không đều.",
+        "tui_zip": "Túi zip không phun dầu.",
+        "dao_roc_giay": "Dao rọc giấy không giúp gì."
+      },
+      "id": "t3h025"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "candle_bedside_kid_afraid_dark",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "Cháu tôi mới về nhà bà ngủ, đêm nào cũng sợ tối khóc. Đèn pin cầm tay thì nó cầm một hồi lại ngủ quên tắt, sáng ra hết pin. Cần món ánh sáng dịu để qua đêm.",
+      "choices": [
+        "hop_quet",
+        "den_pin",
+        "pin_tieu",
+        "nen",
+        "den_doi_dau",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nen",
+      "explanation": "Nến đặt trên kệ cao, ngọn lửa dịu cả đêm, cháu ngủ yên không sợ tối nữa.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin sáng gắt và cần người cầm, cháu ngủ quên là phòng tối thui.",
+        "den_doi_dau": "Đèn đội đầu đội trên đầu mới sáng, đặt xuống là tắt.",
+        "pin_tieu": "Pin tiểu không phải đèn.",
+        "hop_quet": "Hộp quẹt không phải đèn.",
+        "tui_giu_nhiet": "Túi giữ nhiệt không phát sáng."
+      },
+      "id": "t3h026"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "candle_altar_evening_offering",
+      "customer": {
+        "name": "Bác Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Nhà tôi có bàn thờ gia tiên, tối nào tôi cũng thắp nén nhang với ánh sáng nhỏ cho ấm cúng. Cần món ánh sáng đặt yên trên bàn thờ cháy được lâu.",
+      "choices": [
+        "pin_tieu",
+        "den_doi_dau",
+        "nen",
+        "den_pin",
+        "bua_nho",
+        "hop_quet"
+      ],
+      "correctItemId": "nen",
+      "explanation": "Nến ngọn lửa vàng ấm, đặt yên trên bàn thờ, cháy đều cả buổi tối.",
+      "wrongExplanations": {
+        "den_pin": "Đèn pin ánh sáng trắng lạnh, đặt bàn thờ thì không trang nghiêm.",
+        "den_doi_dau": "Đèn đội đầu là đồ làm việc, không đặt lên bàn thờ được.",
+        "pin_tieu": "Pin tiểu không phải đèn.",
+        "hop_quet": "Hộp quẹt tạo lửa nhưng cháy không lâu.",
+        "bua_nho": "Búa nhỏ không phát sáng."
+      },
+      "id": "t3h027"
+    },
+    {
+      "tier": 3,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hammer_seat_loose_axe_handle",
+      "customer": {
+        "name": "Anh Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Cái búa đập đinh của tôi cán lỏng, đập mấy cái là đầu búa chệch ra, sợ văng vào chân. Không muốn mua mới, có món nào làm cho cán đầu búa chặt lại không?",
+      "choices": [
+        "bang_keo_hai_mat",
+        "day_thun",
+        "keo_dan_giay",
+        "tua_vit",
+        "bua_nho",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "Búa nhỏ gõ nhẹ vào đầu cán, mộng gỗ chặt lại như mới, đập cả ngày không văng.",
+      "wrongExplanations": {
+        "tua_vit": "Tua vít không có ốc để vặn trên cán búa.",
+        "keo_dan_giay": "Keo dán giấy dán tạm được nhưng đập mạnh vài cái là đầu búa vẫn văng.",
+        "dao_roc_giay": "Dao rọc giấy không giúp cán búa.",
+        "day_thun": "Dây thun quấn tạm được nhưng đập mạnh là tuột, nguy hiểm.",
+        "bang_keo_hai_mat": "Băng keo hai mặt không chịu nổi lực đập."
+      },
+      "id": "t3h028"
+    }
+  ]
+}

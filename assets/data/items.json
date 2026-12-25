@@ -1,0 +1,514 @@
+{
+  "items": [
+    {
+      "id": "ao_mua_co_mu",
+      "name": "Áo mưa có mũ",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "ao_mua_co_mu"
+      },
+      "shortTrait": "Che đầu lẫn người, rảnh cả hai tay",
+      "traits": [
+        "Mặc lên người, che được cả thân và đầu nhờ mũ liền",
+        "Hai tay hoàn toàn rảnh khi đi trong mưa",
+        "Không giúp gì khi đường ngập nước",
+        "Gấp lại mang theo được nhưng cồng hơn ô"
+      ]
+    },
+    {
+      "id": "o_che_mua",
+      "name": "Ô che mưa",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "o_che_mua"
+      },
+      "shortTrait": "Che mưa nắng gọn nhẹ, cần một tay cầm",
+      "traits": [
+        "Che mưa và che nắng tốt cho một người đi bộ",
+        "Phải dùng ít nhất một tay để cầm",
+        "Gấp gọn bỏ được vào túi xách",
+        "Khó dùng khi tay đang bê xách nhiều đồ"
+      ]
+    },
+    {
+      "id": "ung_cao_su",
+      "name": "Ủng cao su",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "ung_cao_su"
+      },
+      "shortTrait": "Giữ chân khô, đi được đường ngập",
+      "traits": [
+        "Giữ chân khô hoàn toàn khi đi mưa hoặc đường ngập",
+        "Đi được qua vũng, bùn lầy không trơn trượt",
+        "Không che được người hay đầu",
+        "Chỉ mang đi khi cần, không dùng hàng ngày trong nhà"
+      ]
+    },
+    {
+      "id": "tui_zip",
+      "name": "Túi zip",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_zip"
+      },
+      "shortTrait": "Đóng kín chống nước cho đồ nhỏ, không cứng",
+      "traits": [
+        "Kéo khóa đóng kín miệng túi, chống nước tốt",
+        "Trong suốt nhìn thấy đồ bên trong",
+        "Thành mềm, bị ép mạnh có thể móp đồ đựng bên trong",
+        "Phù hợp đồ nhỏ: giấy tờ, thiết bị nhỏ, đồ ăn khô"
+      ]
+    },
+    {
+      "id": "den_pin",
+      "name": "Đèn pin",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "den_pin"
+      },
+      "shortTrait": "Soi đường trong tối, cầm một tay",
+      "traits": [
+        "Soi sáng một hướng trong bóng tối",
+        "Cầm bằng tay, hướng được ánh sáng theo ý",
+        "Gọn bỏ túi được, cần pin để hoạt động",
+        "Không có giá đỡ, không tự đứng chiếu sáng"
+      ]
+    },
+    {
+      "id": "pin_tieu",
+      "name": "Pin tiểu",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "pin_tieu"
+      },
+      "shortTrait": "Cấp điện cho đèn pin, thiết bị nhỏ",
+      "traits": [
+        "Nguồn điện cho đèn pin và các thiết bị dùng pin tiểu",
+        "Không tự phát sáng",
+        "Dự trữ được lâu, cần cho lúc mất điện",
+        "Không dùng được cho đồ cắm điện trực tiếp"
+      ]
+    },
+    {
+      "id": "dao_roc_giay",
+      "name": "Dao rọc giấy",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "dao_roc_giay"
+      },
+      "shortTrait": "Rọc giấy, cắt băng keo, mở thùng",
+      "traits": [
+        "Cắt và rọc vật liệu mỏng: giấy, băng keo, thùng carton",
+        "Lưỡi sắc, có thể thu ngắn lưỡi khi không dùng",
+        "Không cắt được vật cứng như gỗ, kim loại, nhựa dày",
+        "Không dùng để vặn ốc hay đóng đinh"
+      ]
+    },
+    {
+      "id": "bang_keo_trong",
+      "name": "Băng keo trong",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "bang_keo_trong"
+      },
+      "shortTrait": "Dán giấy, vá rách nhẹ, dán một mặt",
+      "traits": [
+        "Dán một mặt, keo nhìn thấy được sau khi dán",
+        "Dán giấy, bịt chỗ rách nhẹ, che mối nối",
+        "Chống thấm nước ở chỗ được dán",
+        "Không dán được hai bề mặt vào nhau mà không lộ keo"
+      ]
+    },
+    {
+      "id": "khan_microfiber",
+      "name": "Khăn microfiber",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "khan_microfiber"
+      },
+      "shortTrait": "Lau sạch không để vệt, thấm nước, khô nhanh",
+      "traits": [
+        "Thấm hút nước mạnh, lau sạch bụi và vết nước không để vệt",
+        "Khô nhanh sau khi dùng, giặt lại dùng lại được",
+        "Không chứa hóa chất tẩy, không làm xước bề mặt",
+        "Không có sẵn dung dịch, phải dùng kèm nước hoặc chất lau"
+      ]
+    },
+    {
+      "id": "hop_kin",
+      "name": "Hộp kín",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "hop_kin"
+      },
+      "shortTrait": "Thành cứng, nắp kín, giữ đồ ăn không bị bẹp",
+      "traits": [
+        "Thành cứng giữ nguyên hình dáng, bị ép cũng không móp đồ bên trong",
+        "Nắp kín giữ hơi nước, mùi không lọt ra vào",
+        "Đựng đồ ăn, đồ dễ vỡ được bảo vệ tốt",
+        "Không co giãn, chiếm chỗ cố định kể cả khi rỗng"
+      ]
+    },
+    {
+      "id": "tui_vai",
+      "name": "Túi vải",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_vai"
+      },
+      "shortTrait": "Đựng đồ chắc, gấp gọn, không kín nước",
+      "traits": [
+        "Đựng được nhiều đồ, chịu lực tốt, dùng lại nhiều lần",
+        "Gấp gọn mang theo khi đi chợ, đi siêu thị",
+        "Không kín nước, không có thành cứng",
+        "Không bảo vệ đồ dễ vỡ khi bị ép"
+      ]
+    },
+    {
+      "id": "kep_tui",
+      "name": "Kẹp túi",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "kep_tui"
+      },
+      "shortTrait": "Kẹp kín miệng túi đã mở, giữ đồ không đổ",
+      "traits": [
+        "Kẹp chặt miệng túi mềm đã mở cho kín lại",
+        "Giữ đồ ăn gói trong túi không đổ ra, hạn chế không khí vào",
+        "Nhỏ gọn, dùng lại được nhiều lần",
+        "Không làm túi kín nước hoàn toàn như kéo khóa, không tự đứng"
+      ]
+    },
+    {
+      "id": "den_doi_dau",
+      "name": "Đèn đội đầu",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "den_doi_dau"
+      },
+      "shortTrait": "Soi sáng rảnh cả hai tay, đội trên trán",
+      "traits": [
+        "Đội trên trán, ánh sáng theo hướng mặt nhìn",
+        "Rảnh hoàn toàn cả hai tay khi làm việc trong tối",
+        "Cần pin để hoạt động",
+        "Không chiếu được hướng khác với hướng mặt quay"
+      ]
+    },
+    {
+      "id": "tui_giu_nhiet",
+      "name": "Túi giữ nhiệt",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_giu_nhiet"
+      },
+      "shortTrait": "Giữ đồ ăn nóng/lạnh nhiều giờ khi mang đi",
+      "traits": [
+        "Giữ đồ ăn còn nóng hoặc còn lạnh trong nhiều giờ",
+        "Thành dày cách nhiệt, mang đi xa được",
+        "Thành mềm, không bảo vệ đồ bị ép bẹp như hộp cứng",
+        "Không tự làm nóng hay làm lạnh đồ, chỉ giữ nhiệt độ sẵn có"
+      ]
+    },
+    {
+      "id": "nut_tai_chong_on",
+      "name": "Nút tai chống ồn",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "nut_tai_chong_on"
+      },
+      "shortTrait": "Bịt tai giảm ồn, nhỏ gọn mang theo",
+      "traits": [
+        "Bịt vào tai, giảm tiếng ồn quanh giúp dễ ngủ hoặc tập trung",
+        "Rất nhỏ gọn, bỏ túi mang theo mọi lúc",
+        "Không phát âm thanh, không bịt được hoàn toàn mọi tạp âm",
+        "Không che được tiếng ồn rung truyền qua giường tường"
+      ]
+    },
+    {
+      "id": "bang_keo_hai_mat",
+      "name": "Băng keo hai mặt",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "bang_keo_hai_mat"
+      },
+      "shortTrait": "Dán hai vật vào nhau, keo không lộ mặt ngoài",
+      "traits": [
+        "Dán cố định hai bề mặt vào nhau mà không thấy keo ở mặt ngoài",
+        "Không cần đục lỗ hay đóng đinh",
+        "Tháo ra khó, có thể bóc theo bề mặt dán",
+        "Không dùng để dán giấy lên giấy như keo dán giấy thông thường"
+      ]
+    },
+    {
+      "id": "gang_tay_cao_su",
+      "name": "Găng tay cao su",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "gang_tay_cao_su"
+      },
+      "shortTrait": "Bảo vệ tay khô khi rửa, chống nước",
+      "traits": [
+        "Chống nước, giữ tay khô khi rửa bát, lau dọn, tiếp xúc hóa chất nhẹ",
+        "Ôm sát tay, vẫn cầm nắm được đồ vật",
+        "Không giữ ấm tay khi trời lạnh",
+        "Không dùng được cho việc cần cảm nhận độ mịn bề mặt"
+      ]
+    },
+    {
+      "id": "day_thun",
+      "name": "Dây thun",
+      "tier": 1,
+      "unlockAt": 5,
+      "icon": {
+        "kind": "custom",
+        "value": "day_thun"
+      },
+      "shortTrait": "Buộc, cột, co giãn giữ chặt",
+      "traits": [
+        "Co giãn, buộc chặt nhiều vật lại với nhau",
+        "Buộc được miệng túi, cuộn giấy, bó đồ",
+        "Không dính bề mặt, không để lại vết keo",
+        "Không kín như kéo khóa hay nắp đậy"
+      ]
+    },
+    {
+      "id": "keo_dan_giay",
+      "name": "Keo dán giấy",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "keo_dan_giay"
+      },
+      "shortTrait": "Dán giấy với giấy chắc, không chịu lực nặng",
+      "traits": [
+        "Dán giấy với giấy, bìa carton mỏng, khô nhanh",
+        "Chỉ dán được vật nhẹ, không chịu được lực kéo nặng",
+        "Không dán được hai bề mặt cứng vào nhau lâu bền",
+        "Keo lộ ra ngoài nếu dán hai vật, không kín nước"
+      ]
+    },
+    {
+      "id": "keo_nho",
+      "name": "Kéo nhỏ",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "keo_nho"
+      },
+      "shortTrait": "Cắt giấy, vải, chỉ theo ý",
+      "traits": [
+        "Cắt được giấy, vải, chỉ, băng keo theo đường thẳng hoặc cong",
+        "Tạo hình, cắt mẫu chính xác theo đường vẽ",
+        "Không cắt được vật cứng như nhựa dày, kim loại",
+        "Không dán hay nối được vật liệu"
+      ]
+    },
+    {
+      "id": "mu_rong_vanh",
+      "name": "Mũ rộng vành",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "mu_rong_vanh"
+      },
+      "shortTrait": "Che nắng rộng, đội rảnh tay",
+      "traits": [
+        "Che nắng cho mặt, cổ, gáy nhờ vành rộng",
+        "Đội trên đầu, hai tay rảnh khi ra nắng",
+        "Thoáng mát, phù hợp đi nắng lâu",
+        "Không che được mưa to, không che thân người"
+      ]
+    },
+    {
+      "id": "binh_nuoc",
+      "name": "Bình nước",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "binh_nuoc"
+      },
+      "shortTrait": "Đựng nước kín nắp, mang theo người",
+      "traits": [
+        "Đựng nước uống, nắp kín không đổ ra ngoài khi di chuyển",
+        "Mang theo người khi đi học, đi làm, đi chơi",
+        "Không giữ được nước nóng hay lạnh lâu",
+        "Không lọc hay làm sạch nước"
+      ]
+    },
+    {
+      "id": "khan_uot",
+      "name": "Khăn ướt",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "khan_uot"
+      },
+      "shortTrait": "Lau sạch không cần nước, dùng một lần",
+      "traits": [
+        "Lau sạch tay, mặt, bề mặt nhanh không cần nước",
+        "Đã tẩm sẵn dung dịch, dùng một lần rồi bỏ",
+        "Không thấm hút lượng nước lớn như khăn khô",
+        "Không dùng để cọ rửa vật cứng cần lực chà"
+      ]
+    },
+    {
+      "id": "tam_bong_hai",
+      "name": "Tấm bọt biển",
+      "tier": 2,
+      "unlockAt": 15,
+      "icon": {
+        "kind": "custom",
+        "value": "tam_bong_hai"
+      },
+      "shortTrait": "Cọ rửa với nước, thấm, tạo bọt",
+      "traits": [
+        "Cọ rửa bề mặt với nước và xà phòng, tạo bọt tốt",
+        "Thấm nước, mềm, không làm xước bề mặt",
+        "Không lau khô được, ẩm sau khi dùng",
+        "Không dùng được khi không có nước"
+      ]
+    },
+    {
+      "id": "bua_nho",
+      "name": "Búa nhỏ",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "bua_nho"
+      },
+      "shortTrait": "Đóng gỡ đinh, sửa đồ gỗ nhẹ",
+      "traits": [
+        "Đóng và gỡ đinh, sửa chữa đồ gỗ nhẹ",
+        "Không dùng cho ốc vít",
+        "Cần lực và không gian vung tay",
+        "Không đo, cắt hay dán được vật liệu"
+      ]
+    },
+    {
+      "id": "tua_vit",
+      "name": "Tua vít",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "tua_vit"
+      },
+      "shortTrait": "Vặn ốc, tháo lắp đồ dùng vít",
+      "traits": [
+        "Vặn lỏng hoặc siết chặt ốc vít",
+        "Tháo lắp được đồ gia dụng có ốc",
+        "Không đóng được đinh",
+        "Không dùng cho vật liệu chỉ cần dán hay buộc"
+      ]
+    },
+    {
+      "id": "nen",
+      "name": "Nến",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "nen"
+      },
+      "shortTrait": "Sáng không cần pin, đứng yên một chỗ",
+      "traits": [
+        "Cháy sáng khi mất điện, không cần pin hay điện",
+        "Đứng yên một chỗ, không cầm di chuyển soi đường như đèn pin",
+        "Thắp bằng lửa, cần hộp quẹt, sợ gió",
+        "Cháy dần theo thời gian, không dùng được trong phòng kín lâu"
+      ]
+    },
+    {
+      "id": "hop_quet",
+      "name": "Hộp quẹt",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "hop_quet"
+      },
+      "shortTrait": "Tạo lửa đốt nến, nhỏ gọn",
+      "traits": [
+        "Tạo lửa nhỏ để đốt nến, bếp cắm trại",
+        "Rất nhỏ gọn bỏ túi được",
+        "Không tự phát sáng, không thắp sáng được nếu không có vật cháy",
+        "Không dùng được trong gió mạnh nếu không che"
+      ]
+    },
+    {
+      "id": "thuong_day",
+      "name": "Thước dây",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "thuong_day"
+      },
+      "shortTrait": "Đo độ dài chính xác, cuộn gọn",
+      "traits": [
+        "Đo độ dài, khoảng cách chính xác theo vạch đo",
+        "Cuộn gọn bỏ túi, đo được đoạn dài vài mét",
+        "Không cắt, dán hay đánh dấu được vật liệu",
+        "Không đo được khối lượng hay nhiệt độ"
+      ]
+    },
+    {
+      "id": "binh_xit_da_nang",
+      "name": "Bình xịt đa năng",
+      "tier": 3,
+      "unlockAt": 30,
+      "icon": {
+        "kind": "custom",
+        "value": "binh_xit_da_nang"
+      },
+      "shortTrait": "Phun dung dịch làm sạch dạng sương",
+      "traits": [
+        "Phun dung dịch làm sạch, lau kính dạng sương đều",
+        "Đựng được hóa chất tẩy rửa nhẹ, có vòi xịt chỉnh tia",
+        "Không thấm hút hay lau khô, cần khăn lau kèm",
+        "Không dùng để đựng nước uống"
+      ]
+    }
+  ]
+}
