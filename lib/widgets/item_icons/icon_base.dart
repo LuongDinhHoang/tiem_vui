@@ -29,6 +29,44 @@ class IconPalette {
   static const spongeYellow = Color(0xFFE3D27E);
   static const spongeDark = Color(0xFFB98E2F);
   static const wood = Color(0xFFA9763F);
+
+  // Màu bổ sung đồng bộ với ảnh thực tế vật tư (giữ nét ấm retro).
+  static const charcoal = Color(0xFF3A3633);
+  static const slate = Color(0xFF5D5954);
+  static const steel = Color(0xFFC9C7C0);
+  static const steelDark = Color(0xFF8C8982);
+  static const pureWhite = Color(0xFFFAF8F2);
+  static const rainYellow = Color(0xFFF0CB46);
+  static const rainYellowDark = Color(0xFFD6AE2D);
+  static const royalBlue = Color(0xFF28589C);
+  static const navyBlue = Color(0xFF1E3E73);
+  static const skyBlue = Color(0xFF6DAAD4);
+  static const skyBlueDark = Color(0xFF4782B0);
+  static const berryPink = Color(0xFFD94A7B);
+  static const berryPinkDark = Color(0xFFB3325F);
+  static const hotPink = Color(0xFFE84C84);
+  static const hotPinkDark = Color(0xFFC23064);
+  static const vividOrange = Color(0xFFE86C28);
+  static const vividOrangeDark = Color(0xFFC24F15);
+  static const brightRed = Color(0xFFD94436);
+  static const emerald = Color(0xFF1D9E6C);
+  static const spongeGreen = Color(0xFF2C7A42);
+  static const spongeGreenDark = Color(0xFF1E572E);
+  static const limeGreen = Color(0xFF82CF56);
+  static const limeGreenLight = Color(0xFFBBE693);
+  static const limeGreenDark = Color(0xFF5EA83A);
+  static const olive = Color(0xFF6B6A58);
+  static const foamYellow = Color(0xFFEDD64B);
+  static const foamYellowDark = Color(0xFFD4B72A);
+  static const clipCream = Color(0xFFDAD58E);
+  static const clipCreamDark = Color(0xFFB8B26E);
+  static const sprayYellow = Color(0xFFBEBF6A);
+  static const sprayYellowBright = Color(0xFFE3DC3E);
+  static const sprayYellowDark = Color(0xFF989A4B);
+  static const wipeYellow = Color(0xFFF3EC9D);
+  static const wipeYellowDark = Color(0xFFDCD175);
+  static const rubberTan = Color(0xFFE6A357);
+  static const rubberTanDark = Color(0xFFC47D33);
 }
 
 Paint fillPaint(Color color) => Paint()..color = color;

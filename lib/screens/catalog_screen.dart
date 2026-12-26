@@ -8,15 +8,26 @@ import '../widgets/banners/scene_banner.dart';
 import '../widgets/item_icon.dart';
 import '../widgets/retro/gach_bong_background.dart';
 
-class CatalogScreen extends StatelessWidget {
+class CatalogScreen extends StatefulWidget {
   final GameData data;
   final ProgressStore store;
 
   const CatalogScreen({super.key, required this.data, required this.store});
 
   @override
+  State<CatalogScreen> createState() => _CatalogScreenState();
+}
+
+class _CatalogScreenState extends State<CatalogScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: CatalogScreen');
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final unlocked = store.unlockedTier;
+    final unlocked = widget.store.unlockedTier;
     return Scaffold(
       appBar: _buildAppBar(),
       body: GachBongBackground(
@@ -29,7 +40,7 @@ class CatalogScreen extends StatelessWidget {
               const SceneBanner(kind: SceneKind.shelf),
               SizedBox(height: 12 * scale),
               Text(
-                'Đã mở ${store.unlockedItemCount}/30 món',
+                'Đã mở ${widget.store.unlockedItemCount}/30 món',
                 style: TextStyle(
                     fontFamily: 'serif',
                     fontSize: 18 * scale,
@@ -49,7 +60,7 @@ class CatalogScreen extends StatelessWidget {
                 crossAxisSpacing: 10,
                 childAspectRatio: cols == 3 ? 1.3 : 1.2,
                 children: [
-                  for (final item in data.items)
+                  for (final item in widget.data.items)
                     _card(context, item, unlocked, scale),
                 ],
               ),
@@ -86,7 +97,7 @@ class CatalogScreen extends StatelessWidget {
   }
 
   String _milestoneText() {
-    final correct = store.totalCorrect;
+    final correct = widget.store.totalCorrect;
     if (correct >= 30) return 'Kho đã mở hết — quá giỏi!';
     final next = correct >= 15 ? 30 : correct >= 5 ? 15 : 5;
     return 'Còn ${next - correct} lượt đúng nữa để mở 6 món mới';

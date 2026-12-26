@@ -4,10 +4,21 @@ import '../game_theme.dart';
 import '../services/progress_store.dart';
 import '../widgets/retro/gach_bong_background.dart';
 
-class AchievementsScreen extends StatelessWidget {
+class AchievementsScreen extends StatefulWidget {
   final ProgressStore store;
 
   const AchievementsScreen({super.key, required this.store});
+
+  @override
+  State<AchievementsScreen> createState() => _AchievementsScreenState();
+}
+
+class _AchievementsScreenState extends State<AchievementsScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: AchievementsScreen');
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -39,11 +50,11 @@ class AchievementsScreen extends StatelessWidget {
               SizedBox(height: 14 * scale),
               _sectionTitle('Nhiệm vụ hôm nay', scale),
               SizedBox(height: 8 * scale),
-              _quest('Phục vụ 10 khách', store.dailyCorrect.clamp(0, 10), 10,
+              _quest('Phục vụ 10 khách', widget.store.dailyCorrect.clamp(0, 10), 10,
                   'q1', scale),
-              _quest('Một ca đạt 400 điểm', store.dailyBestScore.clamp(0, 400),
+              _quest('Một ca đạt 400 điểm', widget.store.dailyBestScore.clamp(0, 400),
                   400, 'q2', scale),
-              _quest('Mở một món mới', store.dailyNewItems.clamp(0, 1), 1, 'q3',
+              _quest('Mở một món mới', widget.store.dailyNewItems.clamp(0, 1), 1, 'q3',
                   scale),
               SizedBox(height: 16 * scale),
               _sectionTitle('Huy hiệu', scale),
@@ -70,7 +81,7 @@ class AchievementsScreen extends StatelessWidget {
           SizedBox(width: 10 * scale),
           Expanded(
             child: Text(
-              'Chuỗi ${store.streakDays} ngày chơi liên tiếp',
+              'Chuỗi ${widget.store.streakDays} ngày chơi liên tiếp',
               style: TextStyle(
                   fontFamily: 'serif',
                   fontSize: 18 * scale,
@@ -82,7 +93,7 @@ class AchievementsScreen extends StatelessWidget {
             Text('🪙',
                 style: TextStyle(fontSize: 20 * scale)),
             SizedBox(width: 4 * scale),
-            Text('${store.coins}',
+            Text('${widget.store.coins}',
                 style: TextStyle(
                     fontFamily: 'serif',
                     fontSize: 18 * scale,
@@ -104,7 +115,7 @@ class AchievementsScreen extends StatelessWidget {
   }
 
   Widget _quest(String label, int value, int goal, String id, double scale) {
-    final done = store.dailyClaimed.contains(id);
+    final done = widget.store.dailyClaimed.contains(id);
     return Container(
       margin: EdgeInsets.only(bottom: 8 * scale),
       padding: EdgeInsets.symmetric(horizontal: 12 * scale, vertical: 10 * scale),
@@ -152,12 +163,12 @@ class AchievementsScreen extends StatelessWidget {
 
   Widget _badges(double scale) {
     final badges = <(String, String, bool)>[
-      ('🌟', 'Khách đầu tiên', store.totalCorrect >= 1),
-      ('👥', 'Chục khách', store.totalCorrect >= 10),
-      ('💯', 'Trăm khách', store.totalCorrect >= 100),
-      ('🏪', 'Chủ tiệm giỏi', store.unlockedItemCount >= 30),
-      ('🔥', 'Chuỗi 3 ngày', store.streakDays >= 3),
-      ('🏆', 'Kỷ lục 500', store.highScore >= 500),
+      ('🌟', 'Khách đầu tiên', widget.store.totalCorrect >= 1),
+      ('👥', 'Chục khách', widget.store.totalCorrect >= 10),
+      ('💯', 'Trăm khách', widget.store.totalCorrect >= 100),
+      ('🏪', 'Chủ tiệm giỏi', widget.store.unlockedItemCount >= 30),
+      ('🔥', 'Chuỗi 3 ngày', widget.store.streakDays >= 3),
+      ('🏆', 'Kỷ lục 500', widget.store.highScore >= 500),
     ];
     return Wrap(
       spacing: 10 * scale,

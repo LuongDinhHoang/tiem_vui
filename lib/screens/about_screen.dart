@@ -3,8 +3,19 @@ import 'package:flutter/material.dart';
 import '../game_theme.dart';
 import '../widgets/retro/gach_bong_background.dart';
 
-class AboutScreen extends StatelessWidget {
+class AboutScreen extends StatefulWidget {
   const AboutScreen({super.key});
+
+  @override
+  State<AboutScreen> createState() => _AboutScreenState();
+}
+
+class _AboutScreenState extends State<AboutScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: AboutScreen');
+  }
 
   @override
   Widget build(BuildContext context) {

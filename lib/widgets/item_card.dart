@@ -10,6 +10,7 @@ class ItemCard extends StatefulWidget {
   final Item item;
   final CardMark mark;
   final VoidCallback? onTap;
+  final VoidCallback? onInfo;
   final bool hinted;
 
   const ItemCard({
@@ -17,6 +18,7 @@ class ItemCard extends StatefulWidget {
     required this.item,
     this.mark = CardMark.none,
     this.onTap,
+    this.onInfo,
     this.hinted = false,
   });
 
@@ -44,53 +46,88 @@ class _ItemCardState extends State<ItemCard> {
         ),
         elevation: widget.mark == CardMark.none ? 2 : 4,
         clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: widget.onTap,
-          onTapDown: tappable ? (_) => setState(() => _pressed = true) : null,
-          onTapUp: tappable ? (_) => setState(() => _pressed = false) : null,
-          onTapCancel: tappable ? () => setState(() => _pressed = false) : null,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(6, 8, 6, 6),
-            child: Column(
-              children: [
-                // Khối icon + tên co lại vừa thẻ khi tên dài, không tràn.
-                Flexible(
-                  child: Center(
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: SizedBox(
-                        width: cardWidth - 12,
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            ItemIcon(item: widget.item, size: iconSize),
-                            const SizedBox(height: 4),
-                            Text(
-                              widget.item.name,
-                              textAlign: TextAlign.center,
-                              maxLines: 3,
-                              softWrap: true,
-                              style: TextStyle(
-                                  fontSize: nameFont, fontWeight: FontWeight.w600),
+        child: Stack(
+          children: [
+            InkWell(
+              onTap: widget.onTap,
+              onTapDown:
+                  tappable ? (_) => setState(() => _pressed = true) : null,
+              onTapUp:
+                  tappable ? (_) => setState(() => _pressed = false) : null,
+              onTapCancel:
+                  tappable ? () => setState(() => _pressed = false) : null,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(6, 8, 6, 6),
+                child: Column(
+                  children: [
+                    // Khối icon + tên co lại vừa thẻ khi tên dài, không tràn.
+                    Flexible(
+                      child: Center(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: SizedBox(
+                            width: cardWidth - 12,
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                ItemIcon(item: widget.item, size: iconSize),
+                                const SizedBox(height: 4),
+                                Text(
+                                  widget.item.name,
+                                  textAlign: TextAlign.center,
+                                  maxLines: 3,
+                                  softWrap: true,
+                                  style: TextStyle(
+                                      fontSize: nameFont,
+                                      fontWeight: FontWeight.w600),
+                                ),
+                              ],
                             ),
-                          ],
+                          ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(
+                      height: 18,
+                      child: Center(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: _badge(cardWidth * 0.093),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            if (widget.onInfo != null)
+              Positioned(
+                top: 4,
+                right: 4,
+                child: Semantics(
+                  button: true,
+                  label: 'Xem ảnh ${widget.item.name}',
+                  child: Material(
+                    color: GameColors.paper.withValues(alpha: 0.88),
+                    shape: const CircleBorder(
+                      side: BorderSide(color: GameColors.wood, width: 1),
+                    ),
+                    child: InkWell(
+                      customBorder: const CircleBorder(),
+                      onTap: widget.onInfo,
+                      child: const Padding(
+                        padding: EdgeInsets.all(4),
+                        child: Icon(
+                          Icons.info_outline,
+                          size: 18,
+                          color: GameColors.woodDark,
                         ),
                       ),
                     ),
                   ),
                 ),
-                SizedBox(
-                  height: 18,
-                  child: Center(
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: _badge(cardWidth * 0.093),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
+              ),
+          ],
         ),
       );
       if (!reduceMotion) {

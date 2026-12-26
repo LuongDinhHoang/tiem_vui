@@ -21,6 +21,12 @@ class _UpgradeScreenState extends State<UpgradeScreen> {
   ];
 
   @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: UpgradeScreen');
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(

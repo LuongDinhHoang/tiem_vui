@@ -7,7 +7,7 @@ import '../widgets/banners/scene_banner.dart';
 import '../widgets/retro/gach_bong_background.dart';
 import 'game_screen.dart';
 
-class TutorialDoneScreen extends StatelessWidget {
+class TutorialDoneScreen extends StatefulWidget {
   final GameData data;
   final ProgressStore store;
 
@@ -16,6 +16,17 @@ class TutorialDoneScreen extends StatelessWidget {
     required this.data,
     required this.store,
   });
+
+  @override
+  State<TutorialDoneScreen> createState() => _TutorialDoneScreenState();
+}
+
+class _TutorialDoneScreenState extends State<TutorialDoneScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: TutorialDoneScreen');
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -57,7 +68,7 @@ class TutorialDoneScreen extends StatelessWidget {
                     onPressed: () => Navigator.of(context).pushReplacement(
                         MaterialPageRoute(
                             builder: (_) => GameScreen(
-                                data: data, store: store))),
+                                data: widget.data, store: widget.store))),
                     child: const Text('Bắt đầu ca đầu tiên',
                         style: TextStyle(
                             fontSize: 18, fontWeight: FontWeight.w800)),

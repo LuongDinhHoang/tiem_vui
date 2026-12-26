@@ -48,6 +48,7 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
   @override
   void initState() {
     super.initState();
+    debugPrint('[PAGE] init: ShiftEndScreen');
     _confetti =
         AnimationController(vsync: this, duration: const Duration(seconds: 5));
   }

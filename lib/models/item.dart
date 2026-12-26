@@ -7,6 +7,7 @@ class Item {
   final String iconValue;
   final String shortTrait;
   final List<String> traits;
+  final String? image;
 
   const Item({
     required this.id,
@@ -17,6 +18,7 @@ class Item {
     required this.iconValue,
     required this.shortTrait,
     required this.traits,
+    this.image,
   });
 
   factory Item.fromJson(Map<String, dynamic> json) {
@@ -30,6 +32,7 @@ class Item {
       iconValue: icon['value'] as String,
       shortTrait: json['shortTrait'] as String,
       traits: (json['traits'] as List).map((e) => e as String).toList(),
+      image: json['image'] as String?,
     );
   }
 }

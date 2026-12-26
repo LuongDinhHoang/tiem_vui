@@ -16,8 +16,19 @@ Future<void> main() async {
   if (store.soundEnabled) await SoundService.startBackground();
 }
 
-class _LoadingScreen extends StatelessWidget {
+class _LoadingScreen extends StatefulWidget {
   const _LoadingScreen();
+
+  @override
+  State<_LoadingScreen> createState() => _LoadingScreenState();
+}
+
+class _LoadingScreenState extends State<_LoadingScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: _LoadingScreen');
+  }
 
   @override
   Widget build(BuildContext context) {

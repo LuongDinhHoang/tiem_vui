@@ -27,6 +27,12 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: HomeScreen');
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: GachBongBackground(
@@ -38,10 +44,11 @@ class _HomeScreenState extends State<HomeScreen> {
                 const SceneBanner(kind: SceneKind.awningStrip),
                 _buildTopBar(),
                 Expanded(
-                  child: Center(
+                  child: Align(
+                    alignment: Alignment.topCenter,
                     child: SingleChildScrollView(
-                      padding: EdgeInsets.symmetric(
-                          horizontal: 20 * scale, vertical: 10),
+                      padding: EdgeInsets.fromLTRB(
+                          20 * scale, 0, 20 * scale, 10),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
@@ -67,7 +74,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Widget _buildTopBar() {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(8, 6, 8, 2),
+      padding: const EdgeInsets.fromLTRB(8, 2, 8, 0),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.end,
         children: [
@@ -347,9 +354,10 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _openShop(GameMode mode) async {
-    if (widget.store.soundEnabled) {
-      SoundService.play(SoundEffect.open);
-    }
+    // TODO: tạm tắt âm thanh mở cửa tiệm
+    // if (widget.store.soundEnabled) {
+    //   SoundService.play(SoundEffect.open);
+    // }
     if (mode == GameMode.shift) {
       await showDialog(context: context, builder: (_) => const GreetingDialog());
       if (!mounted) return;

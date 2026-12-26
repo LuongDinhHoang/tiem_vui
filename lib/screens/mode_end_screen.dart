@@ -9,7 +9,7 @@ import '../widgets/retro/gach_bong_background.dart';
 import '../widgets/retro/retro_button.dart';
 import 'game_screen.dart';
 
-class ModeEndScreen extends StatelessWidget {
+class ModeEndScreen extends StatefulWidget {
   final GameMode mode;
   final GameData data;
   final ProgressStore store;
@@ -33,8 +33,19 @@ class ModeEndScreen extends StatelessWidget {
     this.quests = const [],
   });
 
+  @override
+  State<ModeEndScreen> createState() => _ModeEndScreenState();
+}
+
+class _ModeEndScreenState extends State<ModeEndScreen> {
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('[PAGE] init: ModeEndScreen (mode: ${widget.mode.name})');
+  }
+
   String get _title =>
-      mode == GameMode.blitz ? 'Hết 60 giây!' : 'Hết mạng rồi!';
+      widget.mode == GameMode.blitz ? 'Hết 60 giây!' : 'Hết mạng rồi!';
 
   @override
   Widget build(BuildContext context) {
@@ -57,7 +68,7 @@ class ModeEndScreen extends StatelessWidget {
                           fontWeight: FontWeight.w900,
                           color: GameColors.brick)),
                   SizedBox(height: 10 * scale),
-                  Text('Điểm: $score',
+                  Text('Điểm: ${widget.score}',
                       style: TextStyle(
                           fontFamily: 'serif',
                           fontSize: 34 * scale,
@@ -65,17 +76,17 @@ class ModeEndScreen extends StatelessWidget {
                           color: GameColors.primary)),
                   SizedBox(height: 6 * scale),
                   Text(
-                    mode == GameMode.endless
-                        ? 'Phục vụ đúng $correctCount khách'
-                        : 'Trả lời đúng $correctCount câu',
+                    widget.mode == GameMode.endless
+                        ? 'Phục vụ đúng ${widget.correctCount} khách'
+                        : 'Trả lời đúng ${widget.correctCount} câu',
                     style: TextStyle(
                         fontSize: 17 * scale, fontWeight: FontWeight.w700),
                   ),
                   SizedBox(height: 4 * scale),
-                  Text('Kỷ lục: $best',
+                  Text('Kỷ lục: ${widget.best}',
                       style: TextStyle(
                           fontSize: 14 * scale, color: GameColors.dim)),
-                  if (record)
+                  if (widget.record)
                     Text('🏆 Kỷ lục mới!',
                         style: TextStyle(
                             fontFamily: 'serif',
@@ -83,8 +94,8 @@ class ModeEndScreen extends StatelessWidget {
                             fontWeight: FontWeight.w800,
                             color: GameColors.brick)),
                   SizedBox(height: 10 * scale),
-                  if (coinsEarned > 0) _coinsChip(scale),
-                  if (quests.isNotEmpty) _questsBox(scale),
+                  if (widget.coinsEarned > 0) _coinsChip(scale),
+                  if (widget.quests.isNotEmpty) _questsBox(scale),
                   SizedBox(height: 16 * scale),
                   RetroButton(
                     label: 'Chơi lại',
@@ -95,7 +106,9 @@ class ModeEndScreen extends StatelessWidget {
                     onTap: () => Navigator.of(context).pushReplacement(
                         MaterialPageRoute(
                             builder: (_) => GameScreen(
-                                data: data, store: store, mode: mode))),
+                                data: widget.data,
+                                store: widget.store,
+                                mode: widget.mode))),
                   ),
                   SizedBox(height: 10 * scale),
                   RetroButton(
@@ -125,7 +138,7 @@ class ModeEndScreen extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         border: Border.all(color: GameColors.woodDark, width: 2),
       ),
-      child: Text('🪙 +$coinsEarned xu',
+      child: Text('🪙 +${widget.coinsEarned} xu',
           style: TextStyle(
               fontFamily: 'serif',
               fontSize: 17 * scale,
@@ -150,7 +163,7 @@ class ModeEndScreen extends StatelessWidget {
                   fontSize: 13 * scale,
                   fontWeight: FontWeight.w700,
                   color: GameColors.dim)),
-          for (final q in quests)
+          for (final q in widget.quests)
             Text('• $q',
                 style: TextStyle(
                     fontSize: 14 * scale, fontWeight: FontWeight.w700)),

@@ -15,7 +15,8 @@
         "Hai tay hoàn toàn rảnh khi đi trong mưa",
         "Không giúp gì khi đường ngập nước",
         "Gấp lại mang theo được nhưng cồng hơn ô"
-      ]
+      ],
+      "image": "assets/images/ao_mua_co_mu.jpg"
     },
     {
       "id": "o_che_mua",
@@ -32,7 +33,8 @@
         "Phải dùng ít nhất một tay để cầm",
         "Gấp gọn bỏ được vào túi xách",
         "Khó dùng khi tay đang bê xách nhiều đồ"
-      ]
+      ],
+      "image": "assets/images/o_che_mua.jpg"
     },
     {
       "id": "ung_cao_su",
@@ -49,7 +51,8 @@
         "Đi được qua vũng, bùn lầy không trơn trượt",
         "Không che được người hay đầu",
         "Chỉ mang đi khi cần, không dùng hàng ngày trong nhà"
-      ]
+      ],
+      "image": "assets/images/ung_cao_su.jpg"
     },
     {
       "id": "tui_zip",
@@ -66,7 +69,8 @@
         "Trong suốt nhìn thấy đồ bên trong",
         "Thành mềm, bị ép mạnh có thể móp đồ đựng bên trong",
         "Phù hợp đồ nhỏ: giấy tờ, thiết bị nhỏ, đồ ăn khô"
-      ]
+      ],
+      "image": "assets/images/tui_zip.jpg"
     },
     {
       "id": "den_pin",
@@ -83,7 +87,8 @@
         "Cầm bằng tay, hướng được ánh sáng theo ý",
         "Gọn bỏ túi được, cần pin để hoạt động",
         "Không có giá đỡ, không tự đứng chiếu sáng"
-      ]
+      ],
+      "image": "assets/images/den_pin.jpg"
     },
     {
       "id": "pin_tieu",
@@ -100,7 +105,8 @@
         "Không tự phát sáng",
         "Dự trữ được lâu, cần cho lúc mất điện",
         "Không dùng được cho đồ cắm điện trực tiếp"
-      ]
+      ],
+      "image": "assets/images/pin_tieu.jpg"
     },
     {
       "id": "dao_roc_giay",
@@ -117,7 +123,8 @@
         "Lưỡi sắc, có thể thu ngắn lưỡi khi không dùng",
         "Không cắt được vật cứng như gỗ, kim loại, nhựa dày",
         "Không dùng để vặn ốc hay đóng đinh"
-      ]
+      ],
+      "image": "assets/images/dao_roc_giay.jpg"
     },
     {
       "id": "bang_keo_trong",
@@ -134,7 +141,8 @@
         "Dán giấy, bịt chỗ rách nhẹ, che mối nối",
         "Chống thấm nước ở chỗ được dán",
         "Không dán được hai bề mặt vào nhau mà không lộ keo"
-      ]
+      ],
+      "image": "assets/images/bang_keo_trong.jpg"
     },
     {
       "id": "khan_microfiber",
@@ -151,7 +159,8 @@
         "Khô nhanh sau khi dùng, giặt lại dùng lại được",
         "Không chứa hóa chất tẩy, không làm xước bề mặt",
         "Không có sẵn dung dịch, phải dùng kèm nước hoặc chất lau"
-      ]
+      ],
+      "image": "assets/images/khan_microfiber.jpg"
     },
     {
       "id": "hop_kin",
@@ -168,7 +177,8 @@
         "Nắp kín giữ hơi nước, mùi không lọt ra vào",
         "Đựng đồ ăn, đồ dễ vỡ được bảo vệ tốt",
         "Không co giãn, chiếm chỗ cố định kể cả khi rỗng"
-      ]
+      ],
+      "image": "assets/images/hop_kin.jpg"
     },
     {
       "id": "tui_vai",
@@ -185,7 +195,8 @@
         "Gấp gọn mang theo khi đi chợ, đi siêu thị",
         "Không kín nước, không có thành cứng",
         "Không bảo vệ đồ dễ vỡ khi bị ép"
-      ]
+      ],
+      "image": "assets/images/tui_vai.jpg"
     },
     {
       "id": "kep_tui",
@@ -202,7 +213,8 @@
         "Giữ đồ ăn gói trong túi không đổ ra, hạn chế không khí vào",
         "Nhỏ gọn, dùng lại được nhiều lần",
         "Không làm túi kín nước hoàn toàn như kéo khóa, không tự đứng"
-      ]
+      ],
+      "image": "assets/images/kep_tui.jpg"
     },
     {
       "id": "den_doi_dau",
@@ -219,7 +231,8 @@
         "Rảnh hoàn toàn cả hai tay khi làm việc trong tối",
         "Cần pin để hoạt động",
         "Không chiếu được hướng khác với hướng mặt quay"
-      ]
+      ],
+      "image": "assets/images/den_doi_dau.jpg"
     },
     {
       "id": "tui_giu_nhiet",
@@ -236,7 +249,8 @@
         "Thành dày cách nhiệt, mang đi xa được",
         "Thành mềm, không bảo vệ đồ bị ép bẹp như hộp cứng",
         "Không tự làm nóng hay làm lạnh đồ, chỉ giữ nhiệt độ sẵn có"
-      ]
+      ],
+      "image": "assets/images/tui_giu_nhiet.jpg"
     },
     {
       "id": "nut_tai_chong_on",
@@ -253,7 +267,8 @@
         "Rất nhỏ gọn, bỏ túi mang theo mọi lúc",
         "Không phát âm thanh, không bịt được hoàn toàn mọi tạp âm",
         "Không che được tiếng ồn rung truyền qua giường tường"
-      ]
+      ],
+      "image": "assets/images/nut_tai_chong_on.jpg"
     },
     {
       "id": "bang_keo_hai_mat",
@@ -270,7 +285,8 @@
         "Không cần đục lỗ hay đóng đinh",
         "Tháo ra khó, có thể bóc theo bề mặt dán",
         "Không dùng để dán giấy lên giấy như keo dán giấy thông thường"
-      ]
+      ],
+      "image": "assets/images/bang_keo_hai_mat.jpg"
     },
     {
       "id": "gang_tay_cao_su",
@@ -287,7 +303,8 @@
         "Ôm sát tay, vẫn cầm nắm được đồ vật",
         "Không giữ ấm tay khi trời lạnh",
         "Không dùng được cho việc cần cảm nhận độ mịn bề mặt"
-      ]
+      ],
+      "image": "assets/images/gang_tay_cao_su.jpg"
     },
     {
       "id": "day_thun",
@@ -304,7 +321,8 @@
         "Buộc được miệng túi, cuộn giấy, bó đồ",
         "Không dính bề mặt, không để lại vết keo",
         "Không kín như kéo khóa hay nắp đậy"
-      ]
+      ],
+      "image": "assets/images/day_thun.jpg"
     },
     {
       "id": "keo_dan_giay",
@@ -321,7 +339,8 @@
         "Chỉ dán được vật nhẹ, không chịu được lực kéo nặng",
         "Không dán được hai bề mặt cứng vào nhau lâu bền",
         "Keo lộ ra ngoài nếu dán hai vật, không kín nước"
-      ]
+      ],
+      "image": "assets/images/keo_dan_giay.jpg"
     },
     {
       "id": "keo_nho",
@@ -338,7 +357,8 @@
         "Tạo hình, cắt mẫu chính xác theo đường vẽ",
         "Không cắt được vật cứng như nhựa dày, kim loại",
         "Không dán hay nối được vật liệu"
-      ]
+      ],
+      "image": "assets/images/keo_nho.jpg"
     },
     {
       "id": "mu_rong_vanh",
@@ -355,7 +375,8 @@
         "Đội trên đầu, hai tay rảnh khi ra nắng",
         "Thoáng mát, phù hợp đi nắng lâu",
         "Không che được mưa to, không che thân người"
-      ]
+      ],
+      "image": "assets/images/mu_rong_vanh.jpg"
     },
     {
       "id": "binh_nuoc",
@@ -372,7 +393,8 @@
         "Mang theo người khi đi học, đi làm, đi chơi",
         "Không giữ được nước nóng hay lạnh lâu",
         "Không lọc hay làm sạch nước"
-      ]
+      ],
+      "image": "assets/images/binh_nuoc.jpg"
     },
     {
       "id": "khan_uot",
@@ -389,7 +411,8 @@
         "Đã tẩm sẵn dung dịch, dùng một lần rồi bỏ",
         "Không thấm hút lượng nước lớn như khăn khô",
         "Không dùng để cọ rửa vật cứng cần lực chà"
-      ]
+      ],
+      "image": "assets/images/khan_uot.jpg"
     },
     {
       "id": "tam_bong_hai",
@@ -406,7 +429,8 @@
         "Thấm nước, mềm, không làm xước bề mặt",
         "Không lau khô được, ẩm sau khi dùng",
         "Không dùng được khi không có nước"
-      ]
+      ],
+      "image": "assets/images/tam_bong_hai.jpg"
     },
     {
       "id": "bua_nho",
@@ -423,7 +447,8 @@
         "Không dùng cho ốc vít",
         "Cần lực và không gian vung tay",
         "Không đo, cắt hay dán được vật liệu"
-      ]
+      ],
+      "image": "assets/images/bua_nho.jpg"
     },
     {
       "id": "tua_vit",
@@ -440,7 +465,8 @@
         "Tháo lắp được đồ gia dụng có ốc",
         "Không đóng được đinh",
         "Không dùng cho vật liệu chỉ cần dán hay buộc"
-      ]
+      ],
+      "image": "assets/images/tua_vit.jpg"
     },
     {
       "id": "nen",
@@ -457,7 +483,8 @@
         "Đứng yên một chỗ, không cầm di chuyển soi đường như đèn pin",
         "Thắp bằng lửa, cần hộp quẹt, sợ gió",
         "Cháy dần theo thời gian, không dùng được trong phòng kín lâu"
-      ]
+      ],
+      "image": "assets/images/nen.jpg"
     },
     {
       "id": "hop_quet",
@@ -474,7 +501,8 @@
         "Rất nhỏ gọn bỏ túi được",
         "Không tự phát sáng, không thắp sáng được nếu không có vật cháy",
         "Không dùng được trong gió mạnh nếu không che"
-      ]
+      ],
+      "image": "assets/images/hop_quet.jpg"
     },
     {
       "id": "thuong_day",
@@ -491,7 +519,8 @@
         "Cuộn gọn bỏ túi, đo được đoạn dài vài mét",
         "Không cắt, dán hay đánh dấu được vật liệu",
         "Không đo được khối lượng hay nhiệt độ"
-      ]
+      ],
+      "image": "assets/images/thuong_day.jpg"
     },
     {
       "id": "binh_xit_da_nang",
@@ -508,7 +537,8 @@
         "Đựng được hóa chất tẩy rửa nhẹ, có vòi xịt chỉnh tia",
         "Không thấm hút hay lau khô, cần khăn lau kèm",
         "Không dùng để đựng nước uống"
-      ]
+      ],
+      "image": "assets/images/binh_xit_da_nang.jpg"
     }
   ]
 }

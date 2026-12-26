@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 
 import '../game_theme.dart';
 import '../models/game_mode.dart';
+import '../models/item.dart';
 import '../models/puzzle.dart';
 import '../models/round_result.dart';
 import '../services/data_loader.dart';
@@ -15,6 +16,7 @@ import '../services/sound_service.dart';
 import '../widgets/banners/scene_banner.dart';
 import '../widgets/feedback_panel.dart';
 import '../widgets/item_card.dart';
+import '../widgets/item_image_dialog.dart';
 import '../widgets/speech_bubble.dart';
 import '../widgets/timer_bar.dart';
 import 'mode_end_screen.dart';
@@ -51,6 +53,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   int _score = 0;
   int _correctCount = 0;
   final List<RoundResult> _results = [];
+  final ScrollController _shelfScrollController = ScrollController();
   List<String> _displayChoices = [];
   RoundPhase _phase = RoundPhase.asking;
   String? _chosenId;
@@ -83,6 +86,8 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   @override
   void initState() {
     super.initState();
+    debugPrint(
+        '[PAGE] init: GameScreen (mode: ${_mode.name}, tutorial: $_tutorial)');
     WidgetsBinding.instance.addObserver(this);
     if (_tutorial) {
       _puzzles = [
@@ -341,6 +346,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();
+    _shelfScrollController.dispose();
     super.dispose();
   }
 
@@ -374,7 +380,9 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
                   totalSeconds: _roundTotal,
                 ),
               ConstrainedBox(
-                constraints: BoxConstraints(maxHeight: 280 * scale),
+                constraints: BoxConstraints(
+                  maxHeight: min(280 * scale, constraints.maxHeight * 0.34),
+                ),
                 child: _buildBubble(scale),
               ),
               Expanded(child: _buildShelf(narrow, scale)),
@@ -535,30 +543,56 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     // Chữ hệ thống to → thẻ cao hơn tương ứng để tên món không tràn.
     final ts =
         (MediaQuery.textScalerOf(context).scale(14) / 14).clamp(1.0, 1.6);
-    final grid = GridView.count(
-      crossAxisCount: cols,
-      shrinkWrap: true,
-      physics: const NeverScrollableScrollPhysics(),
-      mainAxisSpacing: 8,
-      crossAxisSpacing: 8,
-      childAspectRatio: (cols == 3 ? 0.92 : 1.05) / ts,
-      children: [for (final id in _displayChoices) _cardFor(id, scale)],
-    );
     // Trên màn rộng (tablet) giới hạn bề ngang kệ để thẻ không phóng quá to.
     final shelf = Container(
       margin: const EdgeInsets.fromLTRB(12, 2, 12, 8),
-      padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
         color: GameColors.wood,
         borderRadius: BorderRadius.circular(22),
         border: Border.all(color: GameColors.woodDark, width: 2),
       ),
-      child: LayoutBuilder(
-        builder: (context, c) => SingleChildScrollView(
-          child: ConstrainedBox(
-            constraints: BoxConstraints(minHeight: c.maxHeight),
-            child: Center(child: grid),
-          ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(20),
+        child: LayoutBuilder(
+          builder: (context, c) {
+            final compact =
+                cols == 2 ? c.maxHeight < 420 : c.maxHeight < 290;
+            final baseRatio = cols == 3
+                ? (compact ? 1.08 : 0.92)
+                : (compact ? 1.25 : 1.05);
+            final grid = GridView.count(
+              crossAxisCount: cols,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              mainAxisSpacing: 8,
+              crossAxisSpacing: 8,
+              childAspectRatio: baseRatio / ts,
+              children: [for (final id in _displayChoices) _cardFor(id, scale)],
+            );
+            return RawScrollbar(
+              controller: _shelfScrollController,
+              thumbVisibility: true,
+              trackVisibility: false,
+              thickness: 5,
+              radius: const Radius.circular(99),
+              thumbColor: Colors.white.withValues(alpha: 0.92),
+              mainAxisMargin: 14,
+              crossAxisMargin: 2.5,
+              child: ScrollConfiguration(
+                behavior:
+                    ScrollConfiguration.of(context).copyWith(scrollbars: false),
+                child: SingleChildScrollView(
+                  controller: _shelfScrollController,
+                  padding: const EdgeInsets.all(10),
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                        minHeight: max(0, c.maxHeight - 20)),
+                    child: Center(child: grid),
+                  ),
+                ),
+              ),
+            );
+          },
         ),
       ),
     );
@@ -588,7 +622,15 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
       hinted: _hintUsed &&
           _phase == RoundPhase.asking &&
           id == _puzzle.correctItemId,
+      onInfo: () => _showItemImageDialog(item),
       onTap: _phase == RoundPhase.asking ? () => _onTapItem(id) : null,
+    );
+  }
+
+  Future<void> _showItemImageDialog(Item item) {
+    return showDialog(
+      context: context,
+      builder: (_) => ItemImageDialog(item: item),
     );
   }
 
