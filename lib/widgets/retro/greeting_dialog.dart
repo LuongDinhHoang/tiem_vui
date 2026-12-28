@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../game_theme.dart';
 import 'old_lady_painter.dart';
+import '../../l10n/strings.dart';
 
 /// Bà Tư chào khách trước khi vào tiệm.
 class GreetingDialog extends StatelessWidget {
@@ -29,8 +30,8 @@ class GreetingDialog extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 5),
-            const Text(
-              'Bà Tư — chủ tiệm',
+            Text(
+              s.greetingRole,
               style: TextStyle(
                   fontFamily: 'serif',
                   fontSize: 14,
@@ -47,8 +48,8 @@ class GreetingDialog extends StatelessWidget {
                 borderRadius: BorderRadius.circular(10),
                 border: Border.all(color: GameColors.wood, width: 2),
               ),
-              child: const Text(
-                'Nào nhóc, muốn mua gì nào?',
+              child: Text(
+                s.greetingLine,
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontFamily: 'serif',
@@ -69,9 +70,9 @@ class GreetingDialog extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(8)),
                 ),
-                onPressed: () => Navigator.of(context).pop(),
-                child: const Text(
-                  'Dạ, con vào tiệm!',
+                onPressed: () => Navigator.of(context).pop(true),
+                child: Text(
+                  s.greetingOk,
                   style: TextStyle(
                       fontFamily: 'serif',
                       fontSize: 18,

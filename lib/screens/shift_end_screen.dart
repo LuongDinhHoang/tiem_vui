@@ -5,11 +5,16 @@ import '../models/item.dart';
 import '../models/round_result.dart';
 import '../services/data_loader.dart';
 import '../services/progress_store.dart';
+import '../services/review_service.dart';
+import '../services/share_service.dart';
 import '../widgets/banners/scene_banner.dart';
 import '../widgets/confetti_painter.dart';
+import '../widgets/anim/coin_reward.dart';
+import '../widgets/anim/unlock_stamp.dart';
 import '../widgets/item_icon.dart';
 import '../widgets/retro/gach_bong_background.dart';
 import 'game_screen.dart';
+import '../l10n/strings.dart';
 
 class ShiftEndScreen extends StatefulWidget {
   final GameData data;
@@ -21,6 +26,7 @@ class ShiftEndScreen extends StatefulWidget {
   final bool record;
   final int coinsEarned;
   final List<String> quests;
+  final bool unlockedNewTier;
 
   const ShiftEndScreen({
     super.key,
@@ -33,6 +39,7 @@ class ShiftEndScreen extends StatefulWidget {
     required this.record,
     this.coinsEarned = 0,
     this.quests = const [],
+    this.unlockedNewTier = false,
   });
 
   @override
@@ -48,7 +55,6 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
   @override
   void initState() {
     super.initState();
-    debugPrint('[PAGE] init: ShiftEndScreen');
     _confetti =
         AnimationController(vsync: this, duration: const Duration(seconds: 5));
   }
@@ -61,6 +67,16 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
     _celebrate = widget.record || widget.newItems.isNotEmpty;
     if (_celebrate && !MediaQuery.of(context).disableAnimations) {
       _confetti.forward();
+    }
+    if (_stars >= 3 || widget.unlockedNewTier) {
+      Future.delayed(const Duration(milliseconds: 1200), () {
+        if (!mounted) return;
+        ReviewService.maybeRequestReview(
+          store: widget.store,
+          achievedThreeStars: _stars >= 3,
+          unlockedNewTier: widget.unlockedNewTier,
+        );
+      });
     }
   }
 
@@ -104,25 +120,34 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
                   _buildStars(),
                   const SizedBox(height: 8),
                   Text(
-                    'Phục vụ đúng ${widget.correctCount}/${widget.results.length} khách',
+                    s.servedCorrectRe(widget.correctCount, widget.results.length),
                     style: const TextStyle(
                         fontSize: 19, fontWeight: FontWeight.w700),
                   ),
-                  const SizedBox(height: 4),
-                  Wrap(
-                    spacing: 8,
-                    alignment: WrapAlignment.center,
+                  const SizedBox(height: 8),
+                  Column(
                     children: [
-                      _chip('Điểm ca: ${widget.score}'),
-                      if (widget.record) _chip('🏆 Kỷ lục mới!'),
-                      if (widget.coinsEarned > 0)
-                        _chip('🪙 +${widget.coinsEarned} xu'),
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          _chip(s.shiftScore(widget.score)),
+                          if (widget.record) ...[
+                            const SizedBox(width: 8),
+                            _chip('🏆 Kỷ lục mới!'),
+                          ],
+                        ],
+                      ),
+                      if (widget.coinsEarned > 0) ...[
+                        const SizedBox(height: 8),
+                        _coinChip(widget.coinsEarned),
+                      ],
                     ],
                   ),
                   if (widget.quests.isNotEmpty) ...[
                     const SizedBox(height: 6),
                     Text(
-                      '✔ Nhiệm vụ: ${widget.quests.join(' · ')}',
+                      s.questsInline(widget.quests.join(' · ')),
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                           fontSize: 13,
@@ -132,9 +157,11 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
                   ],
                   if (widget.newItems.isNotEmpty) ...[
                     const SizedBox(height: 16),
-                    const Text('🎁 Món vừa mở',
+                    Text(s.newItemsBadge,
                         style: TextStyle(
                             fontSize: 18, fontWeight: FontWeight.w800)),
+                    const SizedBox(height: 4),
+                    UnlockStamp(label: 'Mở khoá'),
                     const SizedBox(height: 8),
                     Wrap(
                       spacing: 8,
@@ -177,13 +204,24 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
                             builder: (_) => GameScreen(
                                 data: widget.data,
                                 store: widget.store))),
-                    child: const Text('Chơi ca mới',
+                    child: Text(s.playNewShift,
                         style: TextStyle(
                             fontSize: 18, fontWeight: FontWeight.w800)),
                   ),
                   TextButton(
+                    onPressed: () => ShareService.shareResult(
+                      context: context,
+                      headline: 'Kết ca',
+                      score: widget.score,
+                      correct: widget.correctCount,
+                      unlockedItems: widget.store.unlockedItemCount,
+                      totalItems: widget.data.items.length,
+                    ),
+                    child: Text(s.shareResult),
+                  ),
+                  TextButton(
                     onPressed: () => Navigator.of(context).pop(),
-                    child: const Text('Về nhà'),
+                    child: Text(s.home),
                   ),
                   if (wrongRounds.isNotEmpty) _buildReview(wrongRounds),
                 ],
@@ -213,15 +251,42 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
   }
 
   Widget _buildStars() {
+    final reduceMotion = MediaQuery.of(context).disableAnimations;
+    final animate = _celebrate && !reduceMotion;
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        for (var i = 0; i < 3; i++)
-          Opacity(
-            opacity: i < _stars ? 1 : 0.22,
+        for (var i = 0; i < 3; i++) _star(i, animate),
+      ],
+    );
+  }
+
+  Widget _star(int i, bool animate) {
+    final filled = i < _stars;
+    if (!animate) {
+      return Opacity(
+        opacity: filled ? 1 : 0.22,
+        child: const Text('⭐', style: TextStyle(fontSize: 30)),
+      );
+    }
+    final start = (0.05 + i * 0.14).clamp(0.0, 1.0);
+    final end = (start + 0.22).clamp(0.0, 1.0);
+    final anim = CurvedAnimation(
+      parent: _confetti,
+      curve: Interval(start, end, curve: Curves.elasticOut),
+    );
+    return AnimatedBuilder(
+      animation: anim,
+      builder: (context, _) {
+        final value = anim.value;
+        return Opacity(
+          opacity: filled ? value.clamp(0.0, 1.0) : 0.22,
+          child: Transform.scale(
+            scale: filled ? value.clamp(0.0, 1.2) : 1,
             child: const Text('⭐', style: TextStyle(fontSize: 30)),
           ),
-      ],
+        );
+      },
     );
   }
 
@@ -237,9 +302,11 @@ class _ShiftEndScreenState extends State<ShiftEndScreen>
                 fontSize: 16, fontWeight: FontWeight.w700)),
       );
 
+  Widget _coinChip(int coins) => CoinRewardChip(amount: coins);
+
   Widget _buildReview(List<RoundResult> wrongRounds) {
     return ExpansionTile(
-      title: Text('Xem lại lượt chưa đúng (${wrongRounds.length})',
+      title: Text(s.reviewWrongCount(wrongRounds.length),
           style: const TextStyle(fontWeight: FontWeight.w700)),
       children: [
         for (final r in wrongRounds)

@@ -6,7 +6,9 @@ import '../services/data_loader.dart';
 import '../services/progress_store.dart';
 import '../widgets/banners/scene_banner.dart';
 import '../widgets/item_icon.dart';
+import '../widgets/item_image_dialog.dart';
 import '../widgets/retro/gach_bong_background.dart';
+import '../l10n/strings.dart';
 
 class CatalogScreen extends StatefulWidget {
   final GameData data;
@@ -19,15 +21,11 @@ class CatalogScreen extends StatefulWidget {
 }
 
 class _CatalogScreenState extends State<CatalogScreen> {
-  @override
-  void initState() {
-    super.initState();
-    debugPrint('[PAGE] init: CatalogScreen');
-  }
 
   @override
   Widget build(BuildContext context) {
     final unlocked = widget.store.unlockedTier;
+    final unlockedCount = widget.store.unlockedItemCount;
     return Scaffold(
       appBar: _buildAppBar(),
       body: GachBongBackground(
@@ -40,7 +38,7 @@ class _CatalogScreenState extends State<CatalogScreen> {
               const SceneBanner(kind: SceneKind.shelf),
               SizedBox(height: 12 * scale),
               Text(
-                'Đã mở ${widget.store.unlockedItemCount}/30 món',
+                s.unlockedCount(unlockedCount, widget.data.items.length),
                 style: TextStyle(
                     fontFamily: 'serif',
                     fontSize: 18 * scale,
@@ -78,8 +76,8 @@ class _CatalogScreenState extends State<CatalogScreen> {
       elevation: 0,
       scrolledUnderElevation: 0,
       centerTitle: true,
-      title: const Text(
-        'Sổ hàng',
+      title: Text(
+        s.catalogTitle,
         style: TextStyle(
             fontFamily: 'serif',
             fontSize: 22,
@@ -98,49 +96,101 @@ class _CatalogScreenState extends State<CatalogScreen> {
 
   String _milestoneText() {
     final correct = widget.store.totalCorrect;
-    if (correct >= 30) return 'Kho đã mở hết — quá giỏi!';
-    final next = correct >= 15 ? 30 : correct >= 5 ? 15 : 5;
-    return 'Còn ${next - correct} lượt đúng nữa để mở 6 món mới';
+    const thresholds = ProgressStore.tierThresholds;
+    const perTier = [0, 6, 6, 6, 10];
+    if (correct >= thresholds.last) return s.allOpened;
+    final nextIdx = thresholds.indexWhere((t) => t > correct);
+    final next = thresholds[nextIdx];
+    return s.moreToOpen(next - correct, perTier[nextIdx]);
+  }
+
+  void _showItemImageDialog(Item item) {
+    showDialog<void>(
+      context: context,
+      builder: (_) => ItemImageDialog(item: item, showTraits: true),
+    );
   }
 
   Widget _card(BuildContext context, Item item, int unlockedTier, double scale) {
     final locked = item.tier > unlockedTier;
     return Container(
-      padding: EdgeInsets.all(8 * scale),
+      clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
         color: locked ? GameColors.paper : GameColors.pastelFor(item.id),
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: GameColors.wood, width: 2),
       ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+      child: Stack(
         children: [
-          if (locked)
-            Text('🔒', style: TextStyle(fontSize: 30 * scale))
-          else
-            ItemIcon(item: item, size: 34 * scale),
-          SizedBox(height: 6 * scale),
-          Text(
-            locked ? 'Mở ở ${item.unlockAt} lượt đúng' : item.name,
-            textAlign: TextAlign.center,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              fontSize: 16 * scale,
-              fontWeight: FontWeight.w700,
-              color: locked ? GameColors.dim : GameColors.ink,
+          Positioned.fill(
+            child: Material(
+              color: Colors.transparent,
+              child: InkWell(
+                onTap: locked ? null : () => _showItemImageDialog(item),
+                child: Padding(
+                  padding: EdgeInsets.all(8 * scale),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      if (locked)
+                        Text('🔒', style: TextStyle(fontSize: 30 * scale))
+                      else
+                        ItemIcon(item: item, size: 34 * scale),
+                      SizedBox(height: 6 * scale),
+                      Text(
+                        locked ? s.openAt(item.unlockAt) : item.name,
+                        textAlign: TextAlign.center,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 16 * scale,
+                          fontWeight: FontWeight.w700,
+                          color: locked ? GameColors.dim : GameColors.ink,
+                        ),
+                      ),
+                      if (!locked)
+                        Padding(
+                          padding: EdgeInsets.only(top: 3 * scale),
+                          child: Text(
+                            item.shortTrait,
+                            textAlign: TextAlign.center,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                                fontSize: 13 * scale, color: GameColors.dim),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
             ),
           ),
           if (!locked)
-            Padding(
-              padding: EdgeInsets.only(top: 3 * scale),
-              child: Text(
-                item.shortTrait,
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(
-                    fontSize: 13 * scale, color: GameColors.dim),
+            Positioned(
+              top: 4,
+              right: 4,
+              child: Semantics(
+                button: true,
+                label: s.viewPhoto(item.name),
+                child: Material(
+                  color: GameColors.paper.withValues(alpha: 0.88),
+                  shape: const CircleBorder(
+                    side: BorderSide(color: GameColors.wood, width: 1),
+                  ),
+                  child: InkWell(
+                    customBorder: const CircleBorder(),
+                    onTap: () => _showItemImageDialog(item),
+                    child: const Padding(
+                      padding: EdgeInsets.all(4),
+                      child: Icon(
+                        Icons.info_outline,
+                        size: 18,
+                        color: GameColors.woodDark,
+                      ),
+                    ),
+                  ),
+                ),
               ),
             ),
         ],

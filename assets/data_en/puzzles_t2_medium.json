@@ -1,0 +1,845 @@
+{
+  "puzzles": [
+    {
+      "id": "t2m001",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flood_daily",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Every morning I bike through a flooded stretch near my house. I need something to keep my feet dry—no need to cover my body, I already wear a raincoat.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "gang_tay_cao_su",
+        "khan_uot",
+        "tui_zip"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots keep your feet completely dry and let you cross flooded, muddy roads every day.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat covers your body and head, but puddle water still seeps into your shoes, so your feet stay wet crossing the flooded stretch.",
+        "o_che_mua": "An umbrella blocks from above, it can't keep your feet dry when the bike rolls through puddles.",
+        "gang_tay_cao_su": "Gloves keep hands dry while washing, they don't protect your feet.",
+        "khan_uot": "A wet wipe cleans up after you're already wet, it can't keep feet dry while you're walking.",
+        "tui_zip": "A zip bag holds small things, it can't cover your feet."
+      }
+    },
+    {
+      "id": "t2m002",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_hands_busy_carrying",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "This afternoon I have to carry a whole tray of goods across the yard in heavy rain, both hands full—is there something that covers my whole body without needing hands to hold it?",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "mu_rong_vanh",
+        "tui_giu_nhiet",
+        "khan_microfiber",
+        "den_doi_dau"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "A hooded raincoat goes over your body, covering both body and head with both hands completely free to carry the tray.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella blocks rain well, but you need at least one hand to hold it, and he's carrying the tray with both hands.",
+        "mu_rong_vanh": "A wide-brimmed hat shades your face and neck, it can't cover your body in heavy rain.",
+        "tui_giu_nhiet": "A cooler bag keeps food at temperature, it can't block rain.",
+        "khan_microfiber": "A microfiber cloth absorbs water, it can't shield a person from rain.",
+        "den_doi_dau": "A headlamp lights the way, it doesn't block rain."
+      }
+    },
+    {
+      "id": "t2m003",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "cut_precise_curves_paper",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "I work in a design office and often have to cut paper templates along tiny, complex curves—the utility knife keeps slipping. Is there something that cuts precisely along drawn lines?",
+      "choices": [
+        "keo_nho",
+        "dao_roc_giay",
+        "keo_dan_giay",
+        "bang_keo_trong",
+        "day_thun",
+        "binh_nuoc"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Small scissors cut paper along straight or curved lines, shaping and cutting templates precisely along the drawn lines.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A utility knife only cuts fast and straight on thin materials; cutting small curves makes it slip, just as he said.",
+        "keo_dan_giay": "Paper glue is for gluing, it can't cut a template.",
+        "bang_keo_trong": "Clear tape is for sticking and sealing, it can't cut along a drawn line.",
+        "day_thun": "A rubber band ties things, it can't cut paper.",
+        "binh_nuoc": "A water bottle holds drinking water, nothing to do with cutting templates."
+      }
+    },
+    {
+      "id": "t2m004",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "carry_water_sip_one_hand_commute",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "I ride my motorbike to work all day on the road and get thirsty—I need something to hold water in the storage box that won't spill after hours of bumping, and lets me drink right away with one hand.",
+      "choices": [
+        "binh_nuoc",
+        "tui_zip",
+        "tui_vai",
+        "hop_kin",
+        "kep_tui",
+        "khan_uot"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle has a tight lid, so it won't spill when shaken on the ride, and you can sip right away with one hand.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is watertight but has no screw cap; the moment you open it, water gushes out, so you can't drink with one hand right away.",
+        "tui_vai": "A cloth bag isn't watertight, water leaks everywhere in the storage box.",
+        "hop_kin": "A sealed box with a lid needs the whole lid opened to drink, and has no bottle mouth to drink from with one hand on the go.",
+        "kep_tui": "A bag clip seals a bag's mouth, it's not a water vessel.",
+        "khan_uot": "A wet wipe cleans hands and face, it doesn't hold water."
+      }
+    },
+    {
+      "id": "t2m005",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "clean_face_no_water_portable",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I sit in an air-conditioned office all day and want to freshen up my hands and face, but I'm too lazy to walk to the tap each time—is there something that cleans without water?",
+      "choices": [
+        "khan_uot",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "binh_nuoc",
+        "gang_tay_cao_su",
+        "tui_zip"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "A wet wipe is pre-moistened with solution, so you can clean your hands and face right away without water, handy to keep on the desk.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth needs water or cleaner alongside it to clean; it can't clean dry.",
+        "tam_bong_hai": "A sponge needs water to scrub, it can't wipe hands and face when there's no water.",
+        "binh_nuoc": "A water bottle holds drinking water, it doesn't wipe your hands and face.",
+        "gang_tay_cao_su": "Gloves protect hands while washing, they can't wipe your hands and face clean.",
+        "tui_zip": "A zip bag holds small things, it doesn't clean anything."
+      }
+    },
+    {
+      "id": "t2m006",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "scrub_gentle_non_scratch",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "My group just finished eating at the campsite, and I'm on dish duty washing a non-stick pan coated in grease—there's water in the stream, so I need something to scrub it clean without scratching the non-stick coating.",
+      "choices": [
+        "tam_bong_hai",
+        "khan_microfiber",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "dao_roc_giay",
+        "binh_nuoc"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "A sponge scrubs with water and soap and foams well; being soft, it won't scratch the pan's non-stick coating.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth is fine for dust and water marks, but it doesn't have enough scrubbing force to lift the greasy layer stuck on the pan.",
+        "khan_uot": "A wet wipe cleans quickly without water, it can't scrub a hard surface that needs force.",
+        "gang_tay_cao_su": "Gloves protect hands while washing, they don't scrub the pan.",
+        "dao_roc_giay": "A utility knife cuts thin materials, not for scrubbing.",
+        "binh_nuoc": "A water bottle holds water for washing, it doesn't scrub the pan."
+      }
+    },
+    {
+      "id": "t2m007",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "sun_shade_neck_hands_free_outdoor",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "On weekends I sit fishing for hours in the sun and my nape got badly burned—I need something that shades my neck and nape while my hands hold the rod, the breezier the better.",
+      "choices": [
+        "mu_rong_vanh",
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "khan_microfiber",
+        "kep_tui",
+        "tui_vai"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "A wide-brimmed hat sits on your head and shades your face, neck, and nape, leaving both hands free to hold the rod and staying cool all day.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella shades fine, but you need one hand to hold it, and he's holding the fishing rod.",
+        "ao_mua_co_mu": "A raincoat worn all day in the sun is hot and stuffy and not breathable, not for sun shade.",
+        "khan_microfiber": "A microfiber cloth cleans, it doesn't shade your neck and nape.",
+        "kep_tui": "A bag clip seals bags, it can't shade.",
+        "tui_vai": "A cloth bag holds things, it doesn't shade."
+      }
+    },
+    {
+      "id": "t2m008",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "carry_water_leakproof_hiking",
+      "customer": {
+        "name": "Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "I'm hiking all day and need to carry drinking water—what holds water tight without spilling into my backpack, and lets me top up at a stream?",
+      "choices": [
+        "binh_nuoc",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "khan_uot",
+        "tam_bong_hai"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle with a tight lid won't spill into your backpack while hiking, and its mouth opens to top up water at the stream easily.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is watertight but soft, it can't stand up to top up, and the moment you open it, water gushes out.",
+        "tui_giu_nhiet": "A cooler bag is an insulated bag for food, not a vessel for drinking water directly.",
+        "kep_tui": "A bag clip seals a bag's mouth, it can't hold water.",
+        "khan_uot": "A wet wipe cleans, it doesn't hold water.",
+        "tam_bong_hai": "A sponge absorbs water, it can't hold drinking water."
+      }
+    },
+    {
+      "id": "t2m009",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "glue_paperboard_flat_edges",
+      "customer": {
+        "name": "Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "I'm wrapping a box of homemade cookies as a gift: I need to spread glue on the folded edges of the thin cardboard box and press them flat to stick right away, without a raised strip of tape showing on the box.",
+      "choices": [
+        "keo_dan_giay",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "keo_nho",
+        "dao_roc_giay",
+        "day_thun"
+      ],
+      "correctItemId": "keo_dan_giay",
+      "explanation": "Paper glue spreads a thin even layer on the thin cardboard edges and dries fast so you can press the box flat right away, leaving no bulging glue strip.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is a single-sided strip; it'll bulge on the box edge instead of spreading flat.",
+        "bang_keo_hai_mat": "Double-sided tape is for fixing two surfaces together, not for gluing paper to paper, and can't be spread on the folded edges.",
+        "keo_nho": "Small scissors cut paper, they can't glue the box edges.",
+        "dao_roc_giay": "A utility knife cuts and slits, it has no glue to seal box edges.",
+        "day_thun": "A rubber band ties things, it can't glue cardboard edges flat."
+      }
+    },
+    {
+      "id": "t2m010",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "food_bag_see_through_sealable",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "I sell banh mi online and need a bag for each roll so customers can see the bread inside while the bag's mouth stays sealed.",
+      "choices": [
+        "tui_zip",
+        "tui_vai",
+        "hop_kin",
+        "kep_tui",
+        "keo_dan_giay",
+        "day_thun"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag is clear so customers can see the bread inside, and the zipper seals the bag's mouth shut.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag isn't clear so customers can't see the bread, and it doesn't seal the mouth either.",
+        "hop_kin": "A sealed box has a lid, but the box walls aren't transparent, so it doesn't meet the need to see the bread inside.",
+        "kep_tui": "A bag clip seals an already-open bag, it isn't a bag for holding bread itself.",
+        "keo_dan_giay": "Paper glue is for gluing paper, it can't hold bread.",
+        "day_thun": "A rubber band ties things, it's not a clear bag."
+      }
+    },
+    {
+      "id": "t2m011",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_odorproof_container_fragile_food",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "I'm packing some crispy, fragile cookies to send to my sibling by long-distance bus—I need a rigid container so they don't get crushed, and it has to be sealed so the cookie smell doesn't mix with the other luggage.",
+      "choices": [
+        "hop_kin",
+        "tui_giu_nhiet",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box with rigid walls keeps its shape so the cookies don't get crushed, and the tight lid keeps the cookie smell from mixing with other luggage.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "A cooler bag holds temperature well but its walls are soft, so the cookies still get crushed when the bag is squeezed.",
+        "tui_zip": "A zip bag seals but its walls are soft; squeezed hard, the crispy cookies get crushed.",
+        "tui_vai": "A cloth bag has no rigid walls, it can't protect fragile cookies.",
+        "kep_tui": "A bag clip seals a bag's mouth, it's not a rigid container.",
+        "keo_dan_giay": "Paper glue glues paper, it can't hold cookies."
+      }
+    },
+    {
+      "id": "t2m012",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "reseal_open_bag_keep_crispy",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "I just opened a bag of cashews but couldn't finish them—I need something to clip this bag's mouth shut tight so the nuts stay crispy tomorrow, without pouring them into something else.",
+      "choices": [
+        "kep_tui",
+        "day_thun",
+        "tui_zip",
+        "hop_kin",
+        "tui_giu_nhiet",
+        "khan_uot"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip grips the opened cashew bag's mouth tightly to seal it, limiting humid air so the nuts stay crispy, with no need to pour them elsewhere.",
+      "wrongExplanations": {
+        "day_thun": "A rubber band can tie the bag's mouth but isn't as tight as a clip, so humid air still gets in and softens the nuts.",
+        "tui_zip": "A zip bag is another bag, and she doesn't want to pour the cashews into something else.",
+        "hop_kin": "A sealed box also means pouring the nuts into a box, not clipping the bag that's already open.",
+        "tui_giu_nhiet": "A cooler bag is a different container, it can't clip this cashew bag shut.",
+        "khan_uot": "A wet wipe cleans, it can't seal the bag's mouth."
+      }
+    },
+    {
+      "id": "t2m013",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "absorb_water_streak_free_reusable",
+      "customer": {
+        "name": "Mr. Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "The glass door of my kitchen cabinet just got splattered and streaked by rain—I need something that soaks up all those water streaks, wipes without leaving marks, and can be washed and reused.",
+      "choices": [
+        "khan_microfiber",
+        "khan_uot",
+        "tam_bong_hai",
+        "gang_tay_cao_su",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth absorbs water strongly, wipes water streaks without leaving marks, and can be washed and reused.",
+      "wrongExplanations": {
+        "khan_uot": "A wet wipe is one-use and thrown away, it can't absorb a large amount of water like rain streaks.",
+        "tam_bong_hai": "A sponge absorbs water but can't wipe dry; after wiping it stays damp and leaves streaks.",
+        "gang_tay_cao_su": "Gloves protect hands while washing, they can't wipe the glass.",
+        "tui_vai": "A cloth bag holds things, it doesn't absorb water streaks.",
+        "day_thun": "A rubber band ties things, it can't wipe anything."
+      }
+    },
+    {
+      "id": "t2m014",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "store_drinking_water_pour_spout",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I boil filtered water and let it cool for the whole family, and need something to hold it in the fridge—the lid must screw on tight so it doesn't leak even lying on its side, and I should be able to pour it into glasses right at the table.",
+      "choices": [
+        "binh_nuoc",
+        "tui_zip",
+        "tui_vai",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "tam_bong_hai"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle has a screw lid tight enough that it won't leak even lying on its side in the fridge, and the mouth pours water into glasses neatly.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag has no screw cap; open its mouth and water gushes, it can't pour neatly into glasses.",
+        "tui_vai": "A cloth bag isn't watertight, water leaks all over the fridge.",
+        "tui_giu_nhiet": "A cooler bag is an insulated bag for food, not a drinking-water vessel with a screw cap.",
+        "kep_tui": "A bag clip seals a bag's mouth, it can't hold water.",
+        "tam_bong_hai": "A sponge absorbs water, it can't hold it."
+      }
+    },
+    {
+      "id": "t2m015",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "attach_paper_to_wall_hidden_adhesive",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The calendar hanging in my room broke a corner; I want to stick the calendar's corner flat to the wall and keep it firmly in place for a long time—without visible glue on the outside, and without drilling holes in the wall.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "keo_dan_giay",
+        "dao_roc_giay",
+        "day_thun",
+        "keo_nho"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape fixes the calendar's corner to the wall with the tape hidden between surfaces so no glue shows outside, and no drilling needed.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is single-sided, so the tape strip shows right on the outside, failing the no-visible-glue requirement.",
+        "keo_dan_giay": "Paper glue only bonds paper to paper or thin cardboard; gluing paper to a wall won't hold firmly for long.",
+        "dao_roc_giay": "A utility knife cuts materials, it can't stick a calendar to the wall.",
+        "day_thun": "A rubber band ties things, it can't stick a calendar flat to the wall.",
+        "keo_nho": "Small scissors cut paper and fabric, they don't glue."
+      }
+    },
+    {
+      "id": "t2m016",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "cut_fabric_straight_edge",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "The tarp over my window tore a long ragged edge; I want to cut off the frayed part straight before patching it—what cuts tarp fabric along a straight line?",
+      "choices": [
+        "keo_nho",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "keo_dan_giay",
+        "day_thun",
+        "tui_zip"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Small scissors can cut fabric along straight or curved lines, trimming off the ragged edge straight so it can be patched again.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A utility knife only cuts thin materials like paper, tape, cardboard—thick tarp fabric isn't cut cleanly by the blade.",
+        "bang_keo_trong": "Clear tape sticks and seals the tear, it can't cut fabric.",
+        "keo_dan_giay": "Paper glue is for gluing, it can't cut tarp fabric.",
+        "day_thun": "A rubber band ties things, it can't cut.",
+        "tui_zip": "A zip bag holds small things, it can't cut fabric."
+      }
+    },
+    {
+      "id": "t2m017",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_tight_space_directed",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Power went out last night and I had to fish out a needle that dropped under the cabinet—I need something that lights right into the narrow gap under the cabinet, reaches into the crevice, and aims the light where I want.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "dao_roc_giay",
+        "khan_uot",
+        "tui_vai"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A small flashlight is compact and handheld, reaching into the narrow gap under the cabinet and aiming light right into the crevice you need to see.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp shines wherever the face turns, but you can't stick your face under a narrow cabinet to light the crevice down there.",
+        "pin_tieu": "A battery is the power source for the light, it doesn't glow on its own.",
+        "dao_roc_giay": "A utility knife cuts materials, it doesn't glow.",
+        "khan_uot": "A wet wipe cleans, it can't light.",
+        "tui_vai": "A cloth bag holds things, it doesn't glow."
+      }
+    },
+    {
+      "id": "t2m018",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "light_read_without_disturbing_others",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Lights-out is on but I'm still twenty pages into a story—I need something that shines just on my page, not across the room disturbing others, while both hands hold the thick book.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "tui_zip",
+        "kep_tui",
+        "mu_rong_vanh"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp on your forehead shines exactly where you look, lighting only the page and not the whole room, with both hands free to hold the book.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight must be held with one hand and has no stand, but he needs both hands to hold the thick book.",
+        "pin_tieu": "A battery powers the light, it doesn't glow on its own.",
+        "tui_zip": "A zip bag holds small things, it doesn't glow.",
+        "kep_tui": "A bag clip seals bags, it can't light.",
+        "mu_rong_vanh": "A wide-brimmed hat shades the sun, it doesn't glow."
+      }
+    },
+    {
+      "id": "t2m019",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "cinch_large_bundle_bag",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Summer break's coming, and I'm gathering the shared room's blankets and pillows into a big plastic bag—I need something to cinch the bag's mouth tightly around this big bundle to keep it neat.",
+      "choices": [
+        "day_thun",
+        "kep_tui",
+        "tui_zip",
+        "bang_keo_trong",
+        "dao_roc_giay",
+        "khan_uot"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A rubber band stretches, wraps around the bag's mouth and the big blanket-pillow bundle and cinches tight, and comes off easily too.",
+      "wrongExplanations": {
+        "kep_tui": "A small bag clip can only seal a thin bag's mouth, it can't cinch around a big blanket-pillow bundle.",
+        "tui_zip": "A zip bag is another bag, it can't cinch the plastic bag holding things.",
+        "bang_keo_trong": "Clear tape sticks one-sided, it can't cinch a bundle, and taking it off tears the bag.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't cinch anything.",
+        "khan_uot": "A wet wipe cleans, it can't cinch a bag's mouth."
+      }
+    },
+    {
+      "id": "t2m020",
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "scrub_grease_with_force",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "The shared room's sink has grease hardened around the drain—I need something to scrub with water to lift the grease, that can take force and absorbs water.",
+      "choices": [
+        "tam_bong_hai",
+        "khan_uot",
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "dao_roc_giay",
+        "binh_nuoc"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "A sponge scrubs with water and foams well, and can take force, so it lifts the hardened grease.",
+      "wrongExplanations": {
+        "khan_uot": "A wet wipe cleans quickly without water, it can't scrub a hard surface that needs force.",
+        "khan_microfiber": "A microfiber cloth is fine for dust and water marks, but not enough scrubbing force to lift hardened grease.",
+        "gang_tay_cao_su": "Gloves protect hands while washing, they can't scrub the sink.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't scrub.",
+        "binh_nuoc": "A water bottle holds water for washing, it can't scrub grease."
+      }
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "glue_reattach_shoe_sole",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "The sole of my work shoes peeled off in a patch, and rain gets in and soaks my socks. I don't want to throw away still-new shoes—is there something to glue the sole back on?",
+      "choices": [
+        "keo_dan_giay",
+        "bang_keo_hai_mat",
+        "day_thun",
+        "dao_roc_giay",
+        "keo_nho",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "keo_dan_giay",
+      "explanation": "Paper glue bonds the shoe sole firmly, holds up to walking in the rain, and once dry you can walk normally again.",
+      "wrongExplanations": {
+        "keo_nho": "Small scissors can't glue the shoe sole.",
+        "bang_keo_trong": "Clear tape is for paper, it peels right off as you walk.",
+        "bang_keo_hai_mat": "Double-sided tape can't withstand a person's walking weight.",
+        "dao_roc_giay": "A utility knife doesn't glue shoes.",
+        "day_thun": "A rubber band ties temporarily, after a few steps it slips off."
+      },
+      "id": "t2m021"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "wide_hat_drizzle_sun_cycling",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I bike to work in the morning, it drizzles lightly and sometimes the sun peeks out. A raincoat is too hot, and holding an umbrella leaves one hand steering, which is dangerous. Help me pick.",
+      "choices": [
+        "gang_tay_cao_su",
+        "o_che_mua",
+        "den_doi_dau",
+        "ao_mua_co_mu",
+        "mu_rong_vanh",
+        "tui_zip"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "A wide-brimmed hat blocks both drizzle and sun, sits on your head, and both hands steer freely.",
+      "wrongExplanations": {
+        "o_che_mua": "Holding an umbrella while biking means one hand steering, and drizzle with crosswind makes the umbrella jerk around.",
+        "ao_mua_co_mu": "A raincoat blocks rain well, but biking in drizzle it's stuffy and hot, and you arrive soaked in sweat.",
+        "den_doi_dau": "A headlamp lights the way, it doesn't block drizzle.",
+        "gang_tay_cao_su": "Gloves don't block rain.",
+        "tui_zip": "A zip bag doesn't block rain."
+      },
+      "id": "t2m022"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "wide_hat_gardening_hands_free",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "I garden, pruning and weeding for hours outdoors. The sun beats straight onto my face and neck, and my hands are dirty with soil so I don't want to raise them to shade. Give me something.",
+      "choices": [
+        "gang_tay_cao_su",
+        "o_che_mua",
+        "day_thun",
+        "keo_nho",
+        "ao_mua_co_mu",
+        "mu_rong_vanh"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "A wide-brimmed hat shades face and neck, worn on the head for hours of gardening, with no need to raise your hands.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella can be stuck by the roots but the wind knocks it over, and you'd have to hold it anyway.",
+        "ao_mua_co_mu": "A raincoat can shade the sun, but wearing a closed coat to garden is hot and stuffy.",
+        "keo_nho": "Small scissors are for pruning, not sun shade.",
+        "gang_tay_cao_su": "Gloves protect your hands, your neck still burns.",
+        "day_thun": "A rubber band doesn't shade."
+      },
+      "id": "t2m023"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "wet_wipe_clean_hands_outdoor_meal",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "I set up the crew's lunch table out in the yard, and there's no tap to wash hands there. What lets everyone wipe their hands clean before eating?",
+      "choices": [
+        "binh_nuoc",
+        "tui_vai",
+        "tam_bong_hai",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "khan_microfiber"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "A wet wipe—one sheet each—cleans greasy hands with no water needed, and you toss the used sheet.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth wipes dry, it doesn't cut grease on hands, and it needs washing.",
+        "tam_bong_hai": "A sponge needs running water to use.",
+        "binh_nuoc": "A water bottle can pour to rinse, but it wastes water and hands still aren't grease-free.",
+        "gang_tay_cao_su": "Gloves don't clean hands.",
+        "tui_vai": "A cloth bag can't wipe hands."
+      },
+      "id": "t2m024"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "sponge_scrub_sink_stains",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "My stainless steel sink has yellowed stains around the drain, it looks so old. What can scrub the stains clean without needing fingernails?",
+      "choices": [
+        "khan_uot",
+        "keo_nho",
+        "khan_microfiber",
+        "day_thun",
+        "dao_roc_giay",
+        "tam_bong_hai"
+      ],
+      "correctItemId": "tam_bong_hai",
+      "explanation": "A sponge with a slightly textured scrubbing side cleans the stainless sink's stains to a shine without scratching.",
+      "wrongExplanations": {
+        "khan_uot": "A wet wipe can lightly wipe, but for hard-set stains it lacks force.",
+        "khan_microfiber": "A microfiber cloth is fine for dust, but hard stains need an abrasive scrubbing pad.",
+        "dao_roc_giay": "A utility knife isn't for scrubbing the sink.",
+        "keo_nho": "Small scissors can't scrub the sink.",
+        "day_thun": "A rubber band can't scrub."
+      },
+      "id": "t2m025"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "water_bottle_long_walk_hydration",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "I often take long walks in the afternoon to stay fit, sweat a lot, and my throat gets dry. I need something to carry drinking water along the way, compact and light.",
+      "choices": [
+        "binh_nuoc",
+        "mu_rong_vanh",
+        "khan_uot",
+        "day_thun",
+        "tui_vai",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle filled up and carried along, you sip as you walk, compact in hand.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "A cooler bag can hold a water bottle but doesn't contain water itself.",
+        "khan_uot": "A wet wipe is cooling to wipe, you can't drink it.",
+        "mu_rong_vanh": "A wide-brimmed hat shades the sun, it doesn't hold water.",
+        "tui_vai": "A cloth bag can hold a bottle but has no water in it.",
+        "day_thun": "A rubber band doesn't hold water."
+      },
+      "id": "t2m026"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "water_bottle_refill_work_desk",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "I sit at a desk all day and forget to drink water, my skin gets dry. I need something to keep water on the desk, so seeing it reminds me to drink, and I can carry it to the tap to refill when it's empty.",
+      "choices": [
+        "binh_nuoc",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "den_doi_dau",
+        "khan_uot",
+        "tam_bong_hai"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle sits on the desk, seeing it reminds you to drink, and it's handy to carry off to refill.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "A cooler bag keeps a bottle's temperature, it's not a water bottle itself.",
+        "khan_uot": "A wet wipe isn't drinking water.",
+        "tam_bong_hai": "A sponge is unrelated.",
+        "kep_tui": "A bag clip doesn't hold water.",
+        "den_doi_dau": "A headlamp doesn't hold water."
+      },
+      "id": "t2m027"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "scissors_cut_fabric_pattern",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "I'm sewing a dress for my child myself and need to cut fabric along the chalk lines I drew. What cuts fabric precisely along the line?",
+      "choices": [
+        "bang_keo_trong",
+        "gang_tay_cao_su",
+        "keo_dan_giay",
+        "dao_roc_giay",
+        "day_thun",
+        "keo_nho"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Small scissors with sharp blades cut fabric along the chalk lines, precise on every curve.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A utility knife is sharp for cutting cardboard, but cutting fabric along curves makes the fabric fray.",
+        "keo_dan_giay": "Paper glue can't cut fabric.",
+        "bang_keo_trong": "Clear tape can't cut fabric.",
+        "day_thun": "A rubber band can't cut fabric.",
+        "gang_tay_cao_su": "Gloves can't cut fabric."
+      },
+      "id": "t2m028"
+    },
+    {
+      "tier": 2,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "scissors_trim_banana_leaf_wrap",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I'm wrapping banh it in banana leaves; the leaves are too big so I need to trim them to fit the cakes, cutting the leaf edges nice so they wrap neatly. What cuts banana leaves neatly?",
+      "choices": [
+        "dao_roc_giay",
+        "keo_dan_giay",
+        "bang_keo_trong",
+        "tam_bong_hai",
+        "day_thun",
+        "keo_nho"
+      ],
+      "correctItemId": "keo_nho",
+      "explanation": "Small scissors cut banana leaves as you like, giving a nice edge and a neat wrap.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A utility knife can cut leaves, but banana leaves are slippery, the knife slips dangerously and the edge isn't nice.",
+        "keo_dan_giay": "Paper glue doesn't cut leaves.",
+        "bang_keo_trong": "Clear tape doesn't cut leaves.",
+        "tam_bong_hai": "A sponge doesn't cut leaves.",
+        "day_thun": "A rubber band doesn't cut leaves."
+      },
+      "id": "t2m029"
+    }
+  ]
+}

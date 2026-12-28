@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vui/models/game_mode.dart';
 import 'package:vui/models/item.dart';
 import 'package:vui/models/puzzle.dart';
 import 'package:vui/screens/game_screen.dart';
 import 'package:vui/screens/home_screen.dart';
 import 'package:vui/services/data_loader.dart';
 import 'package:vui/services/progress_store.dart';
+import 'package:vui/widgets/banners/scene_banner.dart';
 
 const _fixtureItems = [
   ('a0', 'Áo mưa có mũ', '🧥'),
@@ -60,6 +62,15 @@ Future<(GameData, ProgressStore)> _fixture({String? dialogue}) async {
 }
 
 void main() {
+  setUp(() {
+    ProgressStore.unlockOverride = false;
+    SceneBanner.ambientEnabled = false;
+  });
+  tearDown(() {
+    ProgressStore.unlockOverride = null;
+    SceneBanner.ambientEnabled = true;
+  });
+
   testWidgets('home hien nut Mo cua va Sổ hàng', (tester) async {
     final (data, store) = await _fixture();
     await tester.pumpWidget(MaterialApp(home: HomeScreen(data: data, store: store)));
@@ -210,5 +221,56 @@ void main() {
     expect(find.byType(GameScreen), findsOneWidget);
     expect(find.byType(SingleChildScrollView), findsWidgets);
     await tester.binding.setSurfaceSize(null);
+  });
+
+  testWidgets('mo dialog anh va tam dung -> dung dong ho va cho thoat',
+      (tester) async {
+    final (data, store) = await _fixture();
+    await store.setTutorialDone(true);
+    await tester.pumpWidget(
+        MaterialApp(home: GameScreen(data: data, store: store)));
+    await tester.pumpAndSettle();
+
+    // Mo anh thuc te qua icon info -> dong ho khong giam trong 3 giay
+    await tester.tap(find.byIcon(Icons.info_outline).first);
+    await tester.pumpAndSettle();
+    await tester.pump(const Duration(seconds: 3));
+    await tester.tap(find.text('Đóng'));
+    await tester.pumpAndSettle();
+    expect(find.text('30 giây'), findsOneWidget);
+
+    // Bam nut tam dung -> hien hop thoai Tam dung
+    await tester.tap(find.byIcon(Icons.pause_rounded));
+    await tester.pumpAndSettle();
+    expect(find.text('Tạm dừng'), findsOneWidget);
+    expect(find.text('Tiếp tục chơi'), findsOneWidget);
+    expect(find.text('Thoát về nhà'), findsOneWidget);
+    await tester.tap(find.text('Tiếp tục chơi'));
+    await tester.pumpAndSettle();
+    expect(find.text('Tạm dừng'), findsNothing);
+  });
+
+  testWidgets('che do On cau sai hien tren Home va xoa cau sau khi lam dung',
+      (tester) async {
+    final (data, store) = await _fixture();
+    await store.recordPuzzleOutcome('t0e001', correct: false);
+    await tester.pumpWidget(
+        MaterialApp(home: HomeScreen(data: data, store: store)));
+    await tester.pumpAndSettle();
+    expect(find.text('Ôn câu sai'), findsOneWidget);
+    expect(find.text('1'), findsOneWidget);
+
+    await tester.pumpWidget(MaterialApp(
+        home: GameScreen(data: data, store: store, mode: GameMode.review)));
+    await tester.pumpAndSettle();
+    expect(find.text('Ôn 1/1'), findsOneWidget);
+    expect(find.text('Không tính giờ'), findsOneWidget);
+
+    await tester.ensureVisible(find.text('Áo mưa có mũ'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Áo mưa có mũ'));
+    await tester.pumpAndSettle();
+    expect(store.wrongPuzzleCount, 0);
+    expect(find.text('Hoàn thành ôn tập'), findsOneWidget);
   });
 }

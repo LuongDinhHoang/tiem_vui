@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4m001",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_sang_bang_dau",
+      "customer": {
+        "name": "Mr. Chín",
+        "emoji": "👴"
+      },
+      "dialogue": "The power went out last night and the whole neighborhood went dark; lucky I still had a can of oil. What can light the place up?",
+      "choices": [
+        "den_dau",
+        "quat_mo",
+        "ban_ui_than",
+        "am_sanh",
+        "ao_mua_co_mu",
+        "gao_dua"
+      ],
+      "correctItemId": "den_dau",
+      "explanation": "An oil lamp burns oil and sits on the table, lighting the room all night when the power's out.",
+      "wrongExplanations": {
+        "quat_mo": "A palm-leaf fan makes a breeze, it doesn't give light.",
+        "ban_ui_than": "A charcoal iron is for pressing clothes, not lighting up.",
+        "am_sanh": "A clay teapot is for making tea, it doesn't give light.",
+        "ao_mua_co_mu": "A raincoat keeps off rain, it doesn't light up.",
+        "gao_dua": "A coconut shell dipper is for scooping water, it doesn't give light."
+      }
+    },
+    {
+      "id": "t4m002",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "t4_la_phang_ao",
+      "customer": {
+        "name": "Ms. Tám",
+        "emoji": "👩"
+      },
+      "dialogue": "Tomorrow's the death anniversary feast and my clothes are all wrinkled. What can smooth them out?",
+      "choices": [
+        "ban_ui_than",
+        "den_dau",
+        "am_sanh",
+        "khan_microfiber",
+        "day_thun",
+        "can_dia"
+      ],
+      "correctItemId": "ban_ui_than",
+      "explanation": "A charcoal iron heats up from the glowing coals inside and presses out the wrinkles.",
+      "wrongExplanations": {
+        "den_dau": "An oil lamp is for lighting, it doesn't press clothes.",
+        "am_sanh": "A clay teapot is for making tea.",
+        "khan_microfiber": "A cloth wipes dust, it doesn't smooth wrinkles.",
+        "day_thun": "A rubber band is for tying up bundles.",
+        "can_dia": "A balance scale is for weighing goods."
+      }
+    },
+    {
+      "id": "t4m003",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_ham_tra_nong",
+      "customer": {
+        "name": "Grandma",
+        "emoji": "👵"
+      },
+      "dialogue": "Guests are coming over and I want to brew a pot of hot tea that stays warm a long time. What's best for that?",
+      "choices": [
+        "am_sanh",
+        "binh_nuoc",
+        "gao_dua",
+        "ro_tre",
+        "den_dau",
+        "khan_uot"
+      ],
+      "correctItemId": "am_sanh",
+      "explanation": "A clay teapot holds heat well, so it brews hot tea and keeps the aroma for a long while.",
+      "wrongExplanations": {
+        "binh_nuoc": "A water bottle is for cold water, not brewing tea.",
+        "gao_dua": "A coconut shell dipper is for scooping water.",
+        "ro_tre": "A bamboo basket is for holding vegetables.",
+        "den_dau": "An oil lamp is for lighting.",
+        "khan_uot": "A wet cloth is for wiping."
+      }
+    },
+    {
+      "id": "t4m004",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4_can_hang_chuan",
+      "customer": {
+        "name": "Mr. Hai",
+        "emoji": "🧑"
+      },
+      "dialogue": "I sell dried goods at the market and customers want exact amounts. What weighs things out precisely?",
+      "choices": [
+        "can_dia",
+        "thuong_day",
+        "ro_tre",
+        "tui_vai",
+        "keo_dan_giay",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "can_dia",
+      "explanation": "A balance scale compares the goods against weights, so it measures dried goods very precisely.",
+      "wrongExplanations": {
+        "thuong_day": "A measuring tape measures length, not weight.",
+        "ro_tre": "A bamboo basket is for holding goods, it doesn't weigh.",
+        "tui_vai": "A cloth bag is for carrying things.",
+        "keo_dan_giay": "Paper glue is for sticking things.",
+        "binh_xit_da_nang": "A spray bottle is for cleaning."
+      }
+    },
+    {
+      "id": "t4x002",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4x_dung_rau",
+      "customer": {
+        "name": "Mr. Tu",
+        "emoji": "👨"
+      },
+      "dialogue": "I came back from the market with veggies still wet. What can hold them so they drain, and is easy to carry?",
+      "choices": [
+        "ro_tre",
+        "tui_vai",
+        "hop_kin",
+        "tui_zip",
+        "gao_dua",
+        "choi_dot"
+      ],
+      "correctItemId": "ro_tre",
+      "explanation": "A loosely woven bamboo basket holds the veggies while letting water drain — handy for the market.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth tote is closed, so wet veggies will pool water inside.",
+        "hop_kin": "A sealed container traps the water, so nothing drains.",
+        "tui_zip": "A zip bag is sealed — water can't escape.",
+        "gao_dua": "A coconut ladle only scoops a little water, not a load of veggies.",
+        "choi_dot": "A straw broom is for sweeping, not holding veggies."
+      }
+    }
+  ]
+}

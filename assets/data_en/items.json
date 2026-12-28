@@ -1,0 +1,724 @@
+{
+  "items": [
+    {
+      "id": "ao_mua_co_mu",
+      "name": "Raincoat with hood",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "ao_mua_co_mu"
+      },
+      "shortTrait": "Covers head and body, keeps both hands free",
+      "traits": [
+        "Put it on and it covers both body and head thanks to the attached hood",
+        "Both hands stay completely free walking in the rain",
+        "No help when the road floods",
+        "Folds up to carry along but bulkier than an umbrella"
+      ],
+      "image": "assets/images/ao_mua_co_mu.jpg"
+    },
+    {
+      "id": "o_che_mua",
+      "name": "Umbrella",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "o_che_mua"
+      },
+      "shortTrait": "Light cover from rain and sun, one hand to hold",
+      "traits": [
+        "Good rain and sun cover for one person on foot",
+        "Takes at least one hand to hold",
+        "Folds up small into a handbag",
+        "Hard to use when your hands are full carrying things"
+      ],
+      "image": "assets/images/o_che_mua.jpg"
+    },
+    {
+      "id": "ung_cao_su",
+      "name": "Rubber boots",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "ung_cao_su"
+      },
+      "shortTrait": "Keeps feet dry, walks through flooded streets",
+      "traits": [
+        "Keeps feet totally dry in the rain or on flooded roads",
+        "Walks through puddles and mud without slipping",
+        "Doesn't cover your body or head",
+        "Only for when you need them, not for everyday indoor wear"
+      ],
+      "image": "assets/images/ung_cao_su.jpg"
+    },
+    {
+      "id": "tui_zip",
+      "name": "Ziplock bag",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_zip"
+      },
+      "shortTrait": "Seals water out for small things, not rigid",
+      "traits": [
+        "The zip seals the bag shut with good water resistance",
+        "Clear so you can see what's inside",
+        "Soft sides, strong pressure can crush what's inside",
+        "Good for small things: papers, small gadgets, dry snacks"
+      ],
+      "image": "assets/images/tui_zip.jpg"
+    },
+    {
+      "id": "den_pin",
+      "name": "Flashlight",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "den_pin"
+      },
+      "shortTrait": "Lights your way in the dark, one-handed",
+      "traits": [
+        "Lights up one direction in the dark",
+        "Handheld, aim the light wherever you like",
+        "Compact enough for a pocket, needs batteries to run",
+        "No stand, won't stand up on its own to shine"
+      ],
+      "image": "assets/images/den_pin.jpg"
+    },
+    {
+      "id": "pin_tieu",
+      "name": "Small batteries",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "pin_tieu"
+      },
+      "shortTrait": "Powers flashlights and small devices",
+      "traits": [
+        "Power source for flashlights and devices that use small batteries",
+        "Doesn't light up on its own",
+        "Keeps a long time, handy when the power goes out",
+        "Won't work for things that plug straight into the wall"
+      ],
+      "image": "assets/images/pin_tieu.jpg"
+    },
+    {
+      "id": "dao_roc_giay",
+      "name": "Utility knife",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "dao_roc_giay"
+      },
+      "shortTrait": "Slices paper, cuts tape, opens boxes",
+      "traits": [
+        "Cuts and slices thin material: paper, tape, cardboard boxes",
+        "Sharp blade, retracts when not in use",
+        "Won't cut hard stuff like wood, metal, or thick plastic",
+        "Not for turning screws or hammering nails"
+      ],
+      "image": "assets/images/dao_roc_giay.jpg"
+    },
+    {
+      "id": "bang_keo_trong",
+      "name": "Clear tape",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "bang_keo_trong"
+      },
+      "shortTrait": "Tapes paper, patches small tears, one-sided",
+      "traits": [
+        "Sticks on one side, the tape shows after sticking",
+        "Tapes paper, covers small tears, hides seams",
+        "Waterproof where it's stuck",
+        "Can't join two surfaces without the tape showing"
+      ],
+      "image": "assets/images/bang_keo_trong.jpg"
+    },
+    {
+      "id": "khan_microfiber",
+      "name": "Microfiber cloth",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "khan_microfiber"
+      },
+      "shortTrait": "Wipes clean without streaks, absorbs, dries fast",
+      "traits": [
+        "Soaks up water well, wipes dust and water spots without streaks",
+        "Dries fast after use, wash it and reuse it",
+        "No harsh chemicals, won't scratch surfaces",
+        "No solution included, needs water or a cleaner with it"
+      ],
+      "image": "assets/images/khan_microfiber.jpg"
+    },
+    {
+      "id": "hop_kin",
+      "name": "Airtight container",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "hop_kin"
+      },
+      "shortTrait": "Rigid sides, sealed lid, keeps food from getting squashed",
+      "traits": [
+        "Rigid sides hold their shape, pressure won't crush what's inside",
+        "Sealed lid keeps moisture in, smells don't leak in or out",
+        "Great for food and fragile things",
+        "Doesn't collapse, takes the same space even when empty"
+      ],
+      "image": "assets/images/hop_kin.jpg"
+    },
+    {
+      "id": "tui_vai",
+      "name": "Cloth bag",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_vai"
+      },
+      "shortTrait": "Sturdy holder, folds up, not waterproof",
+      "traits": [
+        "Holds a lot, tough, reusable many times",
+        "Folds up to bring to the market or grocery store",
+        "Not waterproof, no rigid sides",
+        "Won't protect fragile things under pressure"
+      ],
+      "image": "assets/images/tui_vai.jpg"
+    },
+    {
+      "id": "kep_tui",
+      "name": "Bag clip",
+      "tier": 0,
+      "unlockAt": 0,
+      "icon": {
+        "kind": "custom",
+        "value": "kep_tui"
+      },
+      "shortTrait": "Clips an opened bag shut, keeps things from spilling",
+      "traits": [
+        "Clamps soft opened bags shut again",
+        "Keeps bagged food from spilling, limits air getting in",
+        "Small, reusable many times",
+        "Doesn't seal watertight like a zip, won't stand on its own"
+      ],
+      "image": "assets/images/kep_tui.jpg"
+    },
+    {
+      "id": "den_doi_dau",
+      "name": "Headlamp",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "den_doi_dau"
+      },
+      "shortTrait": "Lights up hands-free, worn on your forehead",
+      "traits": [
+        "Worn on the forehead, the light points where you look",
+        "Both hands totally free working in the dark",
+        "Needs batteries to run",
+        "Can't shine a different way than your face is turned"
+      ],
+      "image": "assets/images/den_doi_dau.jpg"
+    },
+    {
+      "id": "tui_giu_nhiet",
+      "name": "Insulated bag",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "tui_giu_nhiet"
+      },
+      "shortTrait": "Keeps food hot or cold for hours on the go",
+      "traits": [
+        "Keeps food hot or cold for hours",
+        "Thick insulated walls, good for long trips",
+        "Soft sides, won't protect against crushing like a hard box",
+        "Doesn't heat or cool things itself, just holds the temperature"
+      ],
+      "image": "assets/images/tui_giu_nhiet.jpg"
+    },
+    {
+      "id": "nut_tai_chong_on",
+      "name": "Earplugs",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "nut_tai_chong_on"
+      },
+      "shortTrait": "Blocks noise, small enough to carry",
+      "traits": [
+        "Plug your ears, dull the noise so you can sleep or focus",
+        "Tiny, pocket them and carry them anywhere",
+        "Makes no sound, doesn't block every noise completely",
+        "Won't block vibrations through beds or walls"
+      ],
+      "image": "assets/images/nut_tai_chong_on.jpg"
+    },
+    {
+      "id": "bang_keo_hai_mat",
+      "name": "Double-sided tape",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "bang_keo_hai_mat"
+      },
+      "shortTrait": "Sticks two things together, no tape showing outside",
+      "traits": [
+        "Bonds two surfaces with no tape visible on the outside",
+        "No drilling or nailing needed",
+        "Hard to remove, can peel off along the surface",
+        "Not for paper-to-paper like regular glue"
+      ],
+      "image": "assets/images/bang_keo_hai_mat.jpg"
+    },
+    {
+      "id": "gang_tay_cao_su",
+      "name": "Rubber gloves",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "gang_tay_cao_su"
+      },
+      "shortTrait": "Keeps hands dry while washing, waterproof",
+      "traits": [
+        "Waterproof, keeps hands dry washing dishes, cleaning, touching mild chemicals",
+        "Snug on your hands, you can still grip things",
+        "Won't warm your hands when it's cold",
+        "No good for jobs that need feeling surface texture"
+      ],
+      "image": "assets/images/gang_tay_cao_su.jpg"
+    },
+    {
+      "id": "day_thun",
+      "name": "Rubber band",
+      "tier": 1,
+      "unlockAt": 10,
+      "icon": {
+        "kind": "custom",
+        "value": "day_thun"
+      },
+      "shortTrait": "Ties, binds, stretches to hold tight",
+      "traits": [
+        "Stretches to bind several things together",
+        "Ties bag openings, rolled paper, bundles of stuff",
+        "Doesn't stick to surfaces, leaves no glue marks",
+        "Not as sealed as a zip or lid"
+      ],
+      "image": "assets/images/day_thun.jpg"
+    },
+    {
+      "id": "keo_dan_giay",
+      "name": "Paper glue",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "keo_dan_giay"
+      },
+      "shortTrait": "Bonds paper to paper firmly, won't take heavy load",
+      "traits": [
+        "Bonds paper to paper and thin cardboard, dries fast",
+        "Only for light things, won't take heavy pulling",
+        "Won't bond two hard surfaces durably",
+        "Glue shows if you join two things, not waterproof"
+      ],
+      "image": "assets/images/keo_dan_giay.jpg"
+    },
+    {
+      "id": "keo_nho",
+      "name": "Small scissors",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "keo_nho"
+      },
+      "shortTrait": "Cuts paper, cloth, thread as you like",
+      "traits": [
+        "Cuts paper, cloth, thread, tape in straight or curved lines",
+        "Shapes and cuts patterns precisely along drawn lines",
+        "Won't cut hard stuff like thick plastic or metal",
+        "Doesn't glue or join materials"
+      ],
+      "image": "assets/images/keo_nho.jpg"
+    },
+    {
+      "id": "mu_rong_vanh",
+      "name": "Wide-brimmed hat",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "mu_rong_vanh"
+      },
+      "shortTrait": "Wide sun cover, hands-free to wear",
+      "traits": [
+        "The wide brim shades face, neck, and nape",
+        "Worn on your head, both hands free in the sun",
+        "Airy and cool, good for long walks in the sun",
+        "No good in heavy rain, doesn't cover your body"
+      ],
+      "image": "assets/images/mu_rong_vanh.jpg"
+    },
+    {
+      "id": "binh_nuoc",
+      "name": "Water bottle",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "binh_nuoc"
+      },
+      "shortTrait": "Holds water with a sealed lid, take it along",
+      "traits": [
+        "Holds drinking water, sealed lid won't spill when you move",
+        "Carry it to school, work, or out and about",
+        "Won't keep water hot or cold for long",
+        "Doesn't filter or purify water"
+      ],
+      "image": "assets/images/binh_nuoc.jpg"
+    },
+    {
+      "id": "khan_uot",
+      "name": "Wet wipes",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "khan_uot"
+      },
+      "shortTrait": "Cleans without water, single use",
+      "traits": [
+        "Quickly wipes hands, face, surfaces without water",
+        "Pre-moistened, use once and toss",
+        "Won't soak up big spills like a dry cloth",
+        "Not for scrubbing hard things that need elbow grease"
+      ],
+      "image": "assets/images/khan_uot.jpg"
+    },
+    {
+      "id": "tam_bong_hai",
+      "name": "Sponge",
+      "tier": 2,
+      "unlockAt": 25,
+      "icon": {
+        "kind": "custom",
+        "value": "tam_bong_hai"
+      },
+      "shortTrait": "Scrubs with water, absorbs, makes suds",
+      "traits": [
+        "Scrubs surfaces with water and soap, makes good suds",
+        "Soaks up water, soft, won't scratch surfaces",
+        "Won't dry things, stays damp after use",
+        "Useless without water"
+      ],
+      "image": "assets/images/tam_bong_hai.jpg"
+    },
+    {
+      "id": "bua_nho",
+      "name": "Small hammer",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "bua_nho"
+      },
+      "shortTrait": "Hammers and pulls nails, light wood repairs",
+      "traits": [
+        "Drives and pulls nails, light repairs on wooden things",
+        "Not for screws",
+        "Needs force and room to swing",
+        "Doesn't measure, cut, or glue materials"
+      ],
+      "image": "assets/images/bua_nho.jpg"
+    },
+    {
+      "id": "tua_vit",
+      "name": "Screwdriver",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "tua_vit"
+      },
+      "shortTrait": "Turns screws, takes apart screw-fastened things",
+      "traits": [
+        "Loosens or tightens screws",
+        "Takes apart household items that use screws",
+        "Won't drive nails",
+        "Not for materials that just need gluing or tying"
+      ],
+      "image": "assets/images/tua_vit.jpg"
+    },
+    {
+      "id": "nen",
+      "name": "Candle",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "nen"
+      },
+      "shortTrait": "Lights without batteries, stays in one spot",
+      "traits": [
+        "Burns bright during a blackout, no batteries or power needed",
+        "Stays put, can't be carried around to light your way like a flashlight",
+        "Lit with fire, needs a lighter, afraid of wind",
+        "Burns down over time, not for long use in a closed room"
+      ],
+      "image": "assets/images/nen.jpg"
+    },
+    {
+      "id": "hop_quet",
+      "name": "Lighter",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "hop_quet"
+      },
+      "shortTrait": "Makes fire to light candles, compact",
+      "traits": [
+        "Makes a small flame to light candles or a camping stove",
+        "Very compact, fits in a pocket",
+        "Doesn't glow on its own, can't light anything without something to burn",
+        "Won't work in strong wind unless shielded"
+      ],
+      "image": "assets/images/hop_quet.jpg"
+    },
+    {
+      "id": "thuong_day",
+      "name": "Measuring tape",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "thuong_day"
+      },
+      "shortTrait": "Measures length precisely, rolls up small",
+      "traits": [
+        "Measures length and distance precisely by the marks",
+        "Rolls up into a pocket, measures several meters",
+        "Doesn't cut, glue, or mark materials",
+        "Doesn't measure weight or temperature"
+      ],
+      "image": "assets/images/thuong_day.jpg"
+    },
+    {
+      "id": "binh_xit_da_nang",
+      "name": "All-purpose spray bottle",
+      "tier": 3,
+      "unlockAt": 45,
+      "icon": {
+        "kind": "custom",
+        "value": "binh_xit_da_nang"
+      },
+      "shortTrait": "Sprays cleaning solution as a fine mist",
+      "traits": [
+        "Sprays cleaning solution, wipes glass with an even mist",
+        "Holds mild cleaning chemicals, with an adjustable spray nozzle",
+        "Doesn't absorb or dry, needs a cloth to go with it",
+        "Not for storing drinking water"
+      ],
+      "image": "assets/images/binh_xit_da_nang.jpg"
+    },
+    {
+      "id": "non_la",
+      "name": "Conical straw hat",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "non_la"
+      },
+      "shortTrait": "Shields sun and rain, feather-light to wear",
+      "traits": [
+        "Worn on your head it blocks sun and light rain",
+        "Wide brim shades shoulders and face",
+        "Won't keep you warm when it turns freezing",
+        "Light and airy, easy to carry on long trips"
+      ],
+      "image": "assets/images/non_la.jpg"
+    },
+    {
+      "id": "guoc_moc",
+      "name": "Wooden clogs",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "guoc_moc"
+      },
+      "shortTrait": "For rainy market days, keeps feet out of the mud",
+      "traits": [
+        "Slip them on, the wooden heel lifts your feet above the mud",
+        "They clack on the yard so everyone hears you coming",
+        "Doesn't shield your head or body from rain",
+        "Hard wooden soles slip easily on wet ground"
+      ],
+      "image": "assets/images/guoc_moc.jpg"
+    },
+    {
+      "id": "choi_dot",
+      "name": "Grass broom",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "choi_dot"
+      },
+      "shortTrait": "Sweeps yard and house, gathers dry leaves",
+      "traits": [
+        "Sweeps up dry leaves and dirt from the floor",
+        "Long handle reaches far, great for sweeping a big yard",
+        "Won't soak up a flooded puddle",
+        "Takes arm power, doesn't move on its own"
+      ],
+      "image": "assets/images/choi_dot.jpg"
+    },
+    {
+      "id": "ro_tre",
+      "name": "Bamboo basket",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "ro_tre"
+      },
+      "shortTrait": "Holds and rinses rice, drains water fast",
+      "traits": [
+        "Loosely woven so rinsing rice floats off the bran and drains",
+        "Holds veggies and the market haul",
+        "Won't hold water, it all drains through the bottom",
+        "Heavier than plastic, molds if left soaking wet"
+      ],
+      "image": "assets/images/ro_tre.jpg"
+    },
+    {
+      "id": "gao_dua",
+      "name": "Coconut ladle",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "gao_dua"
+      },
+      "shortTrait": "Scoops water from the jar, handles getting wet",
+      "traits": [
+        "Scoops water from a jar or basin to pour out easily",
+        "Stands up to water, doesn't spoil after long soaking",
+        "Can't be used to cook over a fire",
+        "Scoops a little at a time, no substitute for a tap"
+      ],
+      "image": "assets/images/gao_dua.jpg"
+    },
+    {
+      "id": "quat_mo",
+      "name": "Palm-leaf fan",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "quat_mo"
+      },
+      "shortTrait": "Hand fan for cool air, no power needed",
+      "traits": [
+        "Waving it by hand makes a cool breeze",
+        "No power needed, works during a blackout",
+        "You fan it yourself, so your arm tires after a while",
+        "Cools just one person, not the whole room"
+      ],
+      "image": "assets/images/quat_mo.jpg"
+    },
+    {
+      "id": "den_dau",
+      "name": "Oil lamp",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "den_dau"
+      },
+      "shortTrait": "Lights up during blackouts, needs oil",
+      "traits": [
+        "Burns oil so it lights up when the power's out",
+        "Warm glow, good on a desk for reading",
+        "Needs oil and a wick, out of oil and it goes out",
+        "Smoky with an oily smell, not as bright as a bulb"
+      ],
+      "image": "assets/images/den_dau.jpg"
+    },
+    {
+      "id": "ban_ui_than",
+      "name": "Charcoal iron",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "ban_ui_than"
+      },
+      "shortTrait": "Flattens clothes with glowing charcoal",
+      "traits": [
+        "Glowing charcoal inside heats it to flatten clothes",
+        "No power needed, works even in a blackout",
+        "Heavy on the arm, you must keep topping up the charcoal",
+        "Easy to smear ash on clothes if you're careless"
+      ],
+      "image": "assets/images/ban_ui_than.jpg"
+    },
+    {
+      "id": "am_sanh",
+      "name": "Clay teapot",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "am_sanh"
+      },
+      "shortTrait": "Brews hot tea, holds heat for a long time",
+      "traits": [
+        "The clay holds heat so the tea stays hot for ages",
+        "Brews fragrant tea, pours into small cups slowly",
+        "Brittle, breaks easily with a hard knock",
+        "Heavy, and won't keep drinks cold"
+      ],
+      "image": "assets/images/am_sanh.jpg"
+    },
+    {
+      "id": "can_dia",
+      "name": "Balance scale",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "can_dia"
+      },
+      "shortTrait": "Weighs goods precisely with a set of weights",
+      "traits": [
+        "Goods on one pan, weights on the other, weighs very accurately",
+        "Weighs all kinds of dry goods at the market",
+        "Needs the matching weight set to weigh at all",
+        "Bulky, hard to weigh something too big"
+      ],
+      "image": "assets/images/can_dia.jpg"
+    }
+  ]
+}

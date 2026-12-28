@@ -1,0 +1,323 @@
+{
+  "puzzles": [
+    {
+      "id": "t0h001",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "protect_fragile_from_crush_sealed",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "I bought a set of porcelain plates and I'm taking them home by motorbike, but the bag keeps getting squeezed between two crates riding along. I need something to hold them so the plates inside don't crack or shatter when it gets crushed, and it has to stay sealed so dust can't get in.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "The rigid box holds its shape, so being squeezed between two crates won't crack the porcelain plates, and the sealed lid keeps the dust out.",
+      "wrongExplanations": {
+        "tui_zip": "The zip bag is sealed but its walls are soft, so when it's squeezed between two crates the pressure goes straight into the porcelain plates inside.",
+        "tui_vai": "A cloth bag takes the load well but has no rigid walls, so the porcelain plates still crack when squeezed between two crates.",
+        "kep_tui": "A bag clip only seals the mouth of the bag; it doesn't create a hard protective layer around the plates when they get squeezed.",
+        "khan_microfiber": "A microfiber cloth is for wiping things dry, not a container, so it can't protect the plates.",
+        "den_pin": "A flashlight lights up the dark; it doesn't keep porcelain plates from cracking when squeezed."
+      }
+    },
+    {
+      "id": "t0h002",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "store_food_see_through_odor_sealed",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I've pre-chopped some chili to save for later and need something to keep it in the fridge, in a shared cooler. The chili must not let its smell out and taint other people's food, and I have to be able to tell right from the outside that it's my chili.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "kep_tui",
+        "tui_vai",
+        "khan_microfiber",
+        "pin_tieu"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "The zip bag seals shut so the smell stays in, and it's see-through so from the outside you can tell right away that it's your chili.",
+      "wrongExplanations": {
+        "hop_kin": "The rigid box keeps the smell in but isn't see-through, so you can't see inside to recognize it's your chili.",
+        "kep_tui": "A bag clip closes a bag that's already open but doesn't seal it completely, so the chili smell still leaks out and taints other people's food.",
+        "tui_vai": "A cloth bag isn't sealed, so the chili smell leaks out and taints the shared food in the fridge.",
+        "khan_microfiber": "A microfiber cloth absorbs water; it can't hold food.",
+        "pin_tieu": "A small battery powers devices; it has nothing to do with storing chili."
+      }
+    },
+    {
+      "id": "t0h003",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "reseal_opened_bag_no_transfer_repeat",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "I've already opened a packet of biscuits and eaten some, and since they're crisp and crumble easily I don't want to pour them into another container. I just need to seal the open mouth of the packet again, and today I'll have to open it a few more times to serve guests.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "bang_keo_trong",
+        "tui_vai",
+        "khan_microfiber"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip seals right on the open mouth of the packet, so no need to pour the biscuits into another container, and opening and closing it however many times stays quick and easy.",
+      "wrongExplanations": {
+        "tui_zip": "The zip bag does seal, but it's a different bag, so you'd have to pour the biscuits in and they'd crumble, exactly what the customer wants to avoid.",
+        "hop_kin": "The rigid box can hold them, but you'd still have to move the biscuits out of the packet, and they crumble easily when poured.",
+        "bang_keo_trong": "Clear tape can seal the mouth of the packet, but every time you serve guests you'd have to peel it off and stick it back on a few times until it loses its grip.",
+        "tui_vai": "A cloth bag isn't sealed, so the biscuits go soft over time, and you'd still have to pour them in.",
+        "khan_microfiber": "A microfiber cloth is for wiping clean; it can't seal a biscuit packet."
+      }
+    },
+    {
+      "id": "t0h004",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_path_one_hand_free_rainy",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The neighborhood has a power cut tonight, and I have to go out to the back yard to shut off the water valve in the dark. There's a light drizzle, so one hand has to cover my head and I only have one hand free.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "ung_cao_su",
+        "kep_tui"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A flashlight held in one hand lights the path clearly, while the other hand is free to cover your head from the drizzle.",
+      "wrongExplanations": {
+        "pin_tieu": "A small battery is the power source for a light; on its own it doesn't shine, so it can't light the path in the dark.",
+        "ao_mua_co_mu": "A raincoat keeps your head and body dry, but it can't light up the pitch-dark path.",
+        "o_che_mua": "An umbrella keeps the drizzle off but needs a hand to hold, and your other hand is covering your head, so neither is free, and it doesn't light anything up either.",
+        "ung_cao_su": "Rubber boots keep your feet dry in floods; they don't help you see the path in the dark.",
+        "kep_tui": "A bag clip has nothing to do with lighting the path during a power cut."
+      }
+    },
+    {
+      "id": "t0h005",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "patch_torn_bag_waterproof_no_replace",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "My zip bag for documents has torn at one corner of the bottom and rainwater leaks in. I need to seal the torn spot right away so it's watertight again, and I don't want to swap bags because the documents inside are still intact.",
+      "choices": [
+        "bang_keo_trong",
+        "tui_zip",
+        "kep_tui",
+        "khan_microfiber",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Clear tape patches right over the torn spot, waterproofing where it's stuck, with no need to swap the bag.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is a different bag, so the customer would have to swap bags while the documents inside are still intact.",
+        "kep_tui": "A bag clip only clips the mouth of the bag; it can't patch the torn hole at the bottom.",
+        "khan_microfiber": "A microfiber cloth soaks up water when you need to seal against leaks.",
+        "dao_roc_giay": "A utility knife cuts materials; it can't patch the tear to make it watertight.",
+        "den_pin": "A flashlight gives light; it can't patch a torn bag."
+      }
+    },
+    {
+      "id": "t0h006",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "cut_thin_materials_safe_retract",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "I look after a small warehouse and every day I slit dozens of taped-up cardboard boxes, and sometimes cut thin strings tying parcels too. The tool has to be compact enough to slip into a shirt pocket, and the blade has to retract because kids are always running around playing in the warehouse.",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "den_pin",
+        "kep_tui",
+        "tui_zip",
+        "ung_cao_su"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "A utility knife slices cleanly through tape, cardboard and thin strings, and the blade retracts, so it's safe in a shirt pocket around kids.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is for sticking things, not for cutting box tape or parcel strings.",
+        "den_pin": "A flashlight lights up a dark warehouse; it can't cut any material.",
+        "kep_tui": "A bag clip clips the mouth of a storage bag; it's not a cutting tool.",
+        "tui_zip": "A zip bag holds small things; it can't cut cardboard boxes.",
+        "ung_cao_su": "Rubber boots are for wading through floods; they have nothing to do with slitting boxes."
+      }
+    },
+    {
+      "id": "t0h007",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "di_mua",
+      "intentKey": "walk_flooded_alley_hands_full",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I'm heading home by bus, and on the last stretch I have to walk through a flooded alley where the water is nearly knee-deep. Both hands are already full carrying heavy bags, and the rain stopped since noon.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "den_pin",
+        "tui_zip",
+        "kep_tui"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots keep your feet completely dry when wading through the flooded alley, and they don't need your hands, so both hands stay free to carry the bags.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat keeps your body dry but does nothing when the path is flooded; your feet still get wet and cold.",
+        "o_che_mua": "The rain stopped at noon so an umbrella is no use at all, and it needs a hand to hold while both hands are carrying bags.",
+        "den_pin": "A flashlight lights the path in the dark; it doesn't help you cross a flooded alley in daytime.",
+        "tui_zip": "A zip bag keeps things watertight; it doesn't help the customer cross a flooded road.",
+        "kep_tui": "A bag clip seals the mouth of a bag; it has nothing to do with wading through water."
+      }
+    },
+    {
+      "id": "t0h008",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "rain_cover_body_backpack_hands_busy",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "This morning I'm walking to the office in heavy rain, my laptop backpack on my back, and my hand is holding a tray of coffee for my boss. I need something that covers both me and the backpack without needing my hands.",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_zip",
+        "khan_microfiber",
+        "pin_tieu"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "A hooded raincoat worn over the body covers both you and the backpack worn inside it, leaving both hands completely free to hold the coffee tray.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella shields the rain well but needs a hand to hold, and your hand has to hold the coffee tray, plus an umbrella can't cover the backpack on your back neatly.",
+        "ung_cao_su": "Boots keep your feet dry; they don't cover your body and laptop backpack from heavy rain.",
+        "tui_zip": "A zip bag can wrap the laptop watertight, but your body and cloth backpack still get soaked, and the customer needs the whole body covered.",
+        "khan_microfiber": "A microfiber cloth wipes up water but doesn't shield a walker from heavy rain.",
+        "pin_tieu": "A small battery powers a light; it doesn't keep the customer from getting wet."
+      }
+    },
+    {
+      "id": "t0h009",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "carry_bulk_heavy_fold_flat_return",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "The picnic group asked me to bring snacks for ten people, a two-kilometer walk to the grassy field. The load is heavy, so the container has to be sturdy, and on the way back when it's empty I want to fold it flat and tuck it into my backpack.",
+      "choices": [
+        "tui_vai",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "A cloth bag holds plenty of heavy stuff and takes the load well, then once you arrive you fold it flat and tuck it into your backpack to bring home.",
+      "wrongExplanations": {
+        "hop_kin": "The rigid box is sturdy, sure, but it doesn't fold, so on the way back empty it's still bulky and takes up backpack space.",
+        "tui_zip": "A zip bag has soft walls, so carrying a heavy load of food for ten people easily dents and tears when toted a long way.",
+        "kep_tui": "A bag clip clips the mouth of a bag; it's not a container for a whole group's food.",
+        "khan_microfiber": "A microfiber cloth dries things; it can't hold a heavy load.",
+        "den_pin": "A flashlight lights the path in the dark; it's not a container for things."
+      }
+    },
+    {
+      "id": "t0h010",
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "wipe_oil_no_residue_fast_dry_reusable",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "In the shared kitchen someone spilled oil all over a big patch of tile. I need to wipe it up without leaving greasy streaks, something I can wash and reuse, and it has to dry fast or it'll leave a smell in the closed room.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "ao_mua_co_mu",
+        "bang_keo_trong",
+        "kep_tui",
+        "den_pin"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth absorbs strongly, wipes oil without streaks, can be washed and reused, and dries fast without leaving a smell.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag can wipe, but thick cloth leaves greasy oil streaks on the tile and dries slowly, easily trapping a smell in the closed room.",
+        "ao_mua_co_mu": "A raincoat is made of a water-repellent material so it can't absorb oil; wipe all you like and it stays greasy.",
+        "bang_keo_trong": "Clear tape sticks paper and patches tears; it can't wipe up an oil patch.",
+        "kep_tui": "A bag clip isn't a wiping cloth; it can't clean up a spread of oil.",
+        "den_pin": "A flashlight has nothing to do with wiping up oil."
+      }
+    },
+    {
+      "tier": 0,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "boots_muddy_riverbank_fishing",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "This weekend I'm going down to the riverbank to fish; the bank is muddy and ordinary shoes get stuck in the mud and slip. My feet have to stand at a waterlogged spot. Which one should I pick?",
+      "choices": [
+        "khan_microfiber",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_zip",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots are waterproof with soles that grip the mud, so after standing on the muddy bank all afternoon your feet stay dry.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat covers your body; it doesn't help your feet stand in the mud.",
+        "den_pin": "A flashlight lights the night; your feet still sink into the mud.",
+        "khan_microfiber": "A cloth wipes the fish; it can't stand on a muddy bank.",
+        "dao_roc_giay": "A utility knife is no help out on the riverbank.",
+        "tui_zip": "A zip bag holds the bait; it can't stand in the mud."
+      },
+      "id": "t0h011"
+    }
+  ]
+}

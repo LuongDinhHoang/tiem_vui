@@ -1,0 +1,1251 @@
+{
+  "puzzles": [
+    {
+      "id": "t3m001",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_body_hands_busy",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "It's pouring out and I have to carry two heavy bags across the yard. Is there anything that covers my whole body while both hands still hold the bags?",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "mu_rong_vanh",
+        "ung_cao_su",
+        "nen",
+        "thuong_day"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "A hooded raincoat goes over your body and covers both body and head, leaving both hands totally free to carry the bags.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella keeps the rain off well but you need one hand to hold it, while the customer's hands are carrying bags.",
+        "mu_rong_vanh": "A wide-brim hat only shades your head in the sun, it can't cover your body in heavy rain.",
+        "ung_cao_su": "Rubber boots keep your feet dry but can't cover your body and head.",
+        "nen": "A candle lights up during a blackout, it can't keep off rain.",
+        "thuong_day": "A tape measure measures length, it doesn't cover anything."
+      }
+    },
+    {
+      "id": "t3m002",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "waterproof_documents_rain",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "I got caught in a downpour riding my motorbike home, and my bag with the house papers is in the storage box. I need something waterproof to hold documents, thin and light enough to fit in the bag's pocket.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "bua_nho",
+        "nen"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag zips shut watertight, thin and light, fits neatly in the pocket for the papers.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box has rigid walls and is bulky, it won't fit in a thin bag pocket.",
+        "tui_vai": "A cloth bag isn't waterproof, the papers still get wet.",
+        "kep_tui": "A bag clip clips an opened bag's mouth, it's not a waterproof container.",
+        "bua_nho": "A hammer drives nails, not relevant.",
+        "nen": "A candle is for light, not relevant."
+      }
+    },
+    {
+      "id": "t3m003",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "light_without_battery_outage",
+      "customer": {
+        "name": "Uncle Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "Heavy rain dragged on and knocked out the neighborhood's power, and we don't have a single battery left. There's still a matchbox on the stove — I need something that lights up without batteries or electricity.",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "hop_quet",
+        "thuong_day"
+      ],
+      "correctItemId": "nen",
+      "explanation": "A candle lit with a flame from the matchbox burns bright without batteries or electricity.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight needs batteries to shine, and the customer's out of batteries.",
+        "den_doi_dau": "A headlamp needs batteries too, and the customer has none.",
+        "pin_tieu": "A battery only powers a light, it doesn't glow on its own.",
+        "hop_quet": "A matchbox makes a flame to light things, it doesn't glow on its own.",
+        "thuong_day": "A tape measure measures length, it can't light anything."
+      }
+    },
+    {
+      "id": "t3m004",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "spray_glass_cleaner_after_rain",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "The rain just stopped and my door glass is streaked with dirty rainwater. I need to spray glass-cleaner on and wipe it off — I don't want to scrub with water.",
+      "choices": [
+        "binh_xit_da_nang",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "khan_uot",
+        "binh_nuoc",
+        "nen"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle sprays glass-cleaner in an even mist over the glass, one wipe and it's clean.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth wipes clean but has no solution in it — the customer needs to spray cleaner on the glass first.",
+        "tam_bong_hai": "A sponge has to be scrubbed with water and soap, and the customer doesn't want to scrub with water.",
+        "khan_uot": "A wet wipe is fine for wiping surfaces, it can't spray glass-cleaner.",
+        "binh_nuoc": "A water bottle holds drinking water, it has no spray nozzle.",
+        "nen": "A candle has nothing to do with cleaning glass."
+      }
+    },
+    {
+      "id": "t3m005",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "tighten_loose_screw",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "My office chair keeps tilting and creaking, and I can see some screws under the base have come loose. I need something to tighten them before the meeting.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "dao_roc_giay",
+        "thuong_day",
+        "bang_keo_hai_mat",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A screwdriver is the right tool to tighten loose screws — a few turns and the chair is solid again.",
+      "wrongExplanations": {
+        "bua_nho": "A hammer drives and pulls nails, it can't tighten screws.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't turn screws.",
+        "thuong_day": "A tape measure measures length, it can't tighten screws.",
+        "bang_keo_hai_mat": "Double-sided tape sticks two surfaces together, it can't tighten a loose screw thread.",
+        "keo_dan_giay": "Paper glue only sticks light things, it can't do the job of tightening a metal screw."
+      }
+    },
+    {
+      "id": "t3m006",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "carry_water_leakproof_daily",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "I bring filtered water from home to drink all day at the office. I need a container with a tight lid so it won't spill and soak my document bag — and I don't need it to keep things hot or cold.",
+      "choices": [
+        "binh_nuoc",
+        "tui_giu_nhiet",
+        "tui_zip",
+        "hop_kin",
+        "nen",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "binh_nuoc",
+      "explanation": "A water bottle holds drinking water with a tight lid, carry it all day without fear of spilling on your bag.",
+      "wrongExplanations": {
+        "tui_giu_nhiet": "A thermal bag is an insulated bag for food containers, it has no tight lid for holding drinking water.",
+        "tui_zip": "A zip bag holds small things and keeps water out, it's not a daily drinking-water container.",
+        "hop_kin": "A sealed box holds food, it has no spout or drinking lid.",
+        "nen": "A candle has nothing to do with holding water.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle holds cleaning chemicals, not for drinking water."
+      }
+    },
+    {
+      "id": "t3m007",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "light_hands_free_warehouse",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "I get back late and have to go into the warehouse to find goods with both arms full of a cardboard box. I need a light that keeps both hands free, with the beam right where I'm looking.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "nen",
+        "pin_tieu",
+        "hop_quet",
+        "bua_nho"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp sits on your forehead, the light follows where your face turns, and both hands are free to carry the box.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight has to be held in your hand, while the customer is carrying a box.",
+        "nen": "A candle stays in one spot, it won't follow where the customer looks while moving through the warehouse.",
+        "pin_tieu": "A battery powers a light, it doesn't glow on its own.",
+        "hop_quet": "A matchbox makes fire, it doesn't give off light.",
+        "bua_nho": "A hammer has nothing to do with lighting."
+      }
+    },
+    {
+      "id": "t3m008",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "clean_hands_without_water",
+      "customer": {
+        "name": "Little Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "At recess my hands got covered in pen ink and there's no tap in the classroom. What can wipe my hands clean quickly right here without soaking my notebook?",
+      "choices": [
+        "khan_uot",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "binh_xit_da_nang",
+        "binh_nuoc",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "khan_uot",
+      "explanation": "A wet wipe comes pre-soaked, wipes hands clean fast without water, and doesn't leave a mess.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth is dry, with no solution in it — you'd need water or cleaner with it.",
+        "tam_bong_hai": "A sponge has to be scrubbed with water, and the classroom has none.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays cleaner for glass and floors, not for wiping people's hands.",
+        "binh_nuoc": "The water in the bottle is for drinking, pouring it to wash hands soaks the notebook.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't wipe hands."
+      }
+    },
+    {
+      "id": "t3m009",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "measure_uniform_spacing_office",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "My boss told me to hang a row of award boards evenly spaced down the hallway. I need something to measure the gap between each one exactly along the line, compact enough to carry in a bag while walking.",
+      "choices": [
+        "thuong_day",
+        "day_thun",
+        "dao_roc_giay",
+        "bua_nho",
+        "keo_dan_giay",
+        "nen"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure rolls up small, pulls out to measure exact distances along the marks, so the boards hang evenly.",
+      "wrongExplanations": {
+        "day_thun": "A rubber band stretches, measuring gaps with it gives errors, and it has no marks.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't measure.",
+        "bua_nho": "A hammer drives nails, it doesn't measure length.",
+        "keo_dan_giay": "Paper glue sticks light things, it's not a measuring tool.",
+        "nen": "A candle gives light, it doesn't measure distances."
+      }
+    },
+    {
+      "id": "t3m010",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "start_campfire_flame",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "We're having a campfire tonight and I'm in charge of bringing fire-starters. I need something small and pocket-sized that makes fire without hauling a whole gas canister.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "bua_nho",
+        "dao_roc_giay",
+        "thuong_day"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "A matchbox is small enough for a pocket, and its spark gets the campfire going right away.",
+      "wrongExplanations": {
+        "nen": "A candle is for light, a small flame that stays put, it's not a tool for starting a campfire.",
+        "den_pin": "A flashlight shines using batteries, it doesn't make fire.",
+        "bua_nho": "A hammer drives nails, it doesn't make fire.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it doesn't make fire.",
+        "thuong_day": "A tape measure measures length, not relevant."
+      }
+    },
+    {
+      "id": "t3m011",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "keep_food_warm_picnic_transport",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "I'm bringing hot spring rolls out to the lawn for the whole group, a two-hour trip. The food still has to be piping hot when I arrive.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "nen",
+        "binh_nuoc"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "A thermal bag has thick insulating walls that keep the spring rolls hot through the two-hour trip.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box has a tight lid but uninsulated walls, the food slowly cools on the way.",
+        "tui_zip": "A zip bag is waterproof for small items, it can't keep heat in.",
+        "kep_tui": "A bag clip seals a bag's mouth, it can't keep food hot.",
+        "nen": "A candle gives light, it doesn't keep food warm.",
+        "binh_nuoc": "A water bottle holds drinking water, it can't keep a dish hot."
+      }
+    },
+    {
+      "id": "t3m012",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "measure_distance_precise_camping",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "My husband says the tent stakes have to be planted exactly one and a half meters apart per the instructions. I need something to measure each stretch on the ground precisely, and roll up small when done.",
+      "choices": [
+        "thuong_day",
+        "day_thun",
+        "dao_roc_giay",
+        "bua_nho",
+        "nen",
+        "hop_quet"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure has precise markings, pull it straight along the ground to measure each meter, then roll it up small.",
+      "wrongExplanations": {
+        "day_thun": "A rubber band stretches, measuring with it gives errors, and it has no marked graduations.",
+        "dao_roc_giay": "A utility knife can't measure length.",
+        "bua_nho": "A hammer drives nails, it doesn't measure distances.",
+        "nen": "A candle gives light, it doesn't measure.",
+        "hop_quet": "A matchbox makes fire, it doesn't measure."
+      }
+    },
+    {
+      "id": "t3m013",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "sun_shade_head_long_walk",
+      "customer": {
+        "name": "Uncle Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "A whole afternoon of fierce sun at the beach and my skin burns easily. My right hand is carrying the group's food basket, so I need something that shades my face and the back of my neck and still feels airy on an hour-long walk.",
+      "choices": [
+        "mu_rong_vanh",
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "nen",
+        "binh_nuoc",
+        "khan_uot"
+      ],
+      "correctItemId": "mu_rong_vanh",
+      "explanation": "A wide-brim hat sits on your head and shades your face, neck, and nape, leaves your hands free, and stays airy all afternoon.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella can block the sun but needs a hand to hold it, and the customer's hand is carrying a basket.",
+        "ao_mua_co_mu": "A raincoat is rain gear; wearing it in the sun is stuffy and hot, not airy.",
+        "nen": "A candle doesn't block the sun.",
+        "binh_nuoc": "A water bottle is for drinking, it doesn't shade your head.",
+        "khan_uot": "A wet wipe can wipe off sweat, it can't shade your face and neck."
+      }
+    },
+    {
+      "id": "t3m014",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "hammer_tent_stake_camping",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "The wind has loosened the wooden tent stakes, and the next gust will pop them right out. I need something to hammer them down firmly.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "day_thun",
+        "nen",
+        "thuong_day"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer drives the wooden stakes in firmly, a few whacks and you're done.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver turns screws, it can't drive a wooden stake into the ground.",
+        "dao_roc_giay": "A utility knife cuts thin things, it doesn't drive stakes.",
+        "day_thun": "A rubber band can tie things temporarily, it can't drive a stake firmly into the ground.",
+        "nen": "A candle can't drive a stake.",
+        "thuong_day": "A tape measure measures, it doesn't drive."
+      }
+    },
+    {
+      "id": "t3m015",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_container_fragile_pastry",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "I'm packing to-go portions of cream puffs for customers, and they crush so easily. I need a container with rigid walls so that stacking several portions won't squash the pastries.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "nen"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box has rigid walls that hold their shape — stack several boxes and the cream puffs stay intact.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag has soft walls, stack something on it and the pastries get crushed.",
+        "tui_vai": "A cloth bag has no rigid walls, press on it and the pastries flatten.",
+        "tui_giu_nhiet": "A thermal bag has soft walls and only keeps temperature, it doesn't protect pastries from being squashed.",
+        "kep_tui": "A bag clip clips a bag's mouth, it's not a rigid-walled container.",
+        "nen": "A candle has nothing to do with holding pastries."
+      }
+    },
+    {
+      "id": "t3m016",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "keep_meal_warm_long_delivery",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "I made hot porridge to send to my mother in the hospital, an hour's trip away. I need something to keep the porridge warm until it arrives.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "nen",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "A thermal bag insulates well, so the porridge is still warm when it reaches the hospital.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box with a tight lid traps steam but its walls aren't insulated, the porridge cools along the way.",
+        "tui_zip": "A zip bag doesn't keep heat in.",
+        "kep_tui": "A bag clip clips a bag's mouth, it can't keep things hot.",
+        "nen": "A candle gives light, it doesn't keep heat.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays chemicals, it can't keep food hot."
+      }
+    },
+    {
+      "id": "t3m017",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "cut_open_carton_package",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "The parcel a customer sent is taped up all over the box. I need to slit the carton open quickly without tearing the gift inside.",
+      "choices": [
+        "dao_roc_giay",
+        "keo_nho",
+        "bua_nho",
+        "tua_vit",
+        "bang_keo_trong",
+        "thuong_day"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "A utility knife slits the carton and tape along the seam, opening the box fast without tearing the gift.",
+      "wrongExplanations": {
+        "keo_nho": "Small scissors cut paper, fabric, and thread; they can't get through thick cardboard.",
+        "bua_nho": "A hammer drives nails, it doesn't slit open a box.",
+        "tua_vit": "A screwdriver turns screws, it doesn't cut tape.",
+        "bang_keo_trong": "Clear tape is adhesive, it can't cut anything open.",
+        "thuong_day": "A tape measure measures length, it doesn't slit."
+      }
+    },
+    {
+      "id": "t3m018",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "bundle_loose_roll_no_adhesive",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "I wrap gifts with kraft paper, and the leftover roll pops open when I roll it up. I need something to bundle the roll neatly, that I can undo to use more without gluing paper.",
+      "choices": [
+        "day_thun",
+        "kep_tui",
+        "bang_keo_trong",
+        "keo_dan_giay",
+        "tua_vit",
+        "nen"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A rubber band stretches to bundle the paper roll tightly, comes off easily, and leaves no glue marks.",
+      "wrongExplanations": {
+        "kep_tui": "A bag clip clips a soft bag's mouth, it can't bundle a big paper roll.",
+        "bang_keo_trong": "Clear tape sticks to the paper, peeling it off tears the paper.",
+        "keo_dan_giay": "Paper glue is permanent, you can't undo it to reuse.",
+        "tua_vit": "A screwdriver turns screws, it doesn't bundle a paper roll.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m019",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "reseal_open_snack_bag",
+      "customer": {
+        "name": "Uncle Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "The bag of cashews is already open, and I want to keep the nuts crunchy. I need something to clip this same bag's mouth shut tight — open it for a few nuts each day and clip it again.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "day_thun",
+        "hop_kin",
+        "nen",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip clamps the bag's mouth shut tight; open and re-clip it as many times as you like.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is another bag entirely, not a tool for sealing the open nut bag's mouth.",
+        "day_thun": "A rubber band can tie it but you have to knot it, and opening it for nuts every day is a hassle.",
+        "hop_kin": "A sealed box is a separate container, and the customer wants to close this same bag.",
+        "nen": "A candle isn't relevant.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays solution, it doesn't clip bags."
+      }
+    },
+    {
+      "id": "t3m020",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "dry_shoes_absorb_moisture",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "My leather shoes keep getting damp and moldy in the closet. After every rainy day out I need to wipe them dry inside — something very absorbent that won't let chemicals damage the leather.",
+      "choices": [
+        "khan_microfiber",
+        "khan_uot",
+        "tam_bong_hai",
+        "binh_xit_da_nang",
+        "gang_tay_cao_su",
+        "nen"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth absorbs strongly, dries the inside of the shoes, and has no chemicals that damage leather.",
+      "wrongExplanations": {
+        "khan_uot": "A wet wipe comes pre-soaked, wiping leaves shoes even damper, and it doesn't absorb water.",
+        "tam_bong_hai": "A sponge has to be scrubbed with water, and leather shoes shouldn't be washed.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays cleaning chemicals that damage the leather.",
+        "gang_tay_cao_su": "Rubber gloves protect your hands, they're not for drying.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m021",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "spray_clean_deep_container",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "The food container is greasy, and its mouth is narrow so my hand can't reach the bottom. I need something to spray cleaner deep inside, then I'll scrub.",
+      "choices": [
+        "binh_xit_da_nang",
+        "tam_bong_hai",
+        "khan_microfiber",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "thuong_day"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle sprays cleaner in a mist all the way to the bottom, so the stuck grease rinses out easily.",
+      "wrongExplanations": {
+        "tam_bong_hai": "A sponge scrubs well but can't spray cleaner into a bottom your hand can't reach.",
+        "khan_microfiber": "A microfiber cloth can't reach the bottom of a narrow-mouthed box, and it can't spray either.",
+        "khan_uot": "A wet wipe wipes surfaces, it can't spray into a deep box.",
+        "gang_tay_cao_su": "Gloves keep your hands dry, they're not for washing.",
+        "thuong_day": "A tape measure isn't relevant."
+      }
+    },
+    {
+      "id": "t3m022",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "airtight_stackable_spice_storage",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "I want to store dry spices in the cupboard but worry about damp and smells mixing. I need something with rigid walls that stacks, with a tight lid that keeps smells from getting in or out.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "thuong_day",
+        "nen"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box has rigid walls and a tight lid — dry spices stay dry, smells don't mix, and the boxes stack neatly in the cupboard.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag seals at the mouth but has soft walls, it won't stand up and stack in the cupboard.",
+        "kep_tui": "A bag clip clips a bag's mouth, it's not fully airtight, and it can't stack.",
+        "tui_vai": "A cloth bag isn't watertight or smell-tight.",
+        "thuong_day": "A tape measure isn't relevant.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m023",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hammer_loose_nail_frame",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "A few nails in the wooden picture frame have loosened, and it tilts when hung. I need something to hammer the nails back so the frame is solid.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "thuong_day",
+        "nen"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer drives the picture-frame nails back in tight, and the frame stops tilting.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver turns screws, it can't drive nails.",
+        "dao_roc_giay": "A utility knife cuts thin things, it doesn't drive nails.",
+        "bang_keo_hai_mat": "Double-sided tape sticks two surfaces, it can't replace the grip of a nail driven deep into wood.",
+        "thuong_day": "A tape measure measures, it doesn't drive nails.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m024",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "disassemble_screw_toy",
+      "customer": {
+        "name": "Little Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "My toy's wheel is stuck, and mom says I have to take the screw out of the axle to clean it. I need something to remove this screw.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "dao_roc_giay",
+        "keo_dan_giay",
+        "bang_keo_hai_mat",
+        "thuong_day"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A screwdriver is the right tool to remove the axle screw, a few turns and it's out.",
+      "wrongExplanations": {
+        "bua_nho": "A hammer drives nails, it can't remove screws.",
+        "dao_roc_giay": "A utility knife can't turn screws.",
+        "keo_dan_giay": "Paper glue sticks light things, it can't take a screw apart.",
+        "bang_keo_hai_mat": "Double-sided tape is for sticking, it can't remove a screw.",
+        "thuong_day": "A tape measure isn't relevant."
+      }
+    },
+    {
+      "id": "t3m025",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "remove_nail_from_wood",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "There are a few rusty nails sticking out of an old wooden board and I'm afraid of cutting my hand. I need something to pull the nails out of the board.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "day_thun",
+        "keo_dan_giay",
+        "nen"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer both drives and pulls nails — it pulls the rusty nails out of the board easily.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver turns screws, it can't pull a nail stuck in wood.",
+        "dao_roc_giay": "A utility knife cuts thin things, it can't pull a nail.",
+        "day_thun": "A rubber band stretches to tie things, it can't pull a nail out of wood.",
+        "keo_dan_giay": "Paper glue isn't relevant.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m026",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "measure_board_before_cut",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "I plan to saw a wooden bar for a little shelf, but I have to measure the exact length first — one wrong cut ruins the wood. I need something to measure precisely along the marks.",
+      "choices": [
+        "thuong_day",
+        "day_thun",
+        "dao_roc_giay",
+        "bua_nho",
+        "keo_dan_giay",
+        "nen"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure has precise markings, so you measure the wooden bar's exact length before sawing.",
+      "wrongExplanations": {
+        "day_thun": "A rubber band stretches, measuring the bar gives errors, and it has no marks.",
+        "dao_roc_giay": "A utility knife cuts thin things, it doesn't measure.",
+        "bua_nho": "A hammer drives nails, it doesn't measure length.",
+        "keo_dan_giay": "Paper glue isn't a measuring tool.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m027",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "reattach_broken_piece_hidden_adhesive",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "A piece broke off the plastic chair leg and I want to glue it back in the same spot. I need an adhesive between the two surfaces — no glue showing on the outside, no drilling holes.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "keo_dan_giay",
+        "day_thun",
+        "bua_nho",
+        "tua_vit"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape sticks between two surfaces, with the adhesive hidden inside and nothing showing on the outside.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape wraps around one side with the adhesive showing outside, and it can't bear the weight pressing on the chair leg.",
+        "keo_dan_giay": "Paper glue only sticks light things like paper, it can't take the force on a chair leg.",
+        "day_thun": "A rubber band can tie it temporarily, it can't glue the broken piece back in place.",
+        "bua_nho": "A hammer drives nails, it can't glue a plastic piece.",
+        "tua_vit": "A screwdriver turns screws, it can't help glue the broken piece."
+      }
+    },
+    {
+      "id": "t3m028",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "static_light_long_outage",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "The whole area's out of power, the family's sitting around the dinner table in the dark, and there's still a matchbox in the kitchen. I need a light to place in the middle of the table for everyone to see — nobody to hold it, and no batteries left at home.",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "hop_quet",
+        "bua_nho"
+      ],
+      "correctItemId": "nen",
+      "explanation": "A candle gives light without batteries or electricity, placed in the middle of the table so the whole family can see.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight has to be held, and the customer's out of batteries anyway.",
+        "den_doi_dau": "A headlamp sits on one person's forehead, it can't light the whole table for everyone, and it needs batteries.",
+        "pin_tieu": "A battery doesn't glow on its own, and the house is out of batteries anyway.",
+        "hop_quet": "A matchbox makes fire, it doesn't give off light.",
+        "bua_nho": "A hammer isn't relevant."
+      }
+    },
+    {
+      "id": "t3m029",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_follow_gaze_crawl",
+      "customer": {
+        "name": "Uncle Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "Power's out and I have to crawl under the desk to find a dropped power strip. Both hands are on the floor, so I need a light pointed right where my face is looking.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "nen",
+        "pin_tieu",
+        "hop_quet",
+        "thuong_day"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp sits on your forehead, the light follows where your face turns, and your hands stay free while crawling under the desk.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight needs one hand, and the customer is on both hands crawling under the desk.",
+        "nen": "A candle stays put, it won't follow where the customer looks while crawling.",
+        "pin_tieu": "A battery doesn't glow on its own.",
+        "hop_quet": "A matchbox doesn't give off light.",
+        "thuong_day": "A tape measure isn't relevant."
+      }
+    },
+    {
+      "id": "t3m030",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "directable_beam_deep_search",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "It's pitch dark and I'm digging through a box of old things to find the medicine box. I need a light I can aim by hand into each corner of the box, without ducking my face inside.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "nen",
+        "pin_tieu",
+        "hop_quet",
+        "bua_nho"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A handheld flashlight lets you aim the light into each corner of the box yourself, no need to duck your face in.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp shines where your face points, so to light each corner of the box the customer would have to duck their face inside.",
+        "nen": "A candle stays in one spot, it can't light inside the box.",
+        "pin_tieu": "A battery doesn't glow on its own.",
+        "hop_quet": "A matchbox doesn't give off light.",
+        "bua_nho": "A hammer isn't relevant."
+      }
+    },
+    {
+      "id": "t3m031",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "pocket_flame_light_desk_candle",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "Power's out and I want to light the candle on the table. I need something that makes fire, small enough for a shirt pocket — we don't have a lighter at home.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "binh_xit_da_nang",
+        "dao_roc_giay",
+        "day_thun"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "A matchbox fits neatly in a shirt pocket, and its spark lights the candle right away.",
+      "wrongExplanations": {
+        "nen": "A candle is what needs lighting; unlit, it makes no fire itself.",
+        "den_pin": "A flashlight shines, it doesn't make fire.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays solution, it doesn't make fire.",
+        "dao_roc_giay": "A utility knife doesn't make fire.",
+        "day_thun": "A rubber band isn't relevant."
+      }
+    },
+    {
+      "id": "t3m032",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "spray_kitchen_cleaner_shared",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "I'm on shared-kitchen duty today and there are black grease marks all around the stove. I need something to spray cleaner evenly into every crevice, then wipe it clean.",
+      "choices": [
+        "binh_xit_da_nang",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "khan_uot",
+        "gang_tay_cao_su",
+        "nen"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle sprays cleaner in a mist into each stove crevice, one wipe and it's shining clean.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth wipes clean but has no cleaner in it, it needs cleaner alongside.",
+        "tam_bong_hai": "A sponge has to be scrubbed with water and soap, it can't spray into stove crevices.",
+        "khan_uot": "A wet wipe wipes flat surfaces, it can't spray into each crevice.",
+        "gang_tay_cao_su": "Gloves protect your hands while washing, they're not for cleaning.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "id": "t3m033",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "hammer_hook_wood_shared_room",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "The shared room needs a coat hook hung on the wooden frame, and we don't want to drill the wall. I need something to drive the pre-nailed hook into the frame.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "thuong_day"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer drives the hook's nail firmly into the wooden frame, so coats hang easily.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver turns screws, it can't drive a hook's nail.",
+        "dao_roc_giay": "A utility knife doesn't drive nails.",
+        "bang_keo_hai_mat": "Double-sided tape can stick but can't replace the grip of a nail driven into wood.",
+        "keo_dan_giay": "Paper glue only sticks light things, it can't bear the weight of a coat.",
+        "thuong_day": "A tape measure isn't relevant."
+      }
+    },
+    {
+      "id": "t3m034",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "ambient_candle_light_shared_room",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "On weekend evenings the whole room agrees to switch off the electric lights and light a warm yellow glow in the middle of the table for a cozy feel. I need something that lights up without electricity and sets that mood.",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "hop_quet",
+        "binh_xit_da_nang",
+        "day_thun"
+      ],
+      "correctItemId": "nen",
+      "explanation": "A candle gives a warm yellow glow in the middle of the table, uses no electricity, and sets exactly the mood the room wants.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight throws a harsh white beam, it doesn't create a warm yellow mood, and it needs batteries.",
+        "den_doi_dau": "A headlamp sits on one person's forehead, it's not decorative light in the middle of the room.",
+        "hop_quet": "A matchbox only makes a flame to light things, it doesn't glow on its own.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle isn't relevant.",
+        "day_thun": "A rubber band isn't relevant."
+      }
+    },
+    {
+      "id": "t3m035",
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "measure_shelf_gap_shared_room",
+      "customer": {
+        "name": "Uncle Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "The shared room's cupboard has an empty slot, and I want to fit the wooden tray exactly. I need something to measure the slot's width first — off by a millimeter and it won't fit.",
+      "choices": [
+        "thuong_day",
+        "day_thun",
+        "dao_roc_giay",
+        "bua_nho",
+        "keo_dan_giay",
+        "nen"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure has precise markings, so you measure the cupboard slot before sliding the tray in.",
+      "wrongExplanations": {
+        "day_thun": "A rubber band stretches, measuring the cupboard slot gives errors, and it has no markings.",
+        "dao_roc_giay": "A utility knife doesn't measure.",
+        "bua_nho": "A hammer doesn't measure.",
+        "keo_dan_giay": "Paper glue doesn't measure.",
+        "nen": "A candle isn't relevant."
+      }
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_assemble_flat_pack",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I just bought a flat-pack wardrobe, and the box comes with a bag of screws and an Allen key. I need something to drive the screws to assemble the wardrobe firmly without tiring my hands.",
+      "choices": [
+        "thuong_day",
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "tua_vit",
+        "bua_nho",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A screwdriver drives each screw in tight, so the wardrobe assembles solidly and stands steady.",
+      "wrongExplanations": {
+        "bua_nho": "A small hammer can tap wooden trim, but it can't drive screws.",
+        "thuong_day": "A tape measure measures sizes, it doesn't drive screws.",
+        "keo_dan_giay": "Paper glue can hold a wood piece temporarily, but a wardrobe frame won't be solid.",
+        "dao_roc_giay": "A utility knife doesn't assemble a wardrobe.",
+        "gang_tay_cao_su": "Gloves don't drive screws."
+      },
+      "id": "t3m036"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tape_measure_curtain_window_width",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "I want to sew curtains for the window frame, and I have to measure the width accurately to cut the fabric — measure off and the curtains come up short. Which one measures precisely?",
+      "choices": [
+        "keo_dan_giay",
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "thuong_day",
+        "day_thun"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure pulls across the window frame with clear printed markings, measuring the width accurately to the centimeter.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver can't measure.",
+        "bua_nho": "A small hammer can't measure.",
+        "keo_dan_giay": "Paper glue can't measure.",
+        "dao_roc_giay": "A utility knife can't measure.",
+        "day_thun": "A rubber band stretches, it can measure but the length isn't accurate."
+      },
+      "id": "t3m037"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "tape_measure_fridge_slot_space",
+      "customer": {
+        "name": "Uncle Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "I'm planning to buy a new fridge, and the gap between the stove and cabinet is narrow. I have to measure the spot precisely to be sure — buy the wrong size and it's a hassle. Which one measures?",
+      "choices": [
+        "bua_nho",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "keo_nho",
+        "tua_vit",
+        "thuong_day"
+      ],
+      "correctItemId": "thuong_day",
+      "explanation": "A tape measure measures several meters, measures the kitchen gap accurately, so you buy the right size fridge.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver can't measure.",
+        "bua_nho": "A small hammer can't measure.",
+        "dao_roc_giay": "A utility knife can't measure.",
+        "keo_nho": "Small scissors can't measure.",
+        "bang_keo_trong": "Clear tape can't measure."
+      },
+      "id": "t3m038"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "lighter_light_gas_stove_sparker_broken",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "The igniter on our gas stove is broken — turn the gas on and it hisses but no spark. I need something to light it so I can cook dinner.",
+      "choices": [
+        "binh_xit_da_nang",
+        "dao_roc_giay",
+        "bua_nho",
+        "tua_vit",
+        "hop_quet",
+        "nen"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "A matchbox sparks a flame to light the gas burner, the stove fires up right away, and dinner gets made.",
+      "wrongExplanations": {
+        "nen": "A candle needs to be lit from elsewhere; for the gas stove, a match flame is handier.",
+        "bua_nho": "A small hammer doesn't make fire.",
+        "tua_vit": "A screwdriver doesn't make fire.",
+        "dao_roc_giay": "A utility knife doesn't make fire.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays water, it can't light a fire."
+      },
+      "id": "t3m039"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "spray_bottle_mist_houseplants",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "The leaves on my pothos and snake plant get dusty and dry at the edges. I want something that spritzes a light mist on the leaves to freshen the plants without splashing water all over the floor.",
+      "choices": [
+        "tam_bong_hai",
+        "gang_tay_cao_su",
+        "day_thun",
+        "binh_nuoc",
+        "binh_xit_da_nang",
+        "khan_uot"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle's adjustable head gives a fine mist, sprayed evenly over the leaves so the plant looks fresh and glossy.",
+      "wrongExplanations": {
+        "binh_nuoc": "A water bottle pours for drinking, it can't mist leaves.",
+        "tam_bong_hai": "A sponge can wipe leaves one by one, it can't mist evenly.",
+        "khan_uot": "A wet wipe can wipe leaves, but with many leaves you'd be at it all day.",
+        "gang_tay_cao_su": "Gloves don't spray water on plants.",
+        "day_thun": "A rubber band can't spray."
+      },
+      "id": "t3m040"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "spray_bottle_dampen_clothes_ironing",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Our cotton clothes come out stiff after washing and need to be ironed with water to soften them flat. I need something to spray water evenly over the fabric before ironing.",
+      "choices": [
+        "binh_xit_da_nang",
+        "gang_tay_cao_su",
+        "binh_nuoc",
+        "tui_zip",
+        "khan_uot",
+        "tam_bong_hai"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle sprays a fine, even layer of water over the fabric, so it irons straight and pretty without scorching dry cloth.",
+      "wrongExplanations": {
+        "binh_nuoc": "A drinking water bottle can't mist.",
+        "khan_uot": "A wet wipe rubbed on fabric dampens it unevenly and leaves residue.",
+        "tam_bong_hai": "A water-soaked sponge dabbed on fabric works but dampens it unevenly.",
+        "gang_tay_cao_su": "Gloves don't spray water.",
+        "tui_zip": "A zip bag doesn't spray water."
+      },
+      "id": "t3m041"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "candle_dinner_light_power_outage",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "The power cut out suddenly tonight while we were setting the table. I need something to light the dinner table so the family can still eat in a warm glow.",
+      "choices": [
+        "hop_quet",
+        "pin_tieu",
+        "bua_nho",
+        "nen",
+        "den_pin",
+        "den_doi_dau"
+      ],
+      "correctItemId": "nen",
+      "explanation": "A candle lit in the middle of the table gives a warm yellow light, and the family eats and chats together.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight needs someone to hold or prop it, its light is cold white and not as warm as a candle flame.",
+        "den_doi_dau": "A headlamp goes on one person's head, and nobody else at the table gets lit.",
+        "pin_tieu": "A battery doesn't glow on its own.",
+        "hop_quet": "A matchbox makes fire but doesn't keep giving light.",
+        "bua_nho": "A small hammer doesn't give off light."
+      },
+      "id": "t3m042"
+    },
+    {
+      "tier": 3,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hammer_tack_nail_hang_calendar",
+      "customer": {
+        "name": "Uncle Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "I bought a new tear-off calendar and want to drive a small nail into the wooden post to hang it. Which one drives the nail in firmly without splitting the post?",
+      "choices": [
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "dao_roc_giay",
+        "day_thun",
+        "bua_nho",
+        "tua_vit"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer drives the nail with just the right force, the calendar hangs securely, and the wooden post doesn't split.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver turns screws, it can't drive a nail.",
+        "dao_roc_giay": "A utility knife can't drive a nail.",
+        "keo_dan_giay": "Paper glue can stick the calendar to the post, but peeling it off takes the paint with it.",
+        "day_thun": "A rubber band can't drive a nail.",
+        "bang_keo_hai_mat": "Double-sided tape sticks temporarily; a thick calendar falls off after a while."
+      },
+      "id": "t3m043"
+    }
+  ]
+}

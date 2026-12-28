@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../../game_theme.dart';
+import '../../models/shop_cosmetic.dart';
 
-/// Nền gạch bông kiểu nhà xưa: ô lát 44px, hoa văn hình thoi + chấm,
-/// màu nhạt để không tranh chấp với nội dung.
+/// Nền gạch bông kiểu nhà xưa: giữ nguyên hoa văn hình thoi nét mảnh + chấm,
+/// đổi màu nền toàn app theo chủ đề đã chọn trong Trang trí.
 class GachBongBackground extends StatelessWidget {
   final Widget child;
 
@@ -11,29 +11,47 @@ class GachBongBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return CustomPaint(
-      painter: const _GachBongPainter(),
-      size: Size.infinite,
-      child: child,
+    return ValueListenableBuilder<String>(
+      valueListenable: activeTileTheme,
+      builder: (context, themeId, _) {
+        final theme = ShopCosmetics.tileById(themeId);
+        return Material(
+          color: theme.baseColor,
+          child: CustomPaint(
+            painter: _GachBongPainter(
+              lineColor: theme.lineColor.withValues(alpha: 0.10),
+              dotColor: theme.dotColor.withValues(alpha: 0.08),
+            ),
+            size: Size.infinite,
+            child: child,
+          ),
+        );
+      },
     );
   }
 }
 
 class _GachBongPainter extends CustomPainter {
-  const _GachBongPainter();
+  final Color lineColor;
+  final Color dotColor;
+
+  const _GachBongPainter({
+    required this.lineColor,
+    required this.dotColor,
+  });
 
   @override
   void paint(Canvas canvas, Size size) {
     final line = Paint()
-      ..color = GameColors.woodDark.withValues(alpha: 0.10)
+      ..color = lineColor
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1;
-    final dot = Paint()..color = GameColors.brick.withValues(alpha: 0.08);
+    final dot = Paint()..color = dotColor;
     const tile = 44.0;
     for (double y = 0; y < size.height; y += tile) {
       for (double x = 0; x < size.width; x += tile) {
         final c = Offset(x + tile / 2, y + tile / 2);
-        final r = tile * 0.28;
+        const r = tile * 0.28;
         final path = Path()
           ..moveTo(c.dx, c.dy - r)
           ..lineTo(c.dx + r, c.dy)
@@ -48,5 +66,6 @@ class _GachBongPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant _GachBongPainter oldDelegate) => false;
+  bool shouldRepaint(covariant _GachBongPainter oldDelegate) =>
+      oldDelegate.lineColor != lineColor || oldDelegate.dotColor != dotColor;
 }

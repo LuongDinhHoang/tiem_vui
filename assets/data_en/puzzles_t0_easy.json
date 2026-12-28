@@ -1,0 +1,1135 @@
+{
+  "puzzles": [
+    {
+      "id": "t0e001",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_body_hands_free",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "I'm carrying bags in both hands. Is there something that can cover my head and body while I walk across the yard?",
+      "choices": [
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_vai",
+        "den_pin",
+        "pin_tieu"
+      ],
+      "correctItemId": "ao_mua_co_mu",
+      "explanation": "A raincoat with a hood covers both your body and head without needing your hands.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella works well but needs one hand to hold, and you're carrying bags in both hands.",
+        "ung_cao_su": "Boots only keep your feet dry, they don't cover your head and body.",
+        "tui_vai": "A cloth bag can carry things but won't keep the rain off.",
+        "den_pin": "A flashlight lights the way, it doesn't keep off rain.",
+        "pin_tieu": "Batteries power devices, nothing to do with staying dry."
+      }
+    },
+    {
+      "id": "t0e002",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_cover_compact_carry",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "I walk to the bus stop every morning. Give me something for the rain that folds up really small to fit in a little handbag.",
+      "choices": [
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_zip",
+        "kep_tui",
+        "den_pin"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "A folding umbrella fits right in a handbag and keeps you dry as you walk.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat folds up but is bulkier than an umbrella, hard to tuck neatly into a small handbag.",
+        "ung_cao_su": "Boots keep your feet dry, they don't keep the rain off you.",
+        "tui_zip": "A zip bag holds small things and keeps water out, but it doesn't keep the rain off you.",
+        "kep_tui": "A bag clip seals food bags, it doesn't keep off rain.",
+        "den_pin": "A flashlight lights things up, it doesn't keep off rain."
+      }
+    },
+    {
+      "id": "t0e003",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flood",
+      "customer": {
+        "name": "Anh Khoi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "My gate floods whenever it rains hard, and the puddles are so deep I can't wade through. Give me something to keep my feet dry when I go out to the alley.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_vai",
+        "dao_roc_giay",
+        "pin_tieu"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots keep your feet completely dry and get you through flooded, muddy puddles.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat covers your body and head but doesn't help when the road is flooded.",
+        "o_che_mua": "An umbrella keeps rain off from above, it won't keep your feet dry wading through puddles.",
+        "tui_vai": "A cloth bag carries things, it won't keep your feet dry.",
+        "dao_roc_giay": "A box cutter slices thin materials, nothing to do with wading through water.",
+        "pin_tieu": "Batteries power devices, they won't keep your feet dry."
+      }
+    },
+    {
+      "id": "t0e004",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "protect_documents_waterproof",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "This afternoon I have to deliver some paper documents and it's pouring rain. Give me something to wrap them up neatly in my backpack so the water can't get in.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag seals shut at the top, keeps water out well, and its soft sides tuck neatly into the backpack.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box holds documents but its hard sides take up fixed space in the backpack, not as neat as a zip bag.",
+        "tui_vai": "A cloth bag isn't waterproof, the documents still get wet when rain soaks in.",
+        "kep_tui": "A bag clip seals an opened bag, it's not a waterproof wrap.",
+        "khan_microfiber": "A microfiber cloth soaks up water, wrapping documents in it still lets water through.",
+        "den_pin": "A flashlight lights things up, it won't protect documents from water."
+      }
+    },
+    {
+      "id": "t0e005",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "dry_off_after_rain",
+      "customer": {
+        "name": "Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "I got home soaked to the bone and want to dry myself and my backpack off quickly so I'm not so cold. Is there a towel that soaks up a lot?",
+      "choices": [
+        "khan_microfiber",
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "tui_vai",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth soaks up water strongly, wipes away water without streaks, and dries fast.",
+      "wrongExplanations": {
+        "o_che_mua": "An umbrella keeps rain off outside, it can't dry you off.",
+        "ao_mua_co_mu": "A raincoat keeps rain off while you're out, it doesn't soak up water on you.",
+        "tui_vai": "A cloth bag carries things, it's not a towel.",
+        "bang_keo_trong": "Clear tape sticks paper, it doesn't dry you off.",
+        "ung_cao_su": "Boots go on your feet, they don't dry you and your backpack."
+      }
+    },
+    {
+      "id": "t0e006",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "rigid_container_squeeze_proof",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "I take a container of dipping sauce to work by bus and my bag keeps getting squished. Give me a hard container with a sealed lid so the sauce inside doesn't get crushed.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box with hard sides keeps its shape, so even when squeezed it won't dent what's inside, and the sealed lid won't let it spill.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag seals shut but its sides are soft, a hard squeeze can crush what's inside.",
+        "tui_vai": "A cloth bag has no hard sides, sauce squeezed in it gets crushed and spills.",
+        "kep_tui": "A bag clip seals soft bags, it's not a hard container.",
+        "khan_microfiber": "A microfiber cloth is for wiping, it can't hold food.",
+        "den_pin": "A flashlight lights things up, nothing to do with holding food."
+      }
+    },
+    {
+      "id": "t0e007",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "dust_wipe_no_scratch",
+      "customer": {
+        "name": "Anh Tung",
+        "emoji": "🧑"
+      },
+      "dialogue": "My computer screen at work has a thin layer of dust. Give me something to wipe it clean without scratching the glass.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "pin_tieu",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth wipes dust clean without streaks and won't scratch the surface.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag carries things; its material isn't made for glass, it leaves streaks and lint.",
+        "dao_roc_giay": "A box cutter slits thin materials, its sharp blade would scratch the glass.",
+        "bang_keo_trong": "Clear tape sticks paper, it can't wipe dust off.",
+        "pin_tieu": "Batteries power devices, they're not for wiping.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with wiping a screen."
+      }
+    },
+    {
+      "id": "t0e008",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "cut_packing_tape",
+      "customer": {
+        "name": "Uncle Phuc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "My accounting office has a pile of cardboard boxes sealed up tight with tape. Give me something to cut the tape and slit the box flaps open quickly.",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "kep_tui",
+        "den_pin",
+        "tui_zip",
+        "ung_cao_su"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "A box cutter cuts and slits thin materials like tape and cardboard boxes.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is for sticking, it can't cut tape or slit a box.",
+        "kep_tui": "A bag clip seals food bags, it doesn't cut anything.",
+        "den_pin": "A flashlight lights things up, it doesn't cut.",
+        "tui_zip": "A zip bag holds small things, it's not a cutting tool.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with cutting."
+      }
+    },
+    {
+      "id": "t0e009",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_lam",
+      "intentKey": "carry_shopping_compact",
+      "customer": {
+        "name": "Ms. Yen",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "After work this afternoon I usually stop by the market for vegetables. Give me a bag that folds up really small to keep in my work bag, one that stays sturdy when I buy a lot.",
+      "choices": [
+        "tui_vai",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "ao_mua_co_mu",
+        "pin_tieu"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "A cloth bag folds up neatly to bring to the market, holds a lot, and bears the weight well.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box is rigid and takes up fixed space in the bag even when empty, it can't fold up.",
+        "tui_zip": "A zip bag suits small things like papers, it can't hold as many vegetables as a market bag.",
+        "kep_tui": "A bag clip seals an opened bag, it's not a carry bag.",
+        "ao_mua_co_mu": "A raincoat keeps off rain, it can't carry market groceries.",
+        "pin_tieu": "Batteries power devices, they're not a bag."
+      }
+    },
+    {
+      "id": "t0e010",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "light_path_dark",
+      "customer": {
+        "name": "Thao",
+        "emoji": "👧"
+      },
+      "dialogue": "Tonight after our group's picnic we have to walk back along a quiet road with no lights. Give me something to light the way in the dark.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A flashlight lights up one direction in the dark, small enough to keep in a pocket on a quiet road.",
+      "wrongExplanations": {
+        "pin_tieu": "Batteries don't glow on their own, they need to go into a flashlight for light.",
+        "kep_tui": "A bag clip seals food bags, it doesn't light anything.",
+        "tui_zip": "A zip bag holds small things, it doesn't give off light.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it doesn't light the road in the dark.",
+        "dao_roc_giay": "A box cutter slices thin materials, nothing to do with lighting the way."
+      }
+    },
+    {
+      "id": "t0e011",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "seal_opened_snack_bag",
+      "customer": {
+        "name": "Ms. Hang",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "Our group just opened the bread bag and only ate some; jostling it around in the basket, I'm afraid the bread will spill out. Give me something to clip this very bag shut - I don't want to move the bread to another bag.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip snaps a soft opened bag shut tight, keeps things from spilling, and you don't need to move anything to another bag.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is a separate bag; you'd have to pour the bread into it, but you want to keep the bread bag as is.",
+        "hop_kin": "A sealed box means moving the bread into it, it can't clip the bread bag's mouth.",
+        "tui_vai": "A cloth bag carries things, it can't clip an opened bread bag shut.",
+        "dao_roc_giay": "A box cutter slices thin materials, it can't seal a bag's mouth.",
+        "den_pin": "A flashlight lights things up, it can't keep bread in the bag."
+      }
+    },
+    {
+      "id": "t0e012",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "sun_shade_portable",
+      "customer": {
+        "name": "Anh Duc",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The midday sun at the campsite is fierce; I need something to shade myself while I sit out here.",
+      "choices": [
+        "o_che_mua",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_vai",
+        "den_pin",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "An umbrella is good for sun and rain; prop it up to shade yourself sitting out in the sun.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A raincoat is hot to wear in the sun and won't shade the area where you're sitting.",
+        "ung_cao_su": "Boots go on your feet, they don't shade you.",
+        "tui_vai": "A cloth bag carries things, it doesn't shade.",
+        "den_pin": "A flashlight lights things up, it doesn't shade.",
+        "bang_keo_trong": "Clear tape sticks paper, it can't shade."
+      }
+    },
+    {
+      "id": "t0e013",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "absorb_spill",
+      "customer": {
+        "name": "Mrs. Nam",
+        "emoji": "👵"
+      },
+      "dialogue": "Someone just knocked a whole bottle of water onto my picnic mat! Give me something that soaks up water really fast to wipe it up.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "hop_kin",
+        "dao_roc_giay",
+        "kep_tui"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth soaks up water strongly, wipes water clean without streaks.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag carries things, it can't soak up water spilled on the mat.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it can't soak up water spilled on the mat.",
+        "hop_kin": "A sealed box holds food, it can't soak up water.",
+        "dao_roc_giay": "A box cutter slices thin materials, it can't wipe up water.",
+        "kep_tui": "A bag clip seals bags, it can't soak up water."
+      }
+    },
+    {
+      "id": "t0e014",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_leakproof_container",
+      "customer": {
+        "name": "Mr. Sau",
+        "emoji": "👴"
+      },
+      "dialogue": "I'm carrying a bit of sauce in my bag. Give me a hard container with a sealed lid so the box doesn't get crushed when the bag is squeezed.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "pin_tieu"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box with hard sides keeps its shape when squeezed, and the sealed lid keeps the sauce from spilling.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag can seal but has no hard sides; when squeezed the sauce inside still gets crushed.",
+        "tui_vai": "A cloth bag has no hard sides and isn't sealed; squeezed, the sauce spills out.",
+        "kep_tui": "A bag clip seals soft bags, it's not a hard lidded container.",
+        "khan_microfiber": "A microfiber cloth is for wiping, it can't hold sauce.",
+        "pin_tieu": "Batteries power devices, nothing to do with holding sauce."
+      }
+    },
+    {
+      "id": "t0e015",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "seal_snacks_visible",
+      "customer": {
+        "name": "Ms. Tham",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "I'm packing cookies for a trip and need a bag that seals so they don't get damp, but is see-through so you can tell what cookies are inside.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "dao_roc_giay",
+        "ung_cao_su"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag zips shut against moisture, and its clear body lets you see what's inside.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box closes well but isn't see-through, you can't see the cookies inside.",
+        "tui_vai": "A cloth bag isn't watertight or transparent, the cookies easily get damp.",
+        "kep_tui": "A bag clip seals an opened bag, it's not a cookie bag.",
+        "dao_roc_giay": "A box cutter slices thin materials, it can't hold cookies.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with packing cookies."
+      }
+    },
+    {
+      "id": "t0e016",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "seal_box_gap",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "My paper cake box has a gap at the corner; I need to seal that gap so dust doesn't get into the cake.",
+      "choices": [
+        "bang_keo_trong",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "den_pin",
+        "ung_cao_su"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Clear tape patches a light tear and seals the seams on a paper box.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is a separate bag, it can't seal a gap in a paper box.",
+        "kep_tui": "A bag clip seals soft bags, it can't patch a box gap.",
+        "tui_vai": "A cloth bag carries things, it can't seal a box's gap.",
+        "den_pin": "A flashlight lights things up, it can't seal a gap.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with sealing a box gap."
+      }
+    },
+    {
+      "id": "t0e017",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "heavy_groceries_bag",
+      "customer": {
+        "name": "Uncle Tu",
+        "emoji": "🧔"
+      },
+      "dialogue": "I just bought a whole basket of heavy groceries and need a sturdy bag that can bear that weight without tearing.",
+      "choices": [
+        "tui_vai",
+        "tui_zip",
+        "hop_kin",
+        "kep_tui",
+        "den_pin",
+        "pin_tieu"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "A cloth bag holds a lot and bears weight well, and you can reuse it many times.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag suits small things, it can't hold a whole big heavy basket of groceries.",
+        "hop_kin": "A sealed box holds things but is rigid, takes up space, and can't fit long big items like a bunch of greens.",
+        "kep_tui": "A bag clip seals bags, it's not a carry bag.",
+        "den_pin": "A flashlight lights things up, it can't carry things.",
+        "pin_tieu": "Batteries power devices, they're not a bag."
+      }
+    },
+    {
+      "id": "t0e018",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "open_carton_box",
+      "customer": {
+        "name": "Anh Khoi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I need to slit open a cardboard box of pia cakes to take out each box inside without scratching the cakes. Give me a small cutting tool.",
+      "choices": [
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "pin_tieu"
+      ],
+      "correctItemId": "dao_roc_giay",
+      "explanation": "A box cutter slits paper and cardboard boxes neatly along the line you want.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is for sticking, it can't slit a cardboard box open.",
+        "kep_tui": "A bag clip seals food bags, it can't slit paper.",
+        "tui_zip": "A zip bag holds small things, it's not a cutting tool.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it can't open a box.",
+        "pin_tieu": "Batteries power devices, they don't cut anything."
+      }
+    },
+    {
+      "id": "t0e019",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "keep_snacks_fresh_airlock",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Our cookie bag is already open, and after a few days the cookies go soft from the air getting in. Give me something to clip the bag shut against the air.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "bang_keo_trong",
+        "den_pin"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip snaps the opened bag shut, limiting air so the cookies don't go soft.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is a separate bag; you'd have to pour the cookies in, it can't clip the very bag you're using shut.",
+        "hop_kin": "A sealed box means moving the cookies into it; it does nothing to the opened cookie bag itself.",
+        "tui_vai": "A cloth bag carries things, it can't clip a cookie bag shut.",
+        "bang_keo_trong": "Clear tape sticks paper; taped onto a cookie bag you'd have to rip it each time, not handy to reuse.",
+        "den_pin": "A flashlight lights things up, it can't keep cookies fresh."
+      }
+    },
+    {
+      "id": "t0e020",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "store_documents_damp_proof",
+      "customer": {
+        "name": "Mr. Sau",
+        "emoji": "👴"
+      },
+      "dialogue": "My house papers are in the cupboard, and it gets a bit damp this season so I'm afraid they'll go moldy. Give me something to wrap them up moisture-tight, neatly in the cupboard.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "o_che_mua"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag seals well against water, wraps documents neatly in the cupboard, and keeps damp out.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box is rigid and holds documents but takes up fixed space in the cupboard, not as neat as a zip bag.",
+        "tui_vai": "A cloth bag isn't watertight, damp still gets in.",
+        "kep_tui": "A bag clip seals an opened bag, it's not a sealing wrap.",
+        "khan_microfiber": "A microfiber cloth soaks up water; wrapping documents in it still lets damp through.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it can't store documents."
+      }
+    },
+    {
+      "id": "t0e021",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "contain_smell_fridge",
+      "customer": {
+        "name": "Ms. Hang",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I made fish soup tonight to save for tomorrow; I need a container for the fridge so the fish smell doesn't leak out and cling to other food.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box with a tight lid keeps moisture and smell in, and it holds watery dishes like soup.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is mainly for small dry things; liquid soup in a soft bag spills easily when stacked in the fridge.",
+        "kep_tui": "A bag clip seals soft bags, it can't hold watery dishes like soup.",
+        "tui_vai": "A cloth bag isn't sealed, it can't hold soup and the smell still gets out.",
+        "dao_roc_giay": "A box cutter slices thin materials, it can't hold soup.",
+        "den_pin": "A flashlight lights things up, nothing to do with holding soup."
+      }
+    },
+    {
+      "id": "t0e022",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "protect_fragile_storage",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "I have to pack some glass cups into a suitcase for the bus, and I'm worried the rough handling will break them. Give me something to protect fragile things.",
+      "choices": [
+        "hop_kin",
+        "tui_vai",
+        "tui_zip",
+        "khan_microfiber",
+        "bang_keo_trong",
+        "kep_tui"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box with hard sides protects fragile things well; squeezed from outside it won't crush what's inside.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag doesn't protect fragile things from pressure; glass in a cloth bag still breaks.",
+        "tui_zip": "A zip bag has soft sides, it won't protect glass from knocks.",
+        "khan_microfiber": "A microfiber cloth soaks up water; wrapping with it won't withstand hard knocks.",
+        "bang_keo_trong": "Clear tape sticks paper, it won't protect fragile things.",
+        "kep_tui": "A bag clip seals bags, it can't protect fragile things."
+      }
+    },
+    {
+      "id": "t0e023",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tape_poster_corner",
+      "customer": {
+        "name": "Thao",
+        "emoji": "👧"
+      },
+      "dialogue": "The edge of the poster on my wall has peeled up. Give me something to stick that paper edge back down firmly.",
+      "choices": [
+        "bang_keo_trong",
+        "dao_roc_giay",
+        "tui_zip",
+        "kep_tui",
+        "ung_cao_su",
+        "pin_tieu"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Clear tape sticks paper to the wall, sealing the peeled poster edge back down.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A box cutter slices thin materials, it can't stick a poster edge.",
+        "tui_zip": "A zip bag holds small things, it can't stick paper to a wall.",
+        "kep_tui": "A bag clip seals food bags, it can't stick a poster.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with sticking paper.",
+        "pin_tieu": "Batteries power devices, they don't stick anything."
+      }
+    },
+    {
+      "id": "t0e024",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "power_flashlight",
+      "customer": {
+        "name": "Anh Duc",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "My flashlight is still fine, but last night when the power went out I took it out and it wouldn't light up. Sell me something to make it shine again.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_zip",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Batteries are the power source for the flashlight; swap in fresh ones and it lights up again.",
+      "wrongExplanations": {
+        "den_pin": "You already have a flashlight - it isn't broken, it just needs power to light up.",
+        "kep_tui": "A bag clip seals bags, it can't supply power.",
+        "tui_zip": "A zip bag holds small things, it won't light the flashlight.",
+        "o_che_mua": "An umbrella shelters from sun and rain, nothing to do with a flashlight.",
+        "dao_roc_giay": "A box cutter slices materials, it can't fix a flashlight."
+      }
+    },
+    {
+      "id": "t0e025",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "light_tight_spot",
+      "customer": {
+        "name": "Uncle Tu",
+        "emoji": "🧔"
+      },
+      "dialogue": "I'm reaching under the sink to fix the faucet and it's pitch dark in there. I need something to light up that corner while my other hand holds the pipe.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A flashlight holds in one hand and aims light wherever you want into the dark corner under the sink.",
+      "wrongExplanations": {
+        "pin_tieu": "Batteries don't glow on their own, they need to go into a light for it to shine.",
+        "kep_tui": "A bag clip seals bags, it can't light a dark corner.",
+        "tui_vai": "A cloth bag carries things, it doesn't give light.",
+        "bang_keo_trong": "Clear tape sticks paper, it doesn't light.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with fixing pipes."
+      }
+    },
+    {
+      "id": "t0e026",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "mount_paper_no_nail",
+      "customer": {
+        "name": "Ms. Yen",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "I want to hang my paper calendar on the wall without drilling holes or hammering nails. Give me something to stick it up.",
+      "choices": [
+        "bang_keo_trong",
+        "dao_roc_giay",
+        "tui_zip",
+        "kep_tui",
+        "den_pin",
+        "tui_vai"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Clear tape sticks paper to the wall without drilling holes or hammering nails.",
+      "wrongExplanations": {
+        "dao_roc_giay": "A box cutter slices thin materials, it can't stick a calendar to a wall.",
+        "tui_zip": "A zip bag holds small things, it can't stick paper to a wall.",
+        "kep_tui": "A bag clip seals bags, it can't hang a calendar.",
+        "den_pin": "A flashlight lights things up, it can't stick a calendar.",
+        "tui_vai": "A cloth bag carries things, it can't stick paper to a wall."
+      }
+    },
+    {
+      "id": "t0e027",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_walkaround_outage",
+      "customer": {
+        "name": "Mrs. Nam",
+        "emoji": "👵"
+      },
+      "dialogue": "The power's out, and I have to go all around the house checking windows and grab candles from another room. Give me something I can carry around in the dark.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A hand-held flashlight shines one direction as you walk, small enough to carry all around the dark house.",
+      "wrongExplanations": {
+        "pin_tieu": "Batteries don't glow on their own; carrying batteries in the dark you still can't see.",
+        "kep_tui": "A bag clip seals bags, it doesn't light.",
+        "tui_vai": "A cloth bag carries things, it doesn't give light.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it won't help you see in the dark.",
+        "dao_roc_giay": "A box cutter slices materials, it doesn't light."
+      }
+    },
+    {
+      "id": "t0e028",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "stock_backup_power",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Tonight the power went out and I realized I hadn't stocked up on anything. Sell me something to keep so my flashlight still works next outage.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_vai",
+        "khan_microfiber",
+        "ung_cao_su"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Batteries keep a long time and are the power source for a flashlight during an outage.",
+      "wrongExplanations": {
+        "den_pin": "You already have a flashlight; you need to stock power, not another light.",
+        "kep_tui": "A bag clip seals bags, it can't store power.",
+        "tui_vai": "A cloth bag carries things, it doesn't supply power.",
+        "khan_microfiber": "A microfiber cloth is for wiping, nothing to do with power.",
+        "ung_cao_su": "Boots go on your feet, they won't light a flashlight."
+      }
+    },
+    {
+      "id": "t0e029",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "absorb_melt_water",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "The power's been out so long the ice in the fridge melted and water's flooding the floor. Give me something to wipe up that water without streaks.",
+      "choices": [
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay",
+        "bang_keo_trong",
+        "ung_cao_su"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth soaks up water strongly, wipes water clean without streaks, and dries fast.",
+      "wrongExplanations": {
+        "tui_vai": "A cloth bag carries things, it can't soak up water on the floor.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it can't wipe water.",
+        "dao_roc_giay": "A box cutter slices materials, it can't wipe water.",
+        "bang_keo_trong": "Clear tape sticks paper, it can't soak up water.",
+        "ung_cao_su": "Boots go on your feet, they can't wipe water."
+      }
+    },
+    {
+      "id": "t0e030",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "emergency_kit_waterproof",
+      "customer": {
+        "name": "Anh Tung",
+        "emoji": "🧑"
+      },
+      "dialogue": "I'm putting together an emergency pouch for my backpack compartment: a flashlight and a few batteries. Give me a small moisture-proof bag that's see-through so you can spot what's inside.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "kep_tui",
+        "khan_microfiber",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag keeps small things watertight, and its clear body lets you spot the flashlight and batteries inside, neatly in the backpack.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box isn't see-through, you can't see what's inside, and it's rigid, taking fixed space in the backpack.",
+        "tui_vai": "A cloth bag isn't watertight, what's inside easily gets damp.",
+        "kep_tui": "A bag clip seals an opened bag, it's not a carry bag.",
+        "khan_microfiber": "A microfiber cloth is for wiping, it's not a carry bag.",
+        "den_pin": "A flashlight is what needs to go inside, not the bag itself."
+      }
+    },
+    {
+      "id": "t0e031",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "dry_food_pest_proof",
+      "customer": {
+        "name": "Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "My roommates and I keep dry snacks on the shelf and ants keep crawling into the bag. Give me a snack bag that zips tight so ants can't get in.",
+      "choices": [
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "hop_kin",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag has a zipper that seals the top, keeping out water and insects.",
+      "wrongExplanations": {
+        "kep_tui": "A bag clip only seals another opened bag, it's not a snack bag.",
+        "tui_vai": "A cloth bag isn't sealed, its mouth stays open for ants to crawl in.",
+        "hop_kin": "A sealed box holds things but is rigid and takes fixed shelf space, it's not a neat zipper bag.",
+        "dao_roc_giay": "A box cutter slices materials, it can't hold snacks.",
+        "den_pin": "A flashlight lights things up, it can't hold food."
+      }
+    },
+    {
+      "id": "t0e032",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "seal_window_gap",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "My rented room's window has a gap, and the draft whistles at night. Give me something to seal that window gap.",
+      "choices": [
+        "bang_keo_trong",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay",
+        "den_pin"
+      ],
+      "correctItemId": "bang_keo_trong",
+      "explanation": "Clear tape covers seams and seals gaps in a window frame tight.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is a small carry bag, it can't seal a window gap.",
+        "kep_tui": "A bag clip seals food bags, it can't seal a window gap.",
+        "tui_vai": "A cloth bag carries things, it can't seal a gap.",
+        "dao_roc_giay": "A box cutter slices materials, it can't seal a gap.",
+        "den_pin": "A flashlight lights things up, it can't seal a window gap."
+      }
+    },
+    {
+      "id": "t0e033",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "keep_feet_dry_indoor",
+      "customer": {
+        "name": "Thao",
+        "emoji": "👧"
+      },
+      "dialogue": "My roommate just knocked a whole bucket of water onto the floor; I have to mop it up but want to keep my feet dry. Give me something to keep my feet dry while cleaning a wet floor.",
+      "choices": [
+        "ung_cao_su",
+        "khan_microfiber",
+        "tui_vai",
+        "o_che_mua",
+        "dao_roc_giay",
+        "kep_tui"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots keep your feet completely dry on a flooded floor, perfect for mopping up.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth wipes water off the floor, it won't keep your feet from getting wet.",
+        "tui_vai": "A cloth bag carries things, it won't keep your feet dry.",
+        "o_che_mua": "An umbrella keeps rain off from above, it won't keep your feet dry on a wet floor.",
+        "dao_roc_giay": "A box cutter slices materials, nothing to do with mopping.",
+        "kep_tui": "A bag clip seals bags, it won't keep your feet dry."
+      }
+    },
+    {
+      "id": "t0e034",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "light_keyhole_dark",
+      "customer": {
+        "name": "Anh Khoi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "The hallway of my rented place is pitch dark, and at night I fumble forever to find the door lock. Give me something to light up the lock when I come home at night.",
+      "choices": [
+        "den_pin",
+        "pin_tieu",
+        "kep_tui",
+        "tui_vai",
+        "o_che_mua",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A flashlight shines one direction; aim it at the lock and you see it right away, small enough to keep in a pocket for the walk home.",
+      "wrongExplanations": {
+        "pin_tieu": "Batteries don't glow on their own, they can't light the lock.",
+        "kep_tui": "A bag clip seals bags, it doesn't light.",
+        "tui_vai": "A cloth bag carries things, it doesn't give light.",
+        "o_che_mua": "An umbrella shelters from sun and rain, it won't help you see the lock in the dark.",
+        "bang_keo_trong": "Clear tape sticks paper, it can't light anything."
+      }
+    },
+    {
+      "id": "t0e035",
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "power_desk_lamp",
+      "customer": {
+        "name": "Ms. Tham",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "My room's desk lamp runs on batteries, and tonight while studying for exams it went dim and won't light up. Sell me something to make the study lamp shine again.",
+      "choices": [
+        "pin_tieu",
+        "den_pin",
+        "kep_tui",
+        "tui_vai",
+        "ung_cao_su",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Batteries are the power source for devices that use them; swap in fresh ones and the study lamp shines again.",
+      "wrongExplanations": {
+        "den_pin": "You already have a desk lamp; you need power for it, not another lamp.",
+        "kep_tui": "A bag clip seals bags, it can't power a lamp.",
+        "tui_vai": "A cloth bag carries things, it won't light the lamp.",
+        "ung_cao_su": "Boots go on your feet, nothing to do with a study lamp.",
+        "dao_roc_giay": "A box cutter slices materials, it can't fix a lamp."
+      }
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "rain_shelter_two_people_share",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "I'm walking my grandchild home from school and it suddenly started pouring. The two of us stop and shelter together under one thing to stay dry - help me pick.",
+      "choices": [
+        "den_pin",
+        "ao_mua_co_mu",
+        "ung_cao_su",
+        "tui_vai",
+        "o_che_mua",
+        "kep_tui"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "A big umbrella is wide enough for grandma and grandchild to stand together, sheltering and chatting.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A hooded raincoat - each person needs their own; grandma and grandchild can't share one.",
+        "ung_cao_su": "Boots only keep feet dry, rain still blows onto you.",
+        "den_pin": "A flashlight lights the way, it doesn't keep off rain.",
+        "tui_vai": "A cloth bag carries things, it won't shelter two people from the rain.",
+        "kep_tui": "A bag clip seals food bags, it can't keep off rain."
+      },
+      "id": "t0e036"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "sun_shade_walk_market_noon",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "The sun's fierce today at noon and I'm walking to the market the long way around the fish market. I need something light and compact to shade me, hand-held, that folds up into my basket.",
+      "choices": [
+        "den_pin",
+        "o_che_mua",
+        "ung_cao_su",
+        "tui_vai",
+        "dao_roc_giay",
+        "ao_mua_co_mu"
+      ],
+      "correctItemId": "o_che_mua",
+      "explanation": "An umbrella blocks both rain and sun, folds up to carry in hand, and handy to lean by the window at home.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Wearing a raincoat in the sun traps heat - you'd sweat more than the sun makes you.",
+        "ung_cao_su": "Boots are for rain, they don't block the sun.",
+        "den_pin": "A flashlight doesn't shade.",
+        "tui_vai": "A cloth bag on your head looks odd, and the fabric gets hot.",
+        "dao_roc_giay": "A box cutter is for cutting cardboard, it doesn't shade."
+      },
+      "id": "t0e037"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "bag_strong_carry_rice_5kg",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "Give me a bag for 5 kilos of rice; I'll carry it home on foot all the way to my neighborhood, a long way. A thin bag that tears and my rice is ruined.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "dao_roc_giay",
+        "den_pin",
+        "kep_tui",
+        "tui_vai"
+      ],
+      "correctItemId": "tui_vai",
+      "explanation": "A thick cloth bag with firmly stitched handles carries 5 kilos of rice a long way without tearing, and it's reusable.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is tiny, for things in a cupboard - 5 kilos of rice would split the corner right away.",
+        "hop_kin": "A sealed box is sturdy, but pouring rice in makes it hard to scoop out, and carrying it adds weight.",
+        "dao_roc_giay": "A box cutter is a knife, not a bag.",
+        "den_pin": "A flashlight can't hold rice.",
+        "kep_tui": "A bag clip just seals a bag's mouth, it's not a bag."
+      },
+      "id": "t0e038"
+    },
+    {
+      "tier": 0,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "battery_for_wall_clock",
+      "customer": {
+        "name": "Mrs. Nam",
+        "emoji": "👵"
+      },
+      "dialogue": "My wall clock stopped yesterday. I opened the back and saw the small batteries are dead. Give me the right batteries to put in.",
+      "choices": [
+        "ung_cao_su",
+        "den_pin",
+        "bang_keo_trong",
+        "pin_tieu",
+        "dao_roc_giay",
+        "tui_zip"
+      ],
+      "correctItemId": "pin_tieu",
+      "explanation": "Batteries are the right size for a wall clock; put them in and it runs right away.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight is a light, not a battery to replace in the clock.",
+        "dao_roc_giay": "A box cutter isn't a battery.",
+        "bang_keo_trong": "Clear tape isn't a battery.",
+        "tui_zip": "A zip bag isn't a battery.",
+        "ung_cao_su": "Rubber boots aren't batteries."
+      },
+      "id": "t0e039"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "puzzles": [
+    {
+      "id": "t1h001",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_leakproof_hot_food_transport",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I'm carrying a bowl of hot soup on the bus for half an hour, and my bag is sure to get squished by people. Give me something to carry it so the soup doesn't spill and the bowl doesn't get crushed.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "tui_vai",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "The sealed box has a tight lid that keeps the soup from spilling, and its rigid walls mean that even if the bag gets squished, the bowl inside stays intact.",
+      "wrongExplanations": {
+        "tui_zip": "The zip bag seals tight and keeps water out well, but its soft sides mean that when someone presses on the bag, the bowl of soup inside can still get crushed and broken.",
+        "tui_giu_nhiet": "The insulated bag keeps the soup hot, but its soft sides don't protect the bowl from being crushed the way a rigid box does.",
+        "tui_vai": "The cloth bag isn't watertight, so the hot soup will soak through while you're on the bus.",
+        "kep_tui": "A bag clip only seals the mouth of an existing bag; it isn't a container itself, so it can't hold the bowl of soup.",
+        "day_thun": "A rubber band can tie things up but can't hold liquid, so the soup will spill everywhere."
+      }
+    },
+    {
+      "id": "t1h002",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "attach_two_surfaces_no_visible_adhesive",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The towel hook in my bathroom lost its screws, and the wall was just repainted. I need to reattach the hook without drilling new holes, and without any visible glue on the wall.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "den_pin",
+        "khan_microfiber"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape fixes the hook to the wall with the adhesive sandwiched between two surfaces — no drilling, and no glue visible from outside.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is single-sided, so wrapping it around the hook leaves the adhesive clearly showing, and the wall was just freshly painted.",
+        "day_thun": "A rubber band can tie things up but won't stick to the wall surface, so it can't attach the hook.",
+        "dao_roc_giay": "A utility knife only cuts and scores thin materials; it can't stick or attach the hook to the wall.",
+        "den_pin": "A flashlight lights up the dark; it doesn't help attach the hook to the wall.",
+        "khan_microfiber": "A microfiber cloth wipes surfaces clean; it can't stick the hook to the wall."
+      }
+    },
+    {
+      "id": "t1h003",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "light_hands_free_confined_work",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tonight I have to reach into the gap behind the toilet to tighten a pipe, and it's pitch dark back there. Give me something that lights it up while both my hands keep working.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "gang_tay_cao_su",
+        "pin_tieu",
+        "nut_tai_chong_on",
+        "day_thun"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "The headlamp sits on your forehead so the light follows where you look, leaving both hands completely free to work in the gap.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight lights things up well but has to be held in one hand, while the customer needs both hands working.",
+        "gang_tay_cao_su": "Rubber gloves keep your hands dry when working with water, but they don't give off light, so they can't brighten the dark gap.",
+        "pin_tieu": "A small battery only powers the lamp; it doesn't light up on its own.",
+        "nut_tai_chong_on": "Earplugs reduce noise; they have nothing to do with lighting.",
+        "day_thun": "A rubber band is for tying things up; it can't light a dark spot."
+      }
+    },
+    {
+      "id": "t1h004",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "keep_food_warm_soft_packable",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "My group is camping all day, and the grilled meat is done and saved for dinner. Give me something to keep it warm until evening, and it has to be soft enough to squeeze into an already crammed backpack.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "ao_mua_co_mu",
+        "o_che_mua"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "The insulated bag keeps food hot for hours, and its soft sides let it fit into a crammed backpack.",
+      "wrongExplanations": {
+        "hop_kin": "The sealed box is great for food but has rigid walls, taking up fixed space, so it's hard to squeeze into a crammed backpack.",
+        "tui_zip": "The zip bag seals fine but has no insulation, so the grilled meat will go cold before evening.",
+        "kep_tui": "A bag clip only seals the mouth of an existing bag; it can't keep the grilled meat warm.",
+        "ao_mua_co_mu": "A hooded raincoat keeps off the rain; it can't keep food warm.",
+        "o_che_mua": "An umbrella shields you from sun and rain; it can't keep the meat warm."
+      }
+    },
+    {
+      "id": "t1h005",
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "bundle_items_no_adhesive_residue",
+      "customer": {
+        "name": "Little Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "After cleaning the shared room, I gathered a few rolled-up posters and two badminton rackets into one bundle to stand in the corner. Give me something to tie it tight that won't leave sticky marks on the stuff when I take it off.",
+      "choices": [
+        "day_thun",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "kep_tui",
+        "tui_vai",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A stretchy rubber band ties several things into one tight bundle without sticking to surfaces, so it leaves no sticky marks when removed.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape wrapped around the bundle does stick, but taking it off leaves sticky residue on the posters and rackets.",
+        "bang_keo_hai_mat": "Double-sided tape fixes two surfaces to each other; it's very hard to remove and can peel off the poster's surface.",
+        "kep_tui": "A bag clip holds the mouth of a soft bag; it can't tie long objects into one bundle.",
+        "tui_vai": "A cloth bag can hold things but can't tie the posters and rackets into a neat bundle to stand in the corner.",
+        "dao_roc_giay": "A utility knife only cuts thin materials; it can't tie or bundle things."
+      }
+    },
+    {
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "earplugs_focus_archery_practice",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "I'm practicing archery in the yard and need to be completely calm, but the birds and my noisy friends are too loud. Is there anything that helps me focus?",
+      "choices": [
+        "gang_tay_cao_su",
+        "day_thun",
+        "nut_tai_chong_on",
+        "kep_tui",
+        "den_doi_dau",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Earplugs dull the noise around you, keeping the quiet you need to aim.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp lights things up; it doesn't reduce noise.",
+        "gang_tay_cao_su": "Gloves protect your hands; they don't help you focus.",
+        "day_thun": "A rubber band doesn't plug your ears.",
+        "tui_giu_nhiet": "An insulated bag is irrelevant.",
+        "kep_tui": "A bag clip doesn't help you focus."
+      },
+      "id": "t1h006"
+    },
+    {
+      "tier": 1,
+      "difficulty": "hard",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "double_tape_fix_slipping_doormat",
+      "customer": {
+        "name": "Mr. Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "My doormat keeps sliding back and forth, and my wife has nearly fallen because of it. Is there anything to fix the mat to the floor?",
+      "choices": [
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "bang_keo_hai_mat",
+        "kep_tui",
+        "day_thun",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape sticks the four corners of the mat to the floor, so no matter how much it's stepped on, it won't slide.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape is fine for paper, but on a mat it peels off after being walked on a few times.",
+        "day_thun": "A rubber band can't stick the mat to the floor.",
+        "gang_tay_cao_su": "Gloves don't secure the mat.",
+        "khan_microfiber": "A microfiber cloth under the mat makes it slide even more.",
+        "kep_tui": "A bag clip can't hold the mat."
+      },
+      "id": "t1h007"
+    }
+  ]
+}

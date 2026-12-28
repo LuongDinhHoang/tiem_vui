@@ -5,6 +5,7 @@ import 'painters_t0.dart';
 import 'painters_t1.dart';
 import 'painters_t2.dart';
 import 'painters_t3.dart';
+import 'painters_t4.dart';
 
 class StarFallbackPainter extends ItemIconPainter {
   const StarFallbackPainter();
@@ -56,6 +57,16 @@ ItemIconPainter? tryPainter(String key) => switch (key) {
       'hop_quet' => const HopQuetPainter(),
       'thuong_day' => const ThuongDayPainter(),
       'binh_xit_da_nang' => const BinhXitPainter(),
+      'non_la' => const NonLaPainter(),
+      'guoc_moc' => const GuocMocPainter(),
+      'choi_dot' => const ChoiDotPainter(),
+      'ro_tre' => const RoTrePainter(),
+      'gao_dua' => const GaoDuaPainter(),
+      'den_dau' => const DenDauPainter(),
+      'ban_ui_than' => const BanUiThanPainter(),
+      'am_sanh' => const AmSanhPainter(),
+      'can_dia' => const CanDiaPainter(),
+      'quat_mo' => const QuatMoPainter(),
       _ => null,
     };
 

@@ -17,6 +17,6 @@ void main() {
       expect(tryPainter(icon['value'] as String), isNotNull,
           reason: 'Thieu painter cho ${item['id']}');
     }
-    expect(customCount, 30);
+    expect(customCount, 40);
   });
 }

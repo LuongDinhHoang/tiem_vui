@@ -64,6 +64,40 @@ class PuzzleSelector {
     return pool[rnd.nextInt(pool.length)];
   }
 
+  /// Sinh bộ 5 câu cố định theo ngày (tất cả người chơi giống nhau trong ngày).
+  /// Seed cố định từ YYYYMMDD, cân bằng độ khó dễ → vừa → khó.
+  static List<Puzzle> selectDaily({
+    required List<Puzzle> allPuzzles,
+    DateTime? date,
+  }) {
+    final d = date ?? DateTime.now();
+    final seed = d.year * 10000 + d.month * 100 + d.day;
+    final rnd = Random(seed);
+    final sorted = List<Puzzle>.of(allPuzzles)
+      ..sort((a, b) => a.id.compareTo(b.id));
+    const mix = ['easy', 'easy', 'medium', 'medium', 'hard'];
+    final picked = <Puzzle>[];
+    final usedIds = <String>{};
+    final usedIntentKeys = <String>{};
+    final usedAnswers = <String>{};
+
+    for (final target in mix) {
+      final pool = sorted.where((p) => p.difficulty == target).toList();
+      final chosen =
+          _pick(pool, usedIds, usedIntentKeys, usedAnswers, const [], rnd);
+      if (chosen == null) continue;
+      _register(chosen, picked, usedIds, usedIntentKeys, usedAnswers);
+    }
+
+    while (picked.length < shiftSize) {
+      final chosen =
+          _pick(sorted, usedIds, usedIntentKeys, usedAnswers, const [], rnd);
+      if (chosen == null) break;
+      _register(chosen, picked, usedIds, usedIntentKeys, usedAnswers);
+    }
+    return picked;
+  }
+
   static Puzzle? _pick(
     List<Puzzle> pool,
     Set<String> usedIds,

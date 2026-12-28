@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../game_theme.dart';
 import '../services/progress_store.dart';
+import '../widgets/coin_icon.dart';
 import '../widgets/retro/gach_bong_background.dart';
+import '../l10n/strings.dart';
 
 class AchievementsScreen extends StatefulWidget {
   final ProgressStore store;
@@ -14,11 +16,6 @@ class AchievementsScreen extends StatefulWidget {
 }
 
 class _AchievementsScreenState extends State<AchievementsScreen> {
-  @override
-  void initState() {
-    super.initState();
-    debugPrint('[PAGE] init: AchievementsScreen');
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -28,7 +25,7 @@ class _AchievementsScreenState extends State<AchievementsScreen> {
         foregroundColor: GameColors.primary,
         elevation: 0,
         centerTitle: true,
-        title: const Text('Thành tích',
+        title: Text(s.achievements,
             style: TextStyle(
                 fontFamily: 'serif',
                 fontSize: 21,
@@ -48,16 +45,52 @@ class _AchievementsScreenState extends State<AchievementsScreen> {
             children: [
               _streakBanner(scale),
               SizedBox(height: 14 * scale),
-              _sectionTitle('Nhiệm vụ hôm nay', scale),
+              _sectionTitle(s.statsTitle, scale),
               SizedBox(height: 8 * scale),
-              _quest('Phục vụ 10 khách', widget.store.dailyCorrect.clamp(0, 10), 10,
+              _statsGrid(scale),
+              SizedBox(height: 14 * scale),
+              _sectionTitle(s.questsToday, scale),
+              SizedBox(height: 8 * scale),
+              _quest(s.questServe10, widget.store.dailyCorrect.clamp(0, 10), 10,
                   'q1', scale),
-              _quest('Một ca đạt 400 điểm', widget.store.dailyBestScore.clamp(0, 400),
+              _quest(s.questScore400, widget.store.dailyBestScore.clamp(0, 400),
                   400, 'q2', scale),
-              _quest('Mở một món mới', widget.store.dailyNewItems.clamp(0, 1), 1, 'q3',
-                  scale),
+              if (widget.store.useStreakQuest)
+                _quest(
+                    s.questStreak3,
+                    widget.store.dailyBestStreak.clamp(0, 3),
+                    3,
+                    'q3',
+                    scale)
+              else
+                _quest(s.questOpenNew,
+                    widget.store.dailyNewItems.clamp(0, 1), 1, 'q3', scale),
               SizedBox(height: 16 * scale),
-              _sectionTitle('Huy hiệu', scale),
+              Row(
+                children: [
+                  Expanded(
+                    child: _sectionTitle(
+                      s.badgesHeader(widget.store.allBadges.where((b) => b.unlocked).length, widget.store.allBadges.length),
+                      scale,
+                    ),
+                  ),
+                  if (widget.store.unclaimedBadgeCount > 0)
+                    FilledButton.tonal(
+                      style: FilledButton.styleFrom(
+                        backgroundColor: GameColors.yellow,
+                        foregroundColor: GameColors.ink,
+                        padding: EdgeInsets.symmetric(
+                            horizontal: 10 * scale, vertical: 4 * scale),
+                      ),
+                      onPressed: _claimAll,
+                      child: Text(
+                        s.claimAll(widget.store.unclaimedBadgeCount),
+                        style: TextStyle(
+                            fontSize: 12 * scale, fontWeight: FontWeight.w800),
+                      ),
+                    ),
+                ],
+              ),
               SizedBox(height: 8 * scale),
               _badges(scale),
             ],
@@ -81,7 +114,7 @@ class _AchievementsScreenState extends State<AchievementsScreen> {
           SizedBox(width: 10 * scale),
           Expanded(
             child: Text(
-              'Chuỗi ${widget.store.streakDays} ngày chơi liên tiếp',
+              s.streakDaysLine(widget.store.streakDays),
               style: TextStyle(
                   fontFamily: 'serif',
                   fontSize: 18 * scale,
@@ -90,9 +123,8 @@ class _AchievementsScreenState extends State<AchievementsScreen> {
             ),
           ),
           Row(children: [
-            Text('🪙',
-                style: TextStyle(fontSize: 20 * scale)),
-            SizedBox(width: 4 * scale),
+            CoinIcon(size: 22 * scale),
+            SizedBox(width: 5 * scale),
             Text('${widget.store.coins}',
                 style: TextStyle(
                     fontFamily: 'serif',
@@ -161,49 +193,168 @@ class _AchievementsScreenState extends State<AchievementsScreen> {
     );
   }
 
-  Widget _badges(double scale) {
-    final badges = <(String, String, bool)>[
-      ('🌟', 'Khách đầu tiên', widget.store.totalCorrect >= 1),
-      ('👥', 'Chục khách', widget.store.totalCorrect >= 10),
-      ('💯', 'Trăm khách', widget.store.totalCorrect >= 100),
-      ('🏪', 'Chủ tiệm giỏi', widget.store.unlockedItemCount >= 30),
-      ('🔥', 'Chuỗi 3 ngày', widget.store.streakDays >= 3),
-      ('🏆', 'Kỷ lục 500', widget.store.highScore >= 500),
+  Widget _statsGrid(double scale) {
+    final accPct = (widget.store.accuracy * 100).round();
+    final items = <(String, String)>[
+      (s.statAccuracy, '$accPct%'),
+      (s.statBestCombo, 'x${widget.store.bestStreakAllTime}'),
+      (s.statVip, '${widget.store.totalVipServed}'),
+      (s.statToReview, '${widget.store.wrongPuzzleCount}'),
     ];
     return Wrap(
-      spacing: 10 * scale,
-      runSpacing: 10 * scale,
+      spacing: 8 * scale,
+      runSpacing: 8 * scale,
       children: [
-        for (final b in badges) _badgeTile(b.$1, b.$2, b.$3, scale),
+        for (final it in items)
+          Container(
+            width: 158 * scale,
+            padding: EdgeInsets.symmetric(
+                horizontal: 10 * scale, vertical: 8 * scale),
+            decoration: BoxDecoration(
+              color: GameColors.paper,
+              borderRadius: BorderRadius.circular(8),
+              border: Border.all(color: GameColors.wood, width: 1.5),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  it.$1,
+                  style: TextStyle(
+                      fontSize: 12 * scale,
+                      color: GameColors.dim,
+                      fontWeight: FontWeight.w600),
+                ),
+                SizedBox(height: 2 * scale),
+                Text(
+                  it.$2,
+                  style: TextStyle(
+                    fontFamily: 'serif',
+                    fontSize: 18 * scale,
+                    fontWeight: FontWeight.w900,
+                    color: GameColors.primary,
+                  ),
+                ),
+              ],
+            ),
+          ),
       ],
     );
   }
 
-  Widget _badgeTile(String emoji, String label, bool unlocked, double scale) {
-    return Container(
-      width: 104 * scale,
-      padding: EdgeInsets.symmetric(vertical: 10 * scale, horizontal: 6 * scale),
-      decoration: BoxDecoration(
-        color: unlocked ? GameColors.paper : GameColors.cream,
-        borderRadius: BorderRadius.circular(8),
-        border: Border.all(
-            color: unlocked ? GameColors.brick : GameColors.dim, width: 2),
-      ),
-      child: Column(
-        children: [
-          Opacity(
-            opacity: unlocked ? 1 : 0.35,
-            child: Text(emoji, style: TextStyle(fontSize: 26 * scale)),
+  Widget _badges(double scale) {
+    final badges = widget.store.allBadges;
+    return Wrap(
+      spacing: 10 * scale,
+      runSpacing: 10 * scale,
+      children: [
+        for (final b in badges) _badgeTile(b, scale),
+      ],
+    );
+  }
+
+  Widget _badgeTile(BadgeInfo b, double scale) {
+    final claimable = b.unlocked && !b.claimed;
+    return GestureDetector(
+      onTap: () => claimable ? _claimOne(b) : _showBadgeInfo(b),
+      child: Container(
+        width: 106 * scale,
+        padding:
+            EdgeInsets.symmetric(vertical: 10 * scale, horizontal: 6 * scale),
+        decoration: BoxDecoration(
+          color: claimable
+              ? const Color(0xFFFFF6D6)
+              : (b.unlocked ? GameColors.paper : GameColors.cream),
+          borderRadius: BorderRadius.circular(8),
+          border: Border.all(
+            color: claimable
+                ? GameColors.yellow
+                : (b.unlocked ? GameColors.brick : GameColors.dim),
+            width: claimable ? 2.5 : 2,
           ),
-          SizedBox(height: 4 * scale),
-          Text(label,
+        ),
+        child: Column(
+          children: [
+            Opacity(
+              opacity: b.unlocked ? 1 : 0.35,
+              child: Text(b.emoji, style: TextStyle(fontSize: 26 * scale)),
+            ),
+            SizedBox(height: 4 * scale),
+            Text(
+              b.label,
               textAlign: TextAlign.center,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
               style: TextStyle(
-                  fontSize: 12 * scale,
-                  fontWeight: FontWeight.w700,
-                  color: unlocked ? GameColors.ink : GameColors.dim)),
-        ],
+                fontSize: 12 * scale,
+                fontWeight: FontWeight.w700,
+                color: b.unlocked ? GameColors.ink : GameColors.dim,
+              ),
+            ),
+            SizedBox(height: 4 * scale),
+            Container(
+              padding: EdgeInsets.symmetric(
+                  horizontal: 6 * scale, vertical: 2 * scale),
+              decoration: BoxDecoration(
+                color: claimable
+                    ? GameColors.yellow
+                    : (b.claimed
+                        ? GameColors.greenSoft
+                        : GameColors.paper.withValues(alpha: 0.7)),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    claimable
+                        ? s.claimPlus(b.rewardCoins)
+                        : (b.claimed ? s.claimedLabel : '+${b.rewardCoins}'),
+                    style: TextStyle(
+                      fontSize: 10 * scale,
+                      fontWeight: FontWeight.w800,
+                      color: claimable
+                          ? GameColors.ink
+                          : (b.claimed ? GameColors.green : GameColors.dim),
+                    ),
+                  ),
+                  if (!b.claimed) ...[
+                    SizedBox(width: 3 * scale),
+                    CoinIcon(size: 12 * scale),
+                  ],
+                ],
+              ),
+            ),
+          ],
+        ),
       ),
     );
+  }
+
+  Future<void> _claimOne(BadgeInfo b) async {
+    final earned = await widget.store.claimBadge(b.id);
+    if (!mounted || earned <= 0) return;
+    setState(() {});
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text(s.claimedBadge(earned, b.label)),
+      duration: const Duration(seconds: 2),
+    ));
+  }
+
+  Future<void> _claimAll() async {
+    final earned = await widget.store.claimAllBadges();
+    if (!mounted || earned <= 0) return;
+    setState(() {});
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text(s.claimedAllTotal(earned)),
+      duration: const Duration(seconds: 2),
+    ));
+  }
+
+  void _showBadgeInfo(BadgeInfo b) {
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text('${b.emoji} ${b.label}: ${b.requirement} (+${b.rewardCoins} xu)'),
+      duration: const Duration(seconds: 2),
+    ));
   }
 }

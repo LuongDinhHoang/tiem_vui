@@ -42,9 +42,9 @@ void main() {
   });
 
   group('items.json', () {
-    test('co dung 30 mon, id duy nhat, tier 12/6/6/6', () {
-      expect(items.length, 30);
-      expect(itemById.length, 30);
+    test('co dung 40 mon, id duy nhat, tier 12/6/6/6/10', () {
+      expect(items.length, 40);
+      expect(itemById.length, 40);
       final byTier = <int, int>{};
       for (final i in items) {
         byTier[i['tier'] as int] = (byTier[i['tier'] as int] ?? 0) + 1;
@@ -53,6 +53,7 @@ void main() {
       expect(byTier[1], 6);
       expect(byTier[2], 6);
       expect(byTier[3], 6);
+      expect(byTier[4], 10);
     });
 
     test('du truong: name, shortTrait, traits, icon', () {
@@ -68,11 +69,11 @@ void main() {
   });
 
   group('puzzles', () {
-    test('tong 300 cau', () {
-      expect(puzzles.length, 300);
+    test('tong 315 cau', () {
+      expect(puzzles.length, 315);
     });
 
-    test('phan bo theo tier 90/62/70/78', () {
+    test('phan bo theo tier 90/62/70/78/12', () {
       final byTier = <int, int>{};
       for (final p in puzzles) {
         byTier[p['tier'] as int] = (byTier[p['tier'] as int] ?? 0) + 1;
@@ -81,17 +82,18 @@ void main() {
       expect(byTier[1], 62);
       expect(byTier[2], 70);
       expect(byTier[3], 78);
+      expect(byTier[4], 15);
     });
 
-    test('phan bo do kho 95 easy / 137 medium / 68 hard', () {
+    test('phan bo do kho 100 easy / 142 medium / 73 hard', () {
       final byDiff = <String, int>{};
       for (final p in puzzles) {
         byDiff[p['difficulty'] as String] =
             (byDiff[p['difficulty'] as String] ?? 0) + 1;
       }
-      expect(byDiff['easy'], 95);
-      expect(byDiff['medium'], 137);
-      expect(byDiff['hard'], 68);
+      expect(byDiff['easy'], 100);
+      expect(byDiff['medium'], 142);
+      expect(byDiff['hard'], 73);
     });
 
     test('ma tran tier + difficulty', () {
@@ -113,12 +115,15 @@ void main() {
         't3_easy': 7,
         't3_medium': 43,
         't3_hard': 28,
+        't4_easy': 5,
+        't4_medium': 5,
+        't4_hard': 5,
       });
     });
 
     test('id duy nhat toan kho', () {
       final ids = puzzles.map((p) => p['id'] as String).toSet();
-      expect(ids.length, 300);
+      expect(ids.length, 315);
     });
 
     test('cau truc: 6 lua chon khac nhau, dap an trong lua chon, 5 giai thich', () {
@@ -176,7 +181,7 @@ void main() {
     });
 
     test('it nhat mot nua cau moi dot co dap an la mon moi cua dot', () {
-      for (final tier in [1, 2, 3]) {
+      for (final tier in [1, 2, 3, 4]) {
         final ofTier =
             puzzles.where((p) => p['tier'] as int == tier).toList();
         final newAnswers = ofTier.where((p) =>

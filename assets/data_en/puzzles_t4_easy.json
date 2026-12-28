@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4e001",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "t4_che_nang_mua",
+      "customer": {
+        "name": "Mrs. Sáu",
+        "emoji": "👵"
+      },
+      "dialogue": "The sun's blazing and I have to be out in the fields all day. What can I wear on my head that's light and keeps the sun off?",
+      "choices": [
+        "non_la",
+        "guoc_moc",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "quat_mo",
+        "gang_tay_cao_su"
+      ],
+      "correctItemId": "non_la",
+      "explanation": "A wide-brim conical hat keeps the sun off your head, and it's light and airy so you can wear it all day without it weighing you down.",
+      "wrongExplanations": {
+        "guoc_moc": "Wooden clogs go on your feet, they don't shade your head.",
+        "ao_mua_co_mu": "A raincoat keeps off rain; worn in the sun it just traps heat.",
+        "o_che_mua": "An umbrella shades you well but you'd hold it in one hand, clumsy out in the fields.",
+        "quat_mo": "A palm-leaf fan makes a breeze but doesn't shade you.",
+        "gang_tay_cao_su": "Gloves only cover your hands, not your head."
+      }
+    },
+    {
+      "id": "t4e002",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "t4_giu_chan_kho",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "👨"
+      },
+      "dialogue": "It rained this morning and the yard's all muddy, but I still have to head to the market. What keeps my feet from getting muddy?",
+      "choices": [
+        "guoc_moc",
+        "non_la",
+        "o_che_mua",
+        "khan_uot",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "guoc_moc",
+      "explanation": "Wooden clogs slip on your feet and their wooden soles lift you above the mud, so you stay clean.",
+      "wrongExplanations": {
+        "non_la": "A conical hat only shades your head, not your feet.",
+        "o_che_mua": "An umbrella covers you from above; the mud below still gets on your feet.",
+        "khan_uot": "A wet cloth is for wiping, you can't wear it on your feet.",
+        "tui_vai": "A cloth bag is for carrying things, it won't keep your feet clean.",
+        "day_thun": "A rubber band ties up bundles, you can't walk on it."
+      }
+    },
+    {
+      "id": "t4e003",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_quet_la",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "My yard's covered in fallen dry leaves and I can't seem to gather them all. What sweeps them up fast?",
+      "choices": [
+        "choi_dot",
+        "ro_tre",
+        "khan_microfiber",
+        "gao_dua",
+        "can_dia",
+        "quat_mo"
+      ],
+      "correctItemId": "choi_dot",
+      "explanation": "A long-handled broom sweeps up dry leaves and dirt from the yard in no time.",
+      "wrongExplanations": {
+        "ro_tre": "A basket is for holding things, it doesn't sweep.",
+        "khan_microfiber": "A cloth is for wiping, it doesn't gather fallen leaves.",
+        "gao_dua": "A coconut shell dipper is for scooping water.",
+        "can_dia": "A balance scale is for weighing goods.",
+        "quat_mo": "A palm-leaf fan makes a breeze, it doesn't sweep the yard."
+      }
+    },
+    {
+      "id": "t4e004",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_dai_gao",
+      "customer": {
+        "name": "Mrs. Bảy",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "I rinse the rice to cook but the water stays cloudy. What holds the rice while I rinse and drain it?",
+      "choices": [
+        "ro_tre",
+        "choi_dot",
+        "am_sanh",
+        "khan_uot",
+        "tui_zip",
+        "hop_kin"
+      ],
+      "correctItemId": "ro_tre",
+      "explanation": "A bamboo basket is loosely woven, so rinsing rice lets the bran wash away and drains quickly.",
+      "wrongExplanations": {
+        "choi_dot": "A broom is for sweeping the house, not rinsing rice.",
+        "am_sanh": "A clay teapot is for brewing tea, not rinsing rice.",
+        "khan_uot": "A wet cloth is for wiping, it can't rinse rice.",
+        "tui_zip": "A zip bag is sealed, the water can't drain out.",
+        "hop_kin": "A sealed box holds water in, it can't rinse rice."
+      }
+    },
+    {
+      "id": "t4x001",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4x_muc_nuoc",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩"
+      },
+      "dialogue": "I need to scoop water from the jar into a basin without getting my hands wet. What should I use?",
+      "choices": [
+        "gao_dua",
+        "ro_tre",
+        "am_sanh",
+        "choi_dot",
+        "binh_nuoc",
+        "khan_uot"
+      ],
+      "correctItemId": "gao_dua",
+      "explanation": "A coconut ladle has a handle, so you can scoop water from the jar neatly without wetting your hands.",
+      "wrongExplanations": {
+        "ro_tre": "A bamboo basket is loosely woven, so the water just drains out.",
+        "am_sanh": "A clay teapot is for brewing tea, not scooping water.",
+        "choi_dot": "A straw broom is for sweeping, not scooping water.",
+        "binh_nuoc": "A water bottle is for drinking water, not scooping from a jar.",
+        "khan_uot": "A wet wipe is for wiping, not scooping water."
+      }
+    }
+  ]
+}

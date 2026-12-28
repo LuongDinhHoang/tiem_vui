@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4h001",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_mat_khong_dien",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "It's sweltering and the power's out, so the electric fan won't run. What can cool one person down?",
+      "choices": [
+        "quat_mo",
+        "den_dau",
+        "binh_xit_da_nang",
+        "khan_uot",
+        "o_che_mua",
+        "gao_dua"
+      ],
+      "correctItemId": "quat_mo",
+      "explanation": "A palm-leaf fan waved by hand makes a cool breeze without any electricity.",
+      "wrongExplanations": {
+        "den_dau": "An oil lamp gives light and gives off extra heat too.",
+        "binh_xit_da_nang": "A spray bottle mists for cleaning, it doesn't fan you cool.",
+        "khan_uot": "A wet cloth wipes your skin, it doesn't make wind.",
+        "o_che_mua": "An umbrella shades the sun, it doesn't cool you.",
+        "gao_dua": "A coconut shell dipper is for scooping water."
+      }
+    },
+    {
+      "id": "t4h002",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "t4_che_nang_di_xa",
+      "customer": {
+        "name": "Mr. Bảy",
+        "emoji": "👨"
+      },
+      "dialogue": "I cycle for hours out in the sun and need something to wear on my head that's really light and airy.",
+      "choices": [
+        "non_la",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "tui_vai"
+      ],
+      "correctItemId": "non_la",
+      "explanation": "A conical hat is light and airy, shading you through hours of cycling without tiring your head.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "A hooded raincoat keeps off rain, but it's stifling in the sun.",
+        "o_che_mua": "An umbrella needs a hand, awkward while cycling.",
+        "khan_microfiber": "A cloth is for wiping, it doesn't shade you.",
+        "gang_tay_cao_su": "Gloves only cover your hands.",
+        "tui_vai": "A cloth bag is for carrying things."
+      }
+    },
+    {
+      "id": "t4h003",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "t4_chan_sach_bun",
+      "customer": {
+        "name": "Ms. Út",
+        "emoji": "👩"
+      },
+      "dialogue": "The road to work is muddy after the rain. What lets me walk through with clean feet?",
+      "choices": [
+        "guoc_moc",
+        "gang_tay_cao_su",
+        "non_la",
+        "khan_uot",
+        "ao_mua_co_mu",
+        "day_thun"
+      ],
+      "correctItemId": "guoc_moc",
+      "explanation": "Wooden clogs lift your feet above the mud, so you stay clean walking through.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Gloves only cover your hands.",
+        "non_la": "A conical hat only shades your head.",
+        "khan_uot": "A wet cloth is for wiping, you can't wear it on your feet.",
+        "ao_mua_co_mu": "A raincoat covers your body, not your feet.",
+        "day_thun": "A rubber band is for tying up bundles."
+      }
+    },
+    {
+      "id": "t4h004",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_den_doc_sach",
+      "customer": {
+        "name": "Grandpa",
+        "emoji": "👴"
+      },
+      "dialogue": "The power's out and it's pitch dark; I want to sit and read by a warm light. What's best for that?",
+      "choices": [
+        "den_dau",
+        "quat_mo",
+        "can_dia",
+        "binh_xit_da_nang",
+        "am_sanh",
+        "ban_ui_than"
+      ],
+      "correctItemId": "den_dau",
+      "explanation": "An oil lamp gives a warm glow you can set on the table to read by when the power's out.",
+      "wrongExplanations": {
+        "quat_mo": "A palm-leaf fan makes a breeze, it doesn't give light.",
+        "can_dia": "A balance scale is for weighing goods, it doesn't light up.",
+        "binh_xit_da_nang": "A spray bottle is for cleaning, it doesn't light up.",
+        "am_sanh": "A clay teapot is for making tea, it doesn't light up.",
+        "ban_ui_than": "A charcoal iron is for pressing clothes, it doesn't light up."
+      }
+    },
+    {
+      "id": "t4x003",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4x_can_kho",
+      "customer": {
+        "name": "Mr. Hai",
+        "emoji": "🧑"
+      },
+      "dialogue": "A customer buying dry goods wants exact weights by the ounce. What do I need to weigh precisely?",
+      "choices": [
+        "can_dia",
+        "thuong_day",
+        "ro_tre",
+        "tui_vai",
+        "keo_dan_giay",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "can_dia",
+      "explanation": "A balance scale compares goods against weights, so dry goods are weighed precisely.",
+      "wrongExplanations": {
+        "thuong_day": "A measuring tape measures length, not weight.",
+        "ro_tre": "A bamboo basket holds goods, it doesn't weigh.",
+        "tui_vai": "A cloth tote holds things, it doesn't weigh.",
+        "keo_dan_giay": "A glue stick is for gluing, not weighing.",
+        "binh_xit_da_nang": "A spray bottle is for cleaning, not weighing."
+      }
+    }
+  ]
+}

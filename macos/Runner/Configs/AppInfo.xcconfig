@@ -8,7 +8,7 @@
 PRODUCT_NAME = vui
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = vn.vui.vui
+PRODUCT_BUNDLE_IDENTIFIER = vn.tiembatu.app
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2026 vn.vui. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 vn.tiembatu. All rights reserved.

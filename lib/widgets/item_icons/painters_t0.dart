@@ -7,79 +7,101 @@ class AoMuaPainter extends ItemIconPainter {
   @override
   void draw(Canvas canvas) {
     const o = IconPalette.outline;
-    // Áo mưa cánh dơi/choàng vàng rộng, mũ liền trên cổ, dây rút và cúc trắng.
-    final cape = Path()
-      ..moveTo(16, 12)
-      ..quadraticBezierTo(11, 14, 9, 22)
-      ..lineTo(5, 39)
-      ..quadraticBezierTo(24, 45, 43, 39)
-      ..lineTo(39, 22)
-      ..quadraticBezierTo(37, 14, 32, 12)
+    // Áo mưa có mũ màu vàng: tay áo xuôi tự nhiên, mũ mở thấy lòng tối bên trong, nẹp cúc bấm.
+    final coat = Path()
+      ..moveTo(16.0, 14.2)
+      ..quadraticBezierTo(11.5, 15.2, 8.6, 20.4)
+      ..lineTo(4.8, 30.8)
+      ..quadraticBezierTo(7.4, 33.0, 10.6, 31.8)
+      ..lineTo(13.2, 26.2)
+      ..lineTo(11.4, 41.2)
+      ..quadraticBezierTo(24.0, 44.4, 36.6, 41.2)
+      ..lineTo(34.8, 26.2)
+      ..lineTo(37.4, 31.8)
+      ..quadraticBezierTo(40.6, 33.0, 43.2, 30.8)
+      ..lineTo(39.4, 20.4)
+      ..quadraticBezierTo(36.5, 15.2, 32.0, 14.2)
       ..close();
-    shape(canvas, cape, fill: IconPalette.rainYellow);
-    // Nếp vải đổ nhẹ tạo độ bồng cánh dơi.
+    shape(canvas, coat, fill: IconPalette.emerald);
+    // Tạo khối bóng nhẹ hai bên tay và sườn áo.
     shape(
       canvas,
       Path()
-        ..moveTo(17, 18)
-        ..quadraticBezierTo(15, 29, 13, 41)
-        ..lineTo(5, 39)
-        ..lineTo(9, 22)
-        ..quadraticBezierTo(11, 14, 16, 12)
+        ..moveTo(13.2, 26.2)
+        ..lineTo(11.4, 41.2)
+        ..lineTo(16.5, 42.4)
+        ..lineTo(16.5, 21.0)
         ..close(),
-      fill: IconPalette.rainYellowDark.withValues(alpha: 0.32),
+      fill: IconPalette.spongeGreenDark.withValues(alpha: 0.32),
     );
     shape(
       canvas,
       Path()
-        ..moveTo(31, 18)
-        ..quadraticBezierTo(33, 29, 35, 41)
-        ..lineTo(43, 39)
-        ..lineTo(39, 22)
-        ..quadraticBezierTo(37, 14, 32, 12)
+        ..moveTo(34.8, 26.2)
+        ..lineTo(36.6, 41.2)
+        ..lineTo(31.5, 42.4)
+        ..lineTo(31.5, 21.0)
         ..close(),
-      fill: IconPalette.rainYellowDark.withValues(alpha: 0.25),
+      fill: IconPalette.spongeGreenDark.withValues(alpha: 0.32),
     );
-    shape(canvas, cape, stroke: o, strokeWidth: 1.7);
-    // Mũ liền phía sau cổ.
+    // Đường may tách tay áo và viền ngoài sắc nét.
+    line(canvas, const Offset(15.2, 19.8), const Offset(13.2, 26.2), o,
+        width: 1.3);
+    line(canvas, const Offset(32.8, 19.8), const Offset(34.8, 26.2), o,
+        width: 1.3);
+    shape(canvas, coat, stroke: o, strokeWidth: 1.6);
+
+    // Nẹp khuy dọc giữa thân + 3 cúc bấm tròn trắng-viền nâu.
+    rr(canvas, const Rect.fromLTWH(22.2, 18.0, 3.6, 24.4), 0.6,
+        fill: IconPalette.spongeGreenDark.withValues(alpha: 0.25));
+    line(canvas, const Offset(24.0, 18.0), const Offset(24.0, 42.6), o,
+        width: 1.3);
+    for (final y in const [22.8, 29.0, 35.2]) {
+      circle(canvas, Offset(24.0, y), 1.35,
+          fill: IconPalette.pureWhite, stroke: o, strokeWidth: 0.9);
+    }
+
+    // Mũ liền phía trên: vành mũ xanh + khoang tối bên trong để nhìn rõ là mũ trùm đầu.
+    final hood = Path()
+      ..moveTo(15.2, 15.8)
+      ..quadraticBezierTo(15.4, 4.5, 24.0, 4.2)
+      ..quadraticBezierTo(32.6, 4.5, 32.8, 15.8)
+      ..quadraticBezierTo(28.5, 18.6, 24.0, 18.6)
+      ..quadraticBezierTo(19.5, 18.6, 15.2, 15.8)
+      ..close();
+    shape(canvas, hood,
+        fill: IconPalette.emerald, stroke: o, strokeWidth: 1.6);
+    // Lòng mũ tối bên trong tạo chiều sâu thực tế.
     shape(
       canvas,
       Path()
-        ..moveTo(16, 13)
-        ..quadraticBezierTo(16, 4.5, 24, 4.5)
-        ..quadraticBezierTo(32, 4.5, 32, 13)
-        ..quadraticBezierTo(28, 15.5, 24, 15.5)
-        ..quadraticBezierTo(20, 15.5, 16, 13)
+        ..moveTo(18.0, 15.2)
+        ..quadraticBezierTo(18.4, 7.2, 24.0, 7.0)
+        ..quadraticBezierTo(29.6, 7.2, 30.0, 15.2)
+        ..quadraticBezierTo(24.0, 18.2, 18.0, 15.2)
         ..close(),
-      fill: IconPalette.rainYellow,
+      fill: IconPalette.spongeGreenDark.withValues(alpha: 0.9),
       stroke: o,
-      strokeWidth: 1.6,
+      strokeWidth: 1.2,
     );
-    // Cổ áo chữ V gập nhẹ + cúc bấm trắng + 2 dây rút có nút tròn.
+    // Dây rút nhỏ ở hai bên cổ áo.
+    line(canvas, const Offset(19.2, 17.4), const Offset(18.5, 23.2), o,
+        width: 1.0);
+    line(canvas, const Offset(28.8, 17.4), const Offset(29.5, 23.2), o,
+        width: 1.0);
+    circle(canvas, const Offset(18.4, 23.8), 1.1,
+        fill: IconPalette.emerald, stroke: o, strokeWidth: 0.9);
+    circle(canvas, const Offset(29.6, 23.8), 1.1,
+        fill: IconPalette.emerald, stroke: o, strokeWidth: 0.9);
+    // Phản quang bóng trên vai áo mưa.
     shape(
       canvas,
       Path()
-        ..moveTo(18, 12.5)
-        ..lineTo(24, 20)
-        ..lineTo(30, 12.5),
-      fill: IconPalette.rainYellowDark.withValues(alpha: 0.45),
-      stroke: o,
-      strokeWidth: 1.3,
+        ..moveTo(14.5, 16.5)
+        ..quadraticBezierTo(10.8, 18.5, 8.6, 24.0),
+      stroke: IconPalette.pureWhite.withValues(alpha: 0.55),
+      strokeWidth: 1.5,
     );
-    circle(canvas, const Offset(27.5, 14.3), 1.3,
-        fill: IconPalette.pureWhite, stroke: o, strokeWidth: 0.8);
-    line(canvas, const Offset(15.5, 13), const Offset(15.5, 20), o,
-        width: 1.0);
-    line(canvas, const Offset(32.5, 13), const Offset(32.5, 20), o,
-        width: 1.0);
-    circle(canvas, const Offset(15.5, 20.6), 1.3,
-        fill: IconPalette.rainYellow, stroke: o, strokeWidth: 0.9);
-    circle(canvas, const Offset(32.5, 20.6), 1.3,
-        fill: IconPalette.rainYellow, stroke: o, strokeWidth: 0.9);
-    // Nếp gấp nhẹ ở thân trước.
-    line(canvas, const Offset(24, 20), const Offset(24.8, 39.5),
-        IconPalette.rainYellowDark,
-        width: 1.2);
   }
 }
 
@@ -88,88 +110,107 @@ class OCheMuaPainter extends ItemIconPainter {
   @override
   void draw(Canvas canvas) {
     const o = IconPalette.outline;
-    // Bao đựng ô họa tiết giọt mưa nằm bên trái (đúng bố cục ảnh thực tế).
+    // Ô che mưa mở cổ điển nhìn hơi nghiêng: tán vòm đỏ-kem chia múi rõ, cán cong gỗ.
     canvas.save();
-    canvas.translate(12, 24);
-    canvas.rotate(-0.18);
-    final pouch = Path()
-      ..moveTo(-5, -11)
-      ..quadraticBezierTo(0, -16, 5, -11)
-      ..lineTo(5.8, 14)
-      ..lineTo(-5.8, 14)
-      ..close();
-    shape(canvas, pouch, fill: IconPalette.pureWhite, stroke: o, strokeWidth: 1.6);
-    _rainDrop(canvas, const Offset(-2.2, -5.5), 1.9, IconPalette.royalBlue);
-    _rainDrop(canvas, const Offset(2.3, -2.5), 1.7, IconPalette.skyBlue);
-    _rainDrop(canvas, const Offset(-2.0, 2.5), 1.8, IconPalette.vividOrange);
-    _rainDrop(canvas, const Offset(2.2, 6.2), 1.9, IconPalette.royalBlue);
-    _rainDrop(canvas, const Offset(-2.0, 10.0), 1.6, IconPalette.brightRed);
-    canvas.restore();
+    canvas.translate(24, 25);
+    canvas.rotate(-0.12);
 
-    // Ô gấp gọn nằm nghiêng bên phải + tay cầm đen + dây đeo cổ tay.
-    canvas.save();
-    canvas.translate(29, 23);
-    canvas.rotate(-0.56);
-    // Dây đeo cổ tay vòng ra phía đáy tay cầm.
+    // Chóp kim loại nhỏ trên đỉnh tán ô.
+    rr(canvas, const Rect.fromLTWH(-1.2, -20.5, 2.4, 4.2), 1.0,
+        fill: IconPalette.steel, stroke: o, strokeWidth: 1.2);
+
+    // Thân trục ô chạy từ lòng tán xuống tay cầm móc gỗ.
+    line(canvas, const Offset(0, -1.5), const Offset(0, 13.5), o, width: 2.3);
+    // Tay cầm chữ J bằng gỗ nâu ấm.
     shape(
       canvas,
       Path()
-        ..moveTo(-1.2, 13)
-        ..quadraticBezierTo(-3.5, 22, 0.5, 23)
-        ..quadraticBezierTo(4.2, 22.5, 1.5, 13),
-      stroke: IconPalette.charcoal,
-      strokeWidth: 1.6,
+        ..moveTo(0, 12.2)
+        ..lineTo(0, 15.8)
+        ..arcToPoint(
+          const Offset(-7.2, 15.8),
+          radius: const Radius.circular(3.6),
+          clockwise: true,
+        ),
+      stroke: o,
+      strokeWidth: 4.4,
     );
-    // Tay cầm nhựa đen ngắn.
-    rr(canvas, const Rect.fromLTWH(-4.6, 8.5, 9.2, 5.2), 2.2,
-        fill: IconPalette.charcoal, stroke: o, strokeWidth: 1.4);
-    // Viền xanh dương đậm và dải cam-đỏ sát tay cầm.
-    rr(canvas, const Rect.fromLTWH(-6, 4.2, 12, 4.6), 1.2,
-        fill: IconPalette.navyBlue, stroke: o, strokeWidth: 1.2);
-    line(canvas, const Offset(-5.4, 3.0), const Offset(5.4, 3.0),
-        IconPalette.brightRed,
-        width: 1.5);
-    line(canvas, const Offset(-5.2, 1.4), const Offset(5.2, 1.4),
-        IconPalette.vividOrange,
-        width: 1.3);
-    // Thân vải ô gấp màu trắng họa tiết giọt nước.
-    final body = Path()
-      ..moveTo(-6.2, 0.8)
-      ..lineTo(-8.2, -10.5)
-      ..quadraticBezierTo(-5.5, -17, -1.5, -17.5)
-      ..lineTo(1.5, -17.5)
-      ..quadraticBezierTo(5.8, -17, 8.2, -10.5)
-      ..lineTo(6.2, 0.8)
-      ..close();
-    shape(canvas, body, fill: IconPalette.pureWhite, stroke: o, strokeWidth: 1.6);
-    // Nếp gấp vải ô.
-    line(canvas, const Offset(-2.4, 0.5), const Offset(-3.2, -16.2),
-        IconPalette.lightBlue,
-        width: 1.0);
-    line(canvas, const Offset(2.4, 0.5), const Offset(3.2, -16.2),
-        IconPalette.lightBlue,
-        width: 1.0);
-    _rainDrop(canvas, const Offset(-3.8, -6.5), 1.7, IconPalette.royalBlue);
-    _rainDrop(canvas, const Offset(0.2, -11.5), 1.6, IconPalette.skyBlue);
-    _rainDrop(canvas, const Offset(3.8, -5.5), 1.6, IconPalette.brightRed);
-    _rainDrop(canvas, const Offset(0.0, -3.5), 1.5, IconPalette.vividOrange);
-    _rainDrop(canvas, const Offset(-3.6, -12.5), 1.3, IconPalette.royalBlue);
-    // Dây cài giữa thân ô.
-    rr(canvas, const Rect.fromLTWH(-6.7, -3.0, 13.4, 2.3), 0.9,
-        fill: IconPalette.pureWhite, stroke: o, strokeWidth: 0.9);
-    canvas.restore();
-  }
-
-  void _rainDrop(Canvas canvas, Offset c, double r, Color color) {
     shape(
       canvas,
       Path()
-        ..moveTo(c.dx, c.dy - r)
-        ..quadraticBezierTo(c.dx + r * 0.9, c.dy + r * 0.2, c.dx, c.dy + r)
-        ..quadraticBezierTo(c.dx - r * 0.9, c.dy + r * 0.2, c.dx, c.dy - r)
-        ..close(),
-      fill: color,
+        ..moveTo(0, 12.2)
+        ..lineTo(0, 15.8)
+        ..arcToPoint(
+          const Offset(-7.2, 15.8),
+          radius: const Radius.circular(3.6),
+          clockwise: true,
+        ),
+      stroke: IconPalette.brown,
+      strokeWidth: 2.3,
     );
+
+    // Tán ô chính dạng vòm rộng có 4 múi vỏ sò.
+    final canopy = Path()
+      ..moveTo(-19.5, 1.5)
+      ..quadraticBezierTo(-17.5, -15.5, 0, -16.8)
+      ..quadraticBezierTo(17.5, -15.5, 19.5, 1.5)
+      ..quadraticBezierTo(14.5, -2.5, 9.8, 1.5)
+      ..quadraticBezierTo(4.9, -2.5, 0, 1.5)
+      ..quadraticBezierTo(-4.9, -2.5, -9.8, 1.5)
+      ..quadraticBezierTo(-14.5, -2.5, -19.5, 1.5)
+      ..close();
+    shape(canvas, canopy, fill: IconPalette.royalBlue);
+
+    // Hai múi xen kẽ màu trắng kem tạo độ tương phản rõ như ô thực tế.
+    final panelLeft = Path()
+      ..moveTo(-9.8, 1.5)
+      ..quadraticBezierTo(-10.2, -11.5, 0, -16.8)
+      ..quadraticBezierTo(-3.2, -10.5, 0, 1.5)
+      ..quadraticBezierTo(-4.9, -2.5, -9.8, 1.5)
+      ..close();
+    shape(canvas, panelLeft, fill: IconPalette.pureWhite);
+
+    final panelRight = Path()
+      ..moveTo(9.8, 1.5)
+      ..quadraticBezierTo(14.5, -2.5, 19.5, 1.5)
+      ..quadraticBezierTo(17.5, -15.5, 0, -16.8)
+      ..quadraticBezierTo(10.2, -11.5, 9.8, 1.5)
+      ..close();
+    shape(canvas, panelRight, fill: IconPalette.pureWhite);
+
+    // Đường nan ô + bóng nhẹ mặt trong tán.
+    shape(
+      canvas,
+      Path()
+        ..moveTo(0, -16.8)
+        ..quadraticBezierTo(-10.2, -11.5, -9.8, 1.5),
+      stroke: o,
+      strokeWidth: 1.2,
+    );
+    shape(
+      canvas,
+      Path()
+        ..moveTo(0, -16.8)
+        ..quadraticBezierTo(10.2, -11.5, 9.8, 1.5),
+      stroke: o,
+      strokeWidth: 1.2,
+    );
+    line(canvas, const Offset(0, -16.8), const Offset(0, 1.5), o, width: 1.2);
+    // Viền ngoài sắc nét.
+    shape(canvas, canopy, stroke: o, strokeWidth: 1.6);
+    // Ánh sáng cong nhỏ ở đỉnh trái.
+    shape(
+      canvas,
+      Path()
+        ..moveTo(-13.2, -8.5)
+        ..quadraticBezierTo(-9.5, -13.0, -4.8, -14.2),
+      stroke: IconPalette.pureWhite.withValues(alpha: 0.72),
+      strokeWidth: 1.5,
+    );
+    // Nút chốt đỉnh ô.
+    circle(canvas, const Offset(0, -16.8), 1.4,
+        fill: IconPalette.steel, stroke: o, strokeWidth: 1.0);
+    canvas.restore();
   }
 }
 
@@ -177,59 +218,96 @@ class UngCaoSuPainter extends ItemIconPainter {
   const UngCaoSuPainter();
   @override
   void draw(Canvas canvas) {
-    // Đôi ủng cao su hồng cánh sen chấm bi trắng, đế răng cưa.
-    _drawBoot(canvas, mirror: false, dx: 0);
-    _drawBoot(canvas, mirror: true, dx: 0);
+    // Đôi ủng cao su dáng thật nhìn nghiêng 3/4 so le nhau, cổ bo viền, gót và đế răng cưa dày.
+    // Chiếc sau hơi lùi lên-trái tạo chiều sâu.
+    _drawBoot(
+      canvas,
+      dx: -4.5,
+      dy: -2.0,
+      fill: IconPalette.spongeGreenDark,
+      trim: const Color(0xFF1E572E),
+      sole: IconPalette.charcoal,
+      shine: false,
+    );
+    // Chiếc trước nổi bật ở giữa-phải.
+    _drawBoot(
+      canvas,
+      dx: 3.5,
+      dy: 2.0,
+      fill: IconPalette.spongeGreen,
+      trim: IconPalette.spongeGreenDark,
+      sole: IconPalette.charcoal,
+      shine: true,
+    );
   }
 
-  void _drawBoot(Canvas canvas, {required bool mirror, required double dx}) {
+  void _drawBoot(
+    Canvas canvas, {
+    required double dx,
+    required double dy,
+    required Color fill,
+    required Color trim,
+    required Color sole,
+    required bool shine,
+  }) {
     const o = IconPalette.outline;
     canvas.save();
-    if (mirror) {
-      canvas.translate(48, 0);
-      canvas.scale(-1, 1);
-    }
-    canvas.translate(dx, 0);
-    final boot = Path()
-      ..moveTo(14.5, 9)
-      ..lineTo(23.5, 9)
-      ..lineTo(23.5, 29)
-      ..quadraticBezierTo(23.5, 33, 22, 36.5)
-      ..lineTo(8, 36.5)
-      ..quadraticBezierTo(5.5, 35.5, 6, 32.5)
-      ..quadraticBezierTo(7.5, 29.5, 13.2, 27.5)
-      ..lineTo(14.5, 24)
+    canvas.translate(dx, dy);
+
+    final body = Path()
+      ..moveTo(14.0, 9.5)
+      ..lineTo(25.8, 10.6)
+      ..lineTo(24.8, 25.0)
+      ..quadraticBezierTo(25.0, 27.8, 31.8, 29.2)
+      ..quadraticBezierTo(38.0, 30.8, 37.8, 34.4)
+      ..quadraticBezierTo(37.6, 36.2, 34.0, 36.4)
+      ..lineTo(13.0, 36.4)
+      ..quadraticBezierTo(11.6, 33.0, 13.0, 27.5)
       ..close();
-    shape(canvas, boot, fill: IconPalette.berryPink, stroke: o, strokeWidth: 1.6);
-    // Viền cổ ủng.
-    rr(canvas, const Rect.fromLTWH(13.8, 7.8, 10.4, 2.8), 1.2,
-        fill: IconPalette.berryPinkDark, stroke: o, strokeWidth: 1.2);
-    // Đế răng cưa dày màu hồng đậm.
-    final sole = Path()
-      ..moveTo(6.2, 36)
-      ..lineTo(22.6, 36)
-      ..lineTo(22.6, 39.2)
-      ..lineTo(18.0, 39.2)
-      ..lineTo(17.5, 37.9)
-      ..lineTo(13.5, 37.9)
-      ..lineTo(13.0, 39.2)
-      ..lineTo(6.8, 39.2)
+    shape(canvas, body, fill: fill, stroke: o, strokeWidth: 1.6);
+
+    // Mép cổ ủng bo tròn dày + miếng gia cường mũi/gót.
+    rr(canvas, const Rect.fromLTWH(13.0, 8.2, 13.6, 3.0), 1.4,
+        fill: trim, stroke: o, strokeWidth: 1.3);
+    // Đế cao su đen có gót và rãnh răng cưa chống trượt.
+    final solePath = Path()
+      ..moveTo(12.2, 35.8)
+      ..lineTo(37.4, 35.8)
+      ..lineTo(36.8, 38.8)
+      ..lineTo(33.5, 38.8)
+      ..lineTo(33.0, 37.6)
+      ..lineTo(29.8, 37.6)
+      ..lineTo(29.3, 38.8)
+      ..lineTo(25.5, 38.8)
+      ..lineTo(24.8, 37.4)
+      ..lineTo(21.2, 37.4)
+      ..lineTo(20.6, 39.2)
+      ..lineTo(12.4, 39.2)
       ..close();
-    shape(canvas, sole,
-        fill: IconPalette.berryPinkDark, stroke: o, strokeWidth: 1.3);
-    // Chấm bi trắng.
-    for (final dot in const [
-      Offset(17.2, 13.5),
-      Offset(21.2, 15.5),
-      Offset(16.2, 19.0),
-      Offset(20.6, 21.5),
-      Offset(16.8, 25.0),
-      Offset(20.8, 28.0),
-      Offset(14.5, 30.8),
-      Offset(9.8, 33.0),
-      Offset(18.5, 33.2),
-    ]) {
-      circle(canvas, dot, 1.15, fill: IconPalette.pureWhite);
+    shape(canvas, solePath, fill: sole, stroke: o, strokeWidth: 1.3);
+
+    if (shine) {
+      // Vệt bóng đặc trưng trên thân ủng cao su.
+      line(canvas, const Offset(16.8, 14.0), const Offset(16.2, 26.8),
+          IconPalette.pureWhite.withValues(alpha: 0.62),
+          width: 2.0);
+      shape(
+        canvas,
+        Path()
+          ..moveTo(27.8, 30.8)
+          ..quadraticBezierTo(32.5, 31.4, 35.2, 33.4),
+        stroke: IconPalette.pureWhite.withValues(alpha: 0.58),
+        strokeWidth: 1.6,
+      );
+      // Gân chữ V nhẹ ở cổ chân uốn cong.
+      shape(
+        canvas,
+        Path()
+          ..moveTo(21.8, 27.6)
+          ..quadraticBezierTo(24.5, 29.2, 27.2, 27.8),
+        stroke: trim.withValues(alpha: 0.6),
+        strokeWidth: 1.0,
+      );
     }
     canvas.restore();
   }
@@ -358,55 +436,30 @@ class PinTieuPainter extends ItemIconPainter {
   @override
   void draw(Canvas canvas) {
     const o = IconPalette.outline;
-    // Pin tiểu AA nằm ngang màu xanh dương đậm, cực (+) bạc ở bên trái, sọc trắng.
+    // Pin tiểu AAA nằm ngang màu tím, cực (+) bạc bên trái, dải nhãn trắng trơn (không in thương hiệu).
     // Nút cực dương bên trái.
     rr(canvas, const Rect.fromLTWH(3.0, 20.5, 3.8, 7.0), 1.4,
         fill: IconPalette.steel, stroke: o, strokeWidth: 1.4);
-    // Thân trụ pin màu xanh dương đậm.
+    // Thân trụ pin màu tím.
     rr(canvas, const Rect.fromLTWH(6.2, 14.5, 36.8, 19.0), 2.5,
-        fill: IconPalette.royalBlue, stroke: o, strokeWidth: 1.7);
+        fill: IconPalette.purple, stroke: o, strokeWidth: 1.7);
     // Đuôi cực âm bạc bên phải.
     rr(canvas, const Rect.fromLTWH(41.2, 15.2, 2.2, 17.6), 0.9,
         fill: IconPalette.steel, stroke: o, strokeWidth: 1.0);
     // Ánh sáng trụ ngang phía trên thân pin.
     rr(canvas, const Rect.fromLTWH(7.4, 16.0, 32.8, 4.0), 1.5,
-        fill: IconPalette.skyBlue.withValues(alpha: 0.55));
+        fill: IconPalette.deepPurple.withValues(alpha: 0.45));
     // Bóng tối phía dưới tạo độ tròn trụ.
     rr(canvas, const Rect.fromLTWH(7.4, 29.0, 32.8, 3.5), 1.5,
-        fill: IconPalette.navyBlue.withValues(alpha: 0.55));
-    // 2 tam giác trắng nhỏ bên trái (theo họa tiết bao bì Varta trong ảnh).
-    shape(
-      canvas,
-      Path()
-        ..moveTo(8.0, 16.8)
-        ..lineTo(13.8, 19.8)
-        ..lineTo(8.0, 22.8)
-        ..close(),
-      fill: IconPalette.pureWhite,
-    );
-    shape(
-      canvas,
-      Path()
-        ..moveTo(8.0, 25.0)
-        ..lineTo(13.8, 28.0)
-        ..lineTo(8.0, 31.0)
-        ..close(),
-      fill: IconPalette.pureWhite,
-    );
-    // Vạch trắng dọc ngăn cách.
-    line(canvas, const Offset(17.5, 15.5), const Offset(17.5, 32.5),
-        IconPalette.pureWhite,
-        width: 1.8);
-    // Chữ cách điệu đơn giản (dải trắng nghiêng) + dấu (+) nhỏ.
-    line(canvas, const Offset(20.5, 22.5), const Offset(36.0, 22.5),
-        IconPalette.pureWhite,
-        width: 2.3);
-    line(canvas, const Offset(20.5, 27.2), const Offset(34.5, 27.2),
-        IconPalette.pureWhite,
-        width: 1.8);
-    line(canvas, const Offset(38.0, 17.5), const Offset(38.0, 30.5),
-        IconPalette.pureWhite.withValues(alpha: 0.7),
-        width: 0.9);
+        fill: IconPalette.deepPurple.withValues(alpha: 0.6));
+    // Dải nhãn trắng trơn giữa thân.
+    rr(canvas, const Rect.fromLTWH(15.0, 16.6, 20.0, 14.8), 1.0,
+        fill: IconPalette.pureWhite.withValues(alpha: 0.92));
+    // Dấu (+) nhỏ in trên nhãn.
+    line(canvas, const Offset(20.5, 24.0), const Offset(29.5, 24.0),
+        IconPalette.purple, width: 2.2);
+    line(canvas, const Offset(25.0, 19.5), const Offset(25.0, 28.5),
+        IconPalette.purple, width: 2.2);
   }
 }
 
@@ -664,9 +717,9 @@ class HopKinhPainter extends ItemIconPainter {
       ..quadraticBezierTo(24, 24.8, 20.4, 23.8)
       ..close();
     shape(canvas, lidRim,
-        fill: IconPalette.vividOrangeDark, stroke: o, strokeWidth: 1.4);
+        fill: IconPalette.brightRed, stroke: o, strokeWidth: 1.4);
     shape(canvas, lid,
-        fill: IconPalette.vividOrange, stroke: o, strokeWidth: 1.6);
+        fill: IconPalette.charcoal, stroke: o, strokeWidth: 1.6);
     // Tai kéo nắp trước hơi cụp xuống giống ảnh thực tế.
     shape(
       canvas,
@@ -674,15 +727,15 @@ class HopKinhPainter extends ItemIconPainter {
         ..moveTo(19.0, 22.8)
         ..quadraticBezierTo(24, 29.0, 29.0, 22.8)
         ..close(),
-      fill: IconPalette.vividOrange,
+      fill: IconPalette.brightRed,
       stroke: o,
       strokeWidth: 1.4,
     );
     // Tai nhỏ hai bên nắp.
     circle(canvas, const Offset(5.6, 18.6), 1.5,
-        fill: IconPalette.vividOrange, stroke: o, strokeWidth: 1.2);
+        fill: IconPalette.brightRed, stroke: o, strokeWidth: 1.2);
     circle(canvas, const Offset(42.4, 18.6), 1.5,
-        fill: IconPalette.vividOrange, stroke: o, strokeWidth: 1.2);
+        fill: IconPalette.brightRed, stroke: o, strokeWidth: 1.2);
     // Rãnh lõm phía trên nắp.
     shape(
       canvas,
@@ -692,7 +745,7 @@ class HopKinhPainter extends ItemIconPainter {
         ..lineTo(35.0, 19.0)
         ..quadraticBezierTo(24, 22.2, 13.0, 19.0)
         ..close(),
-      stroke: IconPalette.vividOrangeDark,
+      stroke: IconPalette.slate,
       strokeWidth: 1.1,
     );
   }
@@ -783,56 +836,48 @@ class KepTuiPainter extends ItemIconPainter {
   @override
   void draw(Canvas canvas) {
     const o = IconPalette.outline;
-    // Kẹp nhựa cài miệng túi bánh mì màu kem vàng nhạt, cạnh khía và khe lỗ khóa.
-    final clip = Path()
-      // Cạnh trên + góc phải vát nhẹ + tai trên-phải.
-      ..moveTo(12.2, 8.5)
-      ..lineTo(34.2, 8.5)
-      ..lineTo(37.2, 11.2)
-      ..quadraticBezierTo(37.0, 13.4, 39.8, 14.2)
-      ..quadraticBezierTo(41.5, 15.8, 39.4, 17.6)
-      ..lineTo(38.0, 18.2)
-      ..lineTo(38.0, 29.2)
-      // Khía hõm và tai dưới-phải.
-      ..quadraticBezierTo(35.6, 31.4, 38.2, 33.6)
-      ..lineTo(40.0, 34.5)
-      ..quadraticBezierTo(41.2, 37.8, 37.6, 39.5)
-      ..lineTo(26.6, 39.5)
-      // Khe mở chữ V hẹp ở đáy + hai ngàm kẹp cong + vòm tròn đặc trưng của kẹp bánh mì.
-      ..lineTo(24.5, 34.2)
-      ..quadraticBezierTo(27.8, 34.6, 29.2, 32.8)
-      ..quadraticBezierTo(30.4, 31.0, 28.4, 29.0)
-      ..quadraticBezierTo(27.6, 28.2, 29.2, 27.2)
-      ..arcToPoint(
-        const Offset(18.8, 27.2),
-        radius: const Radius.circular(5.5),
-        clockwise: false,
-      )
-      ..quadraticBezierTo(20.4, 28.2, 19.6, 29.0)
-      ..quadraticBezierTo(17.6, 31.0, 18.8, 32.8)
-      ..quadraticBezierTo(20.2, 34.6, 23.5, 34.2)
-      ..lineTo(21.4, 39.5)
-      // Góc dưới-trái, tai dưới-trái, cạnh trái, khía và tai trên-trái.
-      ..lineTo(11.2, 39.5)
-      ..quadraticBezierTo(8.5, 36.2, 7.6, 34.0)
-      ..quadraticBezierTo(6.2, 31.5, 8.6, 29.8)
-      ..lineTo(10.0, 29.0)
-      ..lineTo(10.0, 17.5)
-      ..quadraticBezierTo(12.2, 15.2, 9.8, 13.8)
-      ..quadraticBezierTo(6.8, 12.6, 8.6, 10.2)
-      ..quadraticBezierTo(10.0, 8.6, 12.2, 8.5)
-      ..close();
-
-    // Bóng đổ cạnh dày bên phải & đáy tạo cảm giác miếng nhựa nổi.
+    // Kẹp nhựa cài miệng túi: thanh ngang dài màu trắng-xanh nhạt, hàm răng cưa
+    // phía dưới để kẹp chặt miệng túi, gân dọc thân, lỗ móc treo bên trái, chốt bản lề phải.
+    // Bóng đổ tạo cảm giác miếng nhựa nổi.
     canvas.save();
-    canvas.translate(1.2, 1.5);
-    shape(canvas, clip, fill: IconPalette.clipCreamDark);
+    canvas.translate(1.0, 1.6);
+    rr(canvas, const Rect.fromLTWH(6, 16.5, 36, 15), 3.5,
+        fill: IconPalette.steelDark.withValues(alpha: 0.32));
     canvas.restore();
-    shape(canvas, clip,
-        fill: IconPalette.clipCream, stroke: o, strokeWidth: 1.7);
-    // Phản quang nhẹ sát mép trên miếng nhựa.
-    line(canvas, const Offset(13.5, 11.2), const Offset(33.5, 11.2),
-        IconPalette.pureWhite.withValues(alpha: 0.65),
-        width: 1.4);
+
+    // Hàm răng cưa phía dưới thân kẹp (vẽ trước để thân đè lên phần trên).
+    final jaw = Path()
+      ..moveTo(7.8, 26.5)
+      ..lineTo(40.2, 26.5)
+      ..lineTo(40.2, 29.8);
+    for (var x = 40.2; x > 7.8; x -= 3.0) {
+      jaw
+        ..lineTo(x - 1.5, 32.6)
+        ..lineTo(x - 3.0, 29.8);
+    }
+    jaw
+      ..lineTo(7.8, 32.6)
+      ..close();
+    shape(canvas, jaw, fill: const Color(0xFFE2E6EA), stroke: o, strokeWidth: 1.3);
+
+    // Thân kẹp chính dạng thanh ngang bo tròn màu trắng xanh nhạt.
+    rr(canvas, const Rect.fromLTWH(6, 16.0, 36, 11.5), 3.2,
+        fill: const Color(0xFFF1F3F5), stroke: o, strokeWidth: 1.6);
+    // Phản quang sáng trên đỉnh thân.
+    rr(canvas, const Rect.fromLTWH(8, 17.4, 32, 3.2), 1.8,
+        fill: IconPalette.pureWhite.withValues(alpha: 0.9));
+    // Gân dọc chạy suốt thân kẹp.
+    line(canvas, const Offset(9.5, 22.6), const Offset(38.5, 22.6),
+        IconPalette.steelDark.withValues(alpha: 0.45), width: 1.0);
+    line(canvas, const Offset(9.5, 24.8), const Offset(38.5, 24.8),
+        IconPalette.steelDark.withValues(alpha: 0.3), width: 0.9);
+    // Lỗ móc treo nhỏ ở đầu trái.
+    oval(canvas, const Rect.fromLTWH(8.6, 19.9, 2.6, 5.0),
+        fill: const Color(0xFFC9CFD4), stroke: o);
+    oval(canvas, const Rect.fromLTWH(9.5, 21.2, 0.9, 2.4), fill: o);
+    // Chốt bản lề tròn ở đầu phải.
+    circle(canvas, const Offset(36.6, 21.8), 1.7,
+        fill: IconPalette.steel, stroke: o, strokeWidth: 1.0);
+    circle(canvas, const Offset(36.6, 21.8), 0.7, fill: o);
   }
 }

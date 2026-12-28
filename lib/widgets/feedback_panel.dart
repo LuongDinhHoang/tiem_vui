@@ -1,7 +1,10 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../game_theme.dart';
 import 'banners/scene_banner.dart';
+import 'retro/old_lady_painter.dart';
 
 class FeedbackPanel extends StatelessWidget {
   final String title;
@@ -12,6 +15,7 @@ class FeedbackPanel extends StatelessWidget {
   final VoidCallback onNext;
   final double scale;
   final SceneKind? bannerKind;
+  final bool? reactionCorrect;
 
   const FeedbackPanel({
     super.key,
@@ -23,11 +27,13 @@ class FeedbackPanel extends StatelessWidget {
     required this.onNext,
     this.scale = 1,
     this.bannerKind,
+    this.reactionCorrect,
   });
 
   @override
   Widget build(BuildContext context) {
     final scale = this.scale;
+    final avatarSize = 58 * scale;
     return Dialog(
       backgroundColor: GameColors.paper,
       shape: RoundedRectangleBorder(
@@ -44,6 +50,14 @@ class FeedbackPanel extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
+                if (reactionCorrect != null)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: _BatauReaction(
+                      correct: reactionCorrect!,
+                      size: avatarSize,
+                    ),
+                  ),
                 if (bannerKind != null)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 10),
@@ -120,6 +134,50 @@ class FeedbackPanel extends StatelessWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Avatar Bà Tư gật đầu (đúng) / lắc đầu nhẹ (sai) khi có kết quả.
+class _BatauReaction extends StatelessWidget {
+  final bool correct;
+  final double size;
+
+  const _BatauReaction({required this.correct, required this.size});
+
+  @override
+  Widget build(BuildContext context) {
+    final reduceMotion = MediaQuery.of(context).disableAnimations;
+    Widget avatar = Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: GameColors.cream,
+        border: Border.all(color: GameColors.woodDark, width: 2),
+      ),
+      child: ClipOval(
+        child: CustomPaint(
+          painter: const OldLadyPainter(),
+          size: Size(size, size),
+        ),
+      ),
+    );
+    if (reduceMotion) return avatar;
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 620),
+      builder: (context, t, child) {
+        final angle = correct
+            ? -0.14 * math.sin(t * math.pi * 2)
+            : 0.12 * math.sin(t * math.pi * 5) * (1 - t);
+        return Transform.rotate(
+          angle: angle,
+          alignment: Alignment.bottomCenter,
+          child: child,
+        );
+      },
+      child: avatar,
     );
   }
 }

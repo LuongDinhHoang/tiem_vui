@@ -1,0 +1,729 @@
+{
+  "puzzles": [
+    {
+      "id": "t1m001",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "keep_feet_dry_flooded_yard",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "My yard flooded after the heavy rain, and I need to go out to the gate to pick up my kid while I'm already wearing a raincoat. Give me something to keep my feet dry, that won't slip when I walk through the muddy puddles.",
+      "choices": [
+        "ung_cao_su",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet",
+        "den_pin",
+        "gang_tay_cao_su"
+      ],
+      "correctItemId": "ung_cao_su",
+      "explanation": "Rubber boots keep your feet completely dry on flooded roads, with good grip so you won't slip through the muddy puddles.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "The customer is already wearing a raincoat, and it covers the body and head but won't keep feet dry when walking through floodwater.",
+        "o_che_mua": "An umbrella only shields from above, but puddle water below still seeps into your shoes, so your feet won't stay dry.",
+        "tui_giu_nhiet": "A thermal bag keeps food hot or cold, it doesn't help with walking through floods.",
+        "den_pin": "A flashlight lights the way in the dark, but won't keep your feet dry in puddles.",
+        "gang_tay_cao_su": "Rubber gloves keep your hands dry, but don't protect your feet."
+      }
+    },
+    {
+      "id": "t1m002",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_mua",
+      "intentKey": "aim_light_independent_of_gaze",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "It's raining tonight. I'm carrying a bag with one hand and holding a light with the other. I need to keep looking straight ahead to watch the road while also shining light into the wall alcove beside me to find the house number.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A handheld flashlight lets you point the beam wherever you want: your eyes stay on the road ahead while your hand aims the light into the wall alcove to find the house number.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp shines wherever your face points, so if you're looking straight ahead to watch the road you can't also light up the side alcove.",
+        "pin_tieu": "A small battery powers a light but doesn't glow on its own, so it can't light anything.",
+        "ao_mua_co_mu": "A hooded raincoat covers your head and body, but doesn't shine to find house numbers.",
+        "o_che_mua": "An umbrella shelters a person, it doesn't light up a wall alcove.",
+        "tui_giu_nhiet": "A thermal bag keeps food at temperature, nothing to do with shining light."
+      }
+    },
+    {
+      "id": "t1m003",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "keep_lunch_warm_soft_packable",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "I bring home-cooked rice to work and want it still hot and tasty by lunchtime. My backpack is cramped and can't fit big rigid things, so give me something soft that packs down.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "A thermal bag keeps food hot for hours; its thick but soft walls let it pack down small to fit a cramped backpack.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box is rigid and holds its shape, but it won't stay hot for hours and its stiff bulk is hard to squeeze into a cramped backpack.",
+        "tui_zip": "A zip bag seals and keeps small things dry, but it won't keep rice warm until lunch.",
+        "kep_tui": "A bag clip keeps things from spilling out, but doesn't keep anything warm.",
+        "tui_vai": "A cloth bag holds a lot, but isn't airtight, so rice cools very fast.",
+        "day_thun": "A rubber band ties the rice bag shut neatly, but doesn't insulate, so the rice still goes cold."
+      }
+    },
+    {
+      "id": "t1m004",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "block_noise_tiny_pocket_size",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "My office is right by the road, cars and motorbikes rumble all day and I can't concentrate. Give me something to block out the noise, and my desk drawer is tiny.",
+      "choices": [
+        "nut_tai_chong_on",
+        "gang_tay_cao_su",
+        "den_doi_dau",
+        "tui_zip",
+        "khan_microfiber",
+        "day_thun"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Earplugs plug into your ears to cut surrounding noise and help you focus, and they're tiny enough to fit a cramped desk drawer.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Rubber gloves keep hands dry when washing, but don't cover your ears so they can't reduce noise.",
+        "den_doi_dau": "A headlamp lights your work in the dark, nothing to do with reducing noise.",
+        "tui_zip": "A zip bag holds small things and keeps water out, but doesn't reduce outside noise.",
+        "khan_microfiber": "A microfiber cloth wipes dust and water marks, it can't plug your ears.",
+        "day_thun": "A rubber band ties things together, doesn't help plug your ears."
+      }
+    },
+    {
+      "id": "t1m005",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "wipe_screen_reusable_no_streak",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "My monitor at the office is covered in fingerprints. I need to wipe it clean without leaving streaks, and I want to reuse it instead of throwing trash away each time.",
+      "choices": [
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "den_doi_dau",
+        "tui_zip",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "khan_microfiber",
+      "explanation": "A microfiber cloth wipes dust and fingerprints without leaving streaks, and it's washable and reusable so it doesn't create trash.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Gloves keep your hands dry when washing, they can't wipe dirt off a screen.",
+        "den_doi_dau": "A headlamp shines light, it can't wipe a screen clean.",
+        "tui_zip": "A zip bag holds small items, it's not for wiping.",
+        "kep_tui": "A bag clip clips bag openings, it can't wipe fingerprints off a screen.",
+        "day_thun": "A rubber band ties things, nothing to do with wiping a screen."
+      }
+    },
+    {
+      "id": "t1m006",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "light_hands_free_carrying_pot",
+      "customer": {
+        "name": "Mrs. Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Tonight our group is heading back to camp along a forest trail and it's getting dark. I've been put in charge of the light, but both my hands have to carry a heavy hotpot.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp straps to your forehead, leaving both hands completely free to carry the pot while the light shines wherever you go.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight has to be held in your hand, but both hands are carrying the pot so you have none free to hold a light.",
+        "pin_tieu": "A small battery powers a light but doesn't glow itself, so it can't light the trail.",
+        "ao_mua_co_mu": "A raincoat shelters you from rain, it doesn't shine to light the forest trail.",
+        "o_che_mua": "An umbrella needs a hand to hold, it doesn't light the way and it takes up a hand.",
+        "tui_giu_nhiet": "A thermal bag keeps food hot or cold, nothing to do with shining light."
+      }
+    },
+    {
+      "id": "t1m007",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "keep_ice_cold_soft_packable",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "Our group bought ice to bring along on a two-day camping trip, and we need something to keep it from melting too fast. But it has to fit in the backpack, so it must be soft and flexible — rigid things just won't squeeze in.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "tui_vai",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "A thermal bag keeps ice cold for hours thanks to its insulated walls, and the soft walls pack down small to fit the backpack.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box has a tight lid but isn't insulated, so it won't keep ice cold long, and its rigid walls are hard to squeeze into a cramped backpack.",
+        "tui_zip": "A zip bag is watertight but its thin walls don't insulate, so ice melts fast.",
+        "tui_vai": "A cloth bag carries things but doesn't keep cold, so the ice melts away on the way.",
+        "kep_tui": "A bag clip clips an open bag shut, it can't hold cold temperatures.",
+        "day_thun": "A rubber band ties the ice bag shut tight, but doesn't insulate, so the ice still melts."
+      }
+    },
+    {
+      "id": "t1m008",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "waterproof_see_through_small_items",
+      "customer": {
+        "name": "Little Thảo",
+        "emoji": "👧"
+      },
+      "dialogue": "On the camping trip we have to wade across a stream, and I'm scared my papers and phone will get wet. I want something watertight that I can see through, so I can grab things quickly without opening it to search.",
+      "choices": [
+        "tui_zip",
+        "hop_kin",
+        "tui_vai",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "ao_mua_co_mu"
+      ],
+      "correctItemId": "tui_zip",
+      "explanation": "A zip bag seals watertight and protects small items well, and the clear bag lets you see what's inside so you can grab it fast without opening to search.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box has a watertight lid, but its opaque walls can't be seen through to grab things quickly.",
+        "tui_vai": "A cloth bag isn't watertight, so papers and phone still get soaked wading the stream.",
+        "tui_giu_nhiet": "A thermal bag insulates food but isn't watertight, and it isn't clear either.",
+        "kep_tui": "A bag clip clips an open soft bag, it isn't fully watertight for wading a stream.",
+        "ao_mua_co_mu": "A raincoat is worn on your body to shelter from rain, it's not a container for papers and a phone."
+      }
+    },
+    {
+      "id": "t1m009",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rigid_container_protect_delicate_food",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "I'm packing some fragile cream puffs to bring to my coworker, but the handbag will definitely get squeezed by someone. Give me a sealed container so the pastries don't get crushed.",
+      "choices": [
+        "hop_kin",
+        "tui_zip",
+        "tui_giu_nhiet",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "hop_kin",
+      "explanation": "A sealed box has rigid walls that hold their shape, so no matter how much the bag gets squeezed the pastries inside won't get crushed, and the tight lid keeps them fresh.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag seals shut but its walls are soft, so once the bag is squeezed the cream puffs inside get squashed.",
+        "tui_giu_nhiet": "A thermal bag has soft walls, it can't protect fragile pastries when squeezed.",
+        "kep_tui": "A bag clip keeps things from spilling but has no rigid walls, so the pastries still get squashed.",
+        "tui_vai": "A cloth bag has no rigid walls, it can't protect fragile pastries when the handbag is squeezed.",
+        "day_thun": "A rubber band ties the pastry bag up neatly, but can't resist pressure from outside."
+      }
+    },
+    {
+      "id": "t1m010",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "reseal_open_snack_bag_quickly",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "My sponge cake bag is already open and I snack on it all afternoon. I need something to keep the bag mouth sealed so the cake doesn't spill out, and opening and closing it again has to be quick — one motion and done.",
+      "choices": [
+        "kep_tui",
+        "tui_zip",
+        "hop_kin",
+        "tui_giu_nhiet",
+        "day_thun",
+        "tui_vai"
+      ],
+      "correctItemId": "kep_tui",
+      "explanation": "A bag clip clamps the open bag mouth shut, keeping the cake from spilling, and to eat you just unclip it and clip it back in one quick motion.",
+      "wrongExplanations": {
+        "tui_zip": "A zip bag is truly sealed, but you'd have to move the cake into a different zip bag, the big cake bag won't fit, and each time you'd have to zip it.",
+        "hop_kin": "A sealed box can hold the cake, but you'd have to pour the cake out of the bag into the box, it doesn't seal the bag mouth directly.",
+        "tui_giu_nhiet": "A thermal bag keeps food at temperature, it can't clip a cake bag mouth shut.",
+        "day_thun": "A rubber band can tie the bag mouth, but each time you eat you'd have to untie and retie the knot, not quick and neat.",
+        "tui_vai": "A cloth bag can hold extra things, but doesn't seal the open cake bag mouth."
+      }
+    },
+    {
+      "id": "t1m011",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "keep_food_warm_long_delivery",
+      "customer": {
+        "name": "Mr. Tùng",
+        "emoji": "🧑"
+      },
+      "dialogue": "I bought two boxes of hot rice to send to my grandma about four kilometers away, and the bus ride takes ages. I need something to keep the rice warm till it arrives, and just something soft and easy to wrap — no need for anything rigid.",
+      "choices": [
+        "tui_giu_nhiet",
+        "hop_kin",
+        "tui_zip",
+        "kep_tui",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "tui_giu_nhiet",
+      "explanation": "A thermal bag keeps food hot through the long ride, and its soft walls wrap comfortably around the two rice boxes.",
+      "wrongExplanations": {
+        "hop_kin": "A sealed box can hold the rice, but won't keep it hot through the long bus ride.",
+        "tui_zip": "A zip bag is watertight but doesn't insulate, so the rice goes cold on the way.",
+        "kep_tui": "A bag clip keeps things from spilling, but doesn't keep rice warm.",
+        "tui_vai": "A cloth bag carries things but doesn't keep heat, so the rice is cold on arrival.",
+        "day_thun": "A rubber band ties the rice bag shut tight, but doesn't insulate, so the rice slowly cools on the way."
+      }
+    },
+    {
+      "id": "t1m012",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "mount_hook_no_hole_no_visible_adhesive",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "I want to attach a small plastic hook to the inside of the cabinet door to hang my keys. It's a new wooden cabinet and I can't bear to drill holes, and from the outside it has to look clean with no visible glue.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "den_doi_dau"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape sticks the hook firmly to the cabinet, with the adhesive hidden between the two surfaces so there's no drilling and no visible glue from outside.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape sticks on one side, so wrapping it around the hook leaves the glue showing on the outside — ugly.",
+        "day_thun": "A rubber band can tie the hook to the handle, but it can't stick the hook flat onto the cabinet surface.",
+        "dao_roc_giay": "A box cutter cuts and slices materials, it can't stick a hook to a cabinet.",
+        "gang_tay_cao_su": "Gloves protect your hands while working, they don't help attach a hook to a cabinet.",
+        "den_doi_dau": "A headlamp lights your work, nothing to do with attaching a hook."
+      }
+    },
+    {
+      "id": "t1m013",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "bundle_boxes_no_adhesive_residue",
+      "customer": {
+        "name": "Mr. Phúc",
+        "emoji": "👨‍🦲"
+      },
+      "dialogue": "There's a pile of empty cardboard boxes in the corner of my house and I want to bundle them into neat stacks to shove onto the shelf. But I can't stick any glue on the boxes, because I'm giving them away.",
+      "choices": [
+        "day_thun",
+        "bang_keo_trong",
+        "bang_keo_hai_mat",
+        "tui_vai",
+        "kep_tui",
+        "dao_roc_giay"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A stretchy rubber band bundles several boxes into a neat stack without sticking to the surface, so the cardboard stays clean enough to give away.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape sticks onto the cardboard and leaves glue marks when peeled off, breaking the no-glue rule.",
+        "bang_keo_hai_mat": "Double-sided tape sticks firmly to the boxes, it's hard to remove and peels off the cardboard surface too.",
+        "tui_vai": "A cloth bag holds small things, it can't bundle a big pile of cardboard boxes tight.",
+        "kep_tui": "A bag clip clips soft bag mouths, it can't bundle stiff cardboard boxes.",
+        "dao_roc_giay": "A box cutter can cut cardboard boxes, but can't bundle them together."
+      }
+    },
+    {
+      "id": "t1m014",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "light_hands_free_dark_corner",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "The space under my toilet is pitch black, and today I have to scrub and check the pipe joints down there. Both hands need to keep working, none free to hold anything.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "gang_tay_cao_su",
+        "tui_zip",
+        "kep_tui"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp on your forehead shines wherever you look, leaving both hands completely free to scrub and check the joints under there.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight has to be held in your hand, but both hands are busy working so none is free to hold a light.",
+        "pin_tieu": "A small battery powers a light but doesn't glow itself, it can't light the space under the toilet.",
+        "gang_tay_cao_su": "Gloves protect your hands when washing, they don't shine to light a dark corner.",
+        "tui_zip": "A zip bag holds small items, nothing to do with lighting.",
+        "kep_tui": "A bag clip clips bag mouths, it doesn't help with the dark corner under the toilet."
+      }
+    },
+    {
+      "id": "t1m015",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "bond_flat_surfaces_hidden_glue",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The small mirror at my place slipped out of its wooden frame. I need to stick the back of the mirror flat onto the frame, with the glue hidden between the two surfaces, so no ugly glue edge shows from outside.",
+      "choices": [
+        "bang_keo_hai_mat",
+        "bang_keo_trong",
+        "day_thun",
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "den_doi_dau"
+      ],
+      "correctItemId": "bang_keo_hai_mat",
+      "explanation": "Double-sided tape bonds the two surfaces flat together, with the glue hidden between the mirror and the frame so no glue edge shows from outside.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape sticks on one side, so you'd have to wrap it around the mirror edge and the glue would clearly show on the outside.",
+        "day_thun": "A rubber band wrapped around the mirror would show on the outside, it can't stick the back of the mirror flat onto the frame.",
+        "dao_roc_giay": "A box cutter cuts thin materials, it doesn't stick a mirror to a frame.",
+        "gang_tay_cao_su": "Gloves protect your hands while working, they're not an adhesive.",
+        "den_doi_dau": "A headlamp lights your work, it doesn't help stick a mirror."
+      }
+    },
+    {
+      "id": "t1m016",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "keep_hands_dry_wet_repair",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "The nut under my sink is leaking water and I have to take it off and replace it, with my hands soaking in dirty water the whole time. The skin on my hands has a fungal infection, so I absolutely must not soak them in water.",
+      "choices": [
+        "gang_tay_cao_su",
+        "khan_microfiber",
+        "tui_zip",
+        "den_doi_dau",
+        "day_thun",
+        "bang_keo_trong"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Rubber gloves are waterproof and keep your hands dry while you unscrew the nut in the dirty water, and they fit snugly so you can still grip things.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth dries your hands afterward, but while unscrewing the nut your hands still soak in water, so it doesn't protect them.",
+        "tui_zip": "A zip bag holds small items, it doesn't protect hands from water.",
+        "den_doi_dau": "A headlamp shines light, it doesn't keep hands dry when working underwater.",
+        "day_thun": "A rubber band ties things, it doesn't waterproof your hands.",
+        "bang_keo_trong": "Clear tape can patch a small tear, but the main task is unscrewing a nut with hands in water, and tape won't protect your skin."
+      }
+    },
+    {
+      "id": "t1m017",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_zero_hands_free_blackout",
+      "customer": {
+        "name": "Ms. Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "The power's out tonight and I have to lead two little ones down to the storeroom to find the backup oil lamp. One hand holding a child, the other on the stair rail — not a single hand free.",
+      "choices": [
+        "den_doi_dau",
+        "den_pin",
+        "pin_tieu",
+        "tui_giu_nhiet",
+        "ao_mua_co_mu",
+        "o_che_mua"
+      ],
+      "correctItemId": "den_doi_dau",
+      "explanation": "A headlamp on your forehead needs no hands, leaving both free to lead the kids and hold the rail while the light lights the way down to the storeroom.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight has to be held in your hand, but with one hand leading a child and the other on the rail, no hand is free.",
+        "pin_tieu": "A small battery powers a light but doesn't glow itself, it can't light the stairs.",
+        "tui_giu_nhiet": "A thermal bag keeps food hot or cold, nothing to do with a blackout.",
+        "ao_mua_co_mu": "A raincoat shelters from rain, it doesn't shine to walk dark stairs.",
+        "o_che_mua": "An umbrella needs a hand to hold, it doesn't help in a blackout."
+      }
+    },
+    {
+      "id": "t1m018",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "reach_light_into_tight_space",
+      "customer": {
+        "name": "Mr. Ba",
+        "emoji": "👨"
+      },
+      "dialogue": "The power's out and I have to find a small black notebook in a wardrobe stacked with many compartments. I need something that can push light deep into each narrow slot, where a person's face can't fit.",
+      "choices": [
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "tui_zip",
+        "kep_tui",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "den_pin",
+      "explanation": "A handheld flashlight can reach deep into each narrow slot and aim the light anywhere without needing to stick your face in the wardrobe.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp shines wherever your face points, and since your face can't fit into the narrow compartments, it can't light what's inside.",
+        "pin_tieu": "A small battery powers a light but doesn't glow itself, it can't light a wardrobe compartment.",
+        "tui_zip": "A zip bag holds small items, it doesn't shine to find a notebook.",
+        "kep_tui": "A bag clip clips bag mouths, it doesn't help find things in the dark.",
+        "tui_giu_nhiet": "A thermal bag keeps food at temperature, nothing to do with a blackout."
+      }
+    },
+    {
+      "id": "t1m019",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "block_snoring_sleep_tiny",
+      "customer": {
+        "name": "Mr. Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "I live in a shared boarding house and my roommate snores like a sledgehammer all night, so I wake up groggy every morning from lack of sleep. Give me something tiny to put by my pillow to block out the snoring.",
+      "choices": [
+        "nut_tai_chong_on",
+        "gang_tay_cao_su",
+        "tui_zip",
+        "den_doi_dau",
+        "day_thun",
+        "kep_tui"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Earplugs plug into your ears to cut surrounding noise so you sleep well, and they're tiny — easy to keep by the pillow or carry around.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Gloves are worn on hands when washing, they don't cover your ears so the snoring stays loud.",
+        "tui_zip": "A zip bag holds small items, it doesn't reduce snoring.",
+        "den_doi_dau": "A headlamp shines light, it doesn't help you sleep in a noisy room.",
+        "day_thun": "A rubber band ties things, it can't plug your ears.",
+        "kep_tui": "A bag clip clips bag mouths, nothing to do with sleeping."
+      }
+    },
+    {
+      "id": "t1m020",
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "protect_hands_shared_sink",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "My boarding room only has one shared sink, and the person before left it filthy, drowning in water. I hate dipping my hands in that dirty water, but I still have to grab the dishes and wash them clean.",
+      "choices": [
+        "gang_tay_cao_su",
+        "khan_microfiber",
+        "tui_zip",
+        "day_thun",
+        "kep_tui",
+        "den_doi_dau"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Rubber gloves are waterproof and keep your hands dry while washing in dirty water, and they fit snugly so you can still grip the dishes and wash them clean.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth dries your hands after washing, but during the wash your hands still soak in the dirty water.",
+        "tui_zip": "A zip bag holds small items, it doesn't protect hands when washing dishes.",
+        "day_thun": "A rubber band ties things, it doesn't waterproof your hands.",
+        "kep_tui": "A bag clip clips bag mouths, it doesn't help when washing dishes.",
+        "den_doi_dau": "A headlamp shines light, nothing to do with washing."
+      }
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "gloves_unclog_sink_hair",
+      "customer": {
+        "name": "Ms. Dung",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "My kitchen sink drains slowly and I have to reach in and pull out the clump of hair in the pipe. Just thinking about it gives me goosebumps. Give me something so my hands don't touch that stuff.",
+      "choices": [
+        "khan_microfiber",
+        "tui_zip",
+        "day_thun",
+        "den_doi_dau",
+        "gang_tay_cao_su",
+        "kep_tui"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Rubber gloves let you reach in and pull it out without worry; they get dirty, you just take them off and wash, and your hands touch nothing.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth can wipe the sink, but you wouldn't dare reach into the drainpipe with it.",
+        "day_thun": "A rubber band can't pull hair out of the pipe.",
+        "tui_zip": "A zip bag doesn't help with the drainpipe.",
+        "den_doi_dau": "A headlamp can light up the pipe, but your hands still have to touch.",
+        "kep_tui": "A bag clip can't pull out the clump of hair."
+      },
+      "id": "t1m021"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "bao_quan_do",
+      "intentKey": "gloves_sort_fresh_chili",
+      "customer": {
+        "name": "Ms. Thắm",
+        "emoji": "👩‍🌾"
+      },
+      "dialogue": "This morning I got a batch of fresh chilies to sort and pack into baskets. Handling fresh chilies a lot leaves my hands burning all afternoon. Give me something to ease the sting on my hands.",
+      "choices": [
+        "bang_keo_trong",
+        "day_thun",
+        "tui_giu_nhiet",
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "tui_zip"
+      ],
+      "correctItemId": "gang_tay_cao_su",
+      "explanation": "Rubber gloves block the chili's burning oil, so you can sort a whole basket and your hands stay fine.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth can wipe sweat, it doesn't block chili burn.",
+        "tui_zip": "A zip bag can hold chilies, it doesn't protect hands when handling them.",
+        "day_thun": "A rubber band can tie the chili basket, it doesn't cover your hands.",
+        "tui_giu_nhiet": "A thermal bag holds hot or cold items, it can't be worn on your hands.",
+        "bang_keo_trong": "Clear tape doesn't cover your hands when handling chilies."
+      },
+      "id": "t1m022"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "di_lam",
+      "intentKey": "earplugs_day_sleep_night_shift",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "I work the night shift at the factory and sleep during the day, but the street traffic and market noise are so loud. I need something to sleep soundly during the day.",
+      "choices": [
+        "pin_tieu",
+        "nut_tai_chong_on",
+        "bang_keo_hai_mat",
+        "o_che_mua",
+        "den_doi_dau",
+        "tui_giu_nhiet"
+      ],
+      "correctItemId": "nut_tai_chong_on",
+      "explanation": "Earplugs block the traffic and market noise, so you still sleep soundly during the day.",
+      "wrongExplanations": {
+        "den_doi_dau": "A headlamp doesn't help you sleep during the day.",
+        "tui_giu_nhiet": "A thermal bag doesn't plug your ears.",
+        "bang_keo_hai_mat": "Double-sided tape sticks things, it doesn't plug your ears.",
+        "pin_tieu": "A small battery doesn't reduce noise.",
+        "o_che_mua": "An umbrella doesn't help you sleep."
+      },
+      "id": "t1m023"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "rubber_band_bundle_spring_rolls",
+      "customer": {
+        "name": "Ms. Hằng",
+        "emoji": "👩‍🍳"
+      },
+      "dialogue": "I fried spring rolls for the family feast and want to bundle them into small bunches so they hold together when packed into baskets to bring along. Which item can bundle that still-warm food?",
+      "choices": [
+        "tui_vai",
+        "bang_keo_trong",
+        "tui_zip",
+        "dao_roc_giay",
+        "kep_tui",
+        "day_thun"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A rubber band holds up against hot food, bundles each bunch of spring rolls neatly, and comes off clean with nothing stuck to it.",
+      "wrongExplanations": {
+        "kep_tui": "A bag clip clips bag mouths, it can't bundle spring rolls.",
+        "bang_keo_trong": "Clear tape isn't for use on food.",
+        "tui_vai": "A cloth bag can hold the whole basket, it can't divide into small bunches.",
+        "tui_zip": "A zip bag can hold them but can't bundle each bunch.",
+        "dao_roc_giay": "A box cutter can't bundle spring rolls."
+      },
+      "id": "t1m024"
+    },
+    {
+      "tier": 1,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "rubber_band_improve_tool_grip",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "The handle of my screwdriver is worn and slick, so with sweaty hands it slips. I don't want to buy a new one — I just need to wrap something around the handle for a firm grip. Do you have anything?",
+      "choices": [
+        "dao_roc_giay",
+        "gang_tay_cao_su",
+        "kep_tui",
+        "bang_keo_trong",
+        "day_thun",
+        "bang_keo_hai_mat"
+      ],
+      "correctItemId": "day_thun",
+      "explanation": "A rubber band wrapped many times around the handle adds friction, so you get a firm grip that won't slip.",
+      "wrongExplanations": {
+        "bang_keo_trong": "Clear tape can wrap around it but stays slick, it doesn't add grip.",
+        "bang_keo_hai_mat": "Double-sided tape sticks to your hand too, so you can't even turn the screwdriver.",
+        "gang_tay_cao_su": "Gloves can be worn but the screwdriver handle stays slick.",
+        "dao_roc_giay": "A box cutter doesn't help the screwdriver handle.",
+        "kep_tui": "A bag clip can't wrap around the handle."
+      },
+      "id": "t1m025"
+    }
+  ]
+}

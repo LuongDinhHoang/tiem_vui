@@ -9,6 +9,7 @@ class SpeechBubble extends StatelessWidget {
   final String dialogue;
   final String note;
   final double scale;
+  final bool isVip;
 
   const SpeechBubble({
     super.key,
@@ -17,6 +18,7 @@ class SpeechBubble extends StatelessWidget {
     required this.dialogue,
     this.note = '',
     this.scale = 1,
+    this.isVip = false,
   });
 
   @override
@@ -26,13 +28,17 @@ class SpeechBubble extends StatelessWidget {
       margin: const EdgeInsets.fromLTRB(16, 4, 16, 4),
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: GameColors.paper,
+        color: isVip ? const Color(0xFFFFF6D6) : GameColors.paper,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: GameColors.woodDark, width: 2.5),
+        border: Border.all(
+          color: isVip ? GameColors.yellow : GameColors.woodDark,
+          width: isVip ? 3 : 2.5,
+        ),
         boxShadow: [
           BoxShadow(
-            color: GameColors.ink.withValues(alpha: 0.2),
-            blurRadius: 0,
+            color: (isVip ? GameColors.yellow : GameColors.ink)
+                .withValues(alpha: isVip ? 0.35 : 0.2),
+            blurRadius: isVip ? 6 : 0,
             offset: const Offset(2, 3),
           ),
         ],
@@ -57,6 +63,25 @@ class SpeechBubble extends StatelessWidget {
                       fontWeight: FontWeight.w800),
                 ),
               ),
+              if (isVip)
+                Container(
+                  padding: EdgeInsets.symmetric(
+                      horizontal: 8 * scale, vertical: 3 * scale),
+                  decoration: BoxDecoration(
+                    color: GameColors.yellow,
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(color: GameColors.woodDark, width: 1.5),
+                  ),
+                  child: Text(
+                    '👑 VIP · x2',
+                    style: TextStyle(
+                      fontFamily: 'serif',
+                      fontSize: 12 * scale,
+                      fontWeight: FontWeight.w900,
+                      color: GameColors.ink,
+                    ),
+                  ),
+                ),
             ],
           ),
           const SizedBox(height: 8),

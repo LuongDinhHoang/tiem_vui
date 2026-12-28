@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../game_theme.dart';
 import '../models/item.dart';
 import 'item_icon.dart';
+import '../l10n/strings.dart';
 
 enum CardMark { none, correct, chosenWrong, dimmed }
 
@@ -106,7 +107,7 @@ class _ItemCardState extends State<ItemCard> {
                 right: 4,
                 child: Semantics(
                   button: true,
-                  label: 'Xem ảnh ${widget.item.name}',
+                  label: s.viewPhoto(widget.item.name),
                   child: Material(
                     color: GameColors.paper.withValues(alpha: 0.88),
                     shape: const CircleBorder(
@@ -192,7 +193,7 @@ class _ItemCardState extends State<ItemCard> {
     switch (widget.mark) {
       case CardMark.correct:
         return Text(
-          'Món phù hợp',
+          s.bestMatch,
           style: TextStyle(
               fontSize: badgeFont.clamp(10.0, 15.0),
               fontWeight: FontWeight.w700,
@@ -200,7 +201,7 @@ class _ItemCardState extends State<ItemCard> {
         );
       case CardMark.chosenWrong:
         return Text(
-          'Món bạn chọn',
+          s.yourPick,
           style: TextStyle(
               fontSize: badgeFont.clamp(10.0, 15.0),
               fontWeight: FontWeight.w700,
@@ -208,7 +209,7 @@ class _ItemCardState extends State<ItemCard> {
         );
       default:
         if (widget.hinted) {
-          return Text('💡 Gợi ý',
+          return Text(s.hintLabel,
               style: TextStyle(
                   fontSize: badgeFont.clamp(10.0, 15.0),
                   fontWeight: FontWeight.w700,

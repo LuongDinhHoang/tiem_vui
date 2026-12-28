@@ -220,7 +220,7 @@
       "id": "den_doi_dau",
       "name": "Đèn đội đầu",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "den_doi_dau"
@@ -238,7 +238,7 @@
       "id": "tui_giu_nhiet",
       "name": "Túi giữ nhiệt",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "tui_giu_nhiet"
@@ -256,7 +256,7 @@
       "id": "nut_tai_chong_on",
       "name": "Nút tai chống ồn",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "nut_tai_chong_on"
@@ -274,7 +274,7 @@
       "id": "bang_keo_hai_mat",
       "name": "Băng keo hai mặt",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "bang_keo_hai_mat"
@@ -292,7 +292,7 @@
       "id": "gang_tay_cao_su",
       "name": "Găng tay cao su",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "gang_tay_cao_su"
@@ -310,7 +310,7 @@
       "id": "day_thun",
       "name": "Dây thun",
       "tier": 1,
-      "unlockAt": 5,
+      "unlockAt": 10,
       "icon": {
         "kind": "custom",
         "value": "day_thun"
@@ -328,7 +328,7 @@
       "id": "keo_dan_giay",
       "name": "Keo dán giấy",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "keo_dan_giay"
@@ -346,7 +346,7 @@
       "id": "keo_nho",
       "name": "Kéo nhỏ",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "keo_nho"
@@ -364,7 +364,7 @@
       "id": "mu_rong_vanh",
       "name": "Mũ rộng vành",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "mu_rong_vanh"
@@ -382,7 +382,7 @@
       "id": "binh_nuoc",
       "name": "Bình nước",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "binh_nuoc"
@@ -400,7 +400,7 @@
       "id": "khan_uot",
       "name": "Khăn ướt",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "khan_uot"
@@ -418,7 +418,7 @@
       "id": "tam_bong_hai",
       "name": "Tấm bọt biển",
       "tier": 2,
-      "unlockAt": 15,
+      "unlockAt": 25,
       "icon": {
         "kind": "custom",
         "value": "tam_bong_hai"
@@ -436,7 +436,7 @@
       "id": "bua_nho",
       "name": "Búa nhỏ",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "bua_nho"
@@ -454,7 +454,7 @@
       "id": "tua_vit",
       "name": "Tua vít",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "tua_vit"
@@ -472,7 +472,7 @@
       "id": "nen",
       "name": "Nến",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "nen"
@@ -490,7 +490,7 @@
       "id": "hop_quet",
       "name": "Hộp quẹt",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "hop_quet"
@@ -508,7 +508,7 @@
       "id": "thuong_day",
       "name": "Thước dây",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "thuong_day"
@@ -526,7 +526,7 @@
       "id": "binh_xit_da_nang",
       "name": "Bình xịt đa năng",
       "tier": 3,
-      "unlockAt": 30,
+      "unlockAt": 45,
       "icon": {
         "kind": "custom",
         "value": "binh_xit_da_nang"
@@ -539,6 +539,186 @@
         "Không dùng để đựng nước uống"
       ],
       "image": "assets/images/binh_xit_da_nang.jpg"
+    },
+    {
+      "id": "non_la",
+      "name": "Nón lá",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "non_la"
+      },
+      "shortTrait": "Che nắng che mưa, đội nhẹ tênh",
+      "traits": [
+        "Đội lên đầu che được cả nắng lẫn mưa nhẹ",
+        "Vành rộng nên che được cả vai và mặt",
+        "Không giữ ấm được khi trời trở lạnh buốt",
+        "Nhẹ và thoáng, đi xa mang theo rất dễ"
+      ],
+      "image": "assets/images/non_la.jpg"
+    },
+    {
+      "id": "guoc_moc",
+      "name": "Guốc mộc",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "guoc_moc"
+      },
+      "shortTrait": "Đi chợ ngày mưa, chân không lấm bùn",
+      "traits": [
+        "Xỏ chân vào, gót gỗ nâng bàn chân khỏi lấm bùn",
+        "Gõ lạch cạch trên sân, ai cũng nghe thấy",
+        "Không giúp che mưa cho đầu và thân người",
+        "Đế gỗ cứng nên đi đường trơn dễ trượt"
+      ],
+      "image": "assets/images/guoc_moc.jpg"
+    },
+    {
+      "id": "choi_dot",
+      "name": "Chổi đót",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "choi_dot"
+      },
+      "shortTrait": "Quét sân quét nhà, gom sạch lá khô",
+      "traits": [
+        "Quét gom được lá khô và bụi bẩn trên sàn",
+        "Cán dài với tới, quét sân rộng rất khỏe",
+        "Không thấm hút được vũng nước tràn",
+        "Phải dùng sức tay, không tự động được"
+      ],
+      "image": "assets/images/choi_dot.jpg"
+    },
+    {
+      "id": "ro_tre",
+      "name": "Rổ tre",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "ro_tre"
+      },
+      "shortTrait": "Đựng và đãi gạo, thoát nước nhanh",
+      "traits": [
+        "Đan thưa nên đãi gạo trôi cám và ráo nước",
+        "Đựng được rau củ, đồ chợ mang về",
+        "Không giữ nước vì đáy thoát ra hết",
+        "Nặng hơn rổ nhựa, dễ mốc nếu ngâm ướt lâu"
+      ],
+      "image": "assets/images/ro_tre.jpg"
+    },
+    {
+      "id": "gao_dua",
+      "name": "Gáo dừa",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "gao_dua"
+      },
+      "shortTrait": "Múc nước từ lu, chịu ướt rất tốt",
+      "traits": [
+        "Múc nước từ lu, chậu đổ ra ngoài dễ dàng",
+        "Chịu nước tốt, ngâm lâu cũng không hỏng",
+        "Không đun nấu trên bếp lửa được",
+        "Múc được ít mỗi lần, không thay được vòi nước"
+      ],
+      "image": "assets/images/gao_dua.jpg"
+    },
+    {
+      "id": "quat_mo",
+      "name": "Quạt mo",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "quat_mo"
+      },
+      "shortTrait": "Quạt tay mát, không cần điện",
+      "traits": [
+        "Phe phẩy bằng tay tạo ra gió mát",
+        "Không cần điện, dùng được lúc mất điện",
+        "Phải tự quạt nên lâu sẽ mỏi tay",
+        "Chỉ làm mát một người, không mát cả phòng"
+      ],
+      "image": "assets/images/quat_mo.jpg"
+    },
+    {
+      "id": "den_dau",
+      "name": "Đèn dầu",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "den_dau"
+      },
+      "shortTrait": "Thắp sáng khi mất điện, cần dầu",
+      "traits": [
+        "Cháy bằng dầu nên thắp sáng được khi mất điện",
+        "Ánh sáng ấm, đặt trên bàn đọc sách được",
+        "Cần dầu và bấc, hết dầu là tắt",
+        "Có khói và mùi dầu, không sáng bằng bóng điện"
+      ],
+      "image": "assets/images/den_dau.jpg"
+    },
+    {
+      "id": "ban_ui_than",
+      "name": "Bàn ủi than",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "ban_ui_than"
+      },
+      "shortTrait": "Là phẳng áo quần bằng than hồng",
+      "traits": [
+        "Than hồng bên trong làm nóng, là phẳng quần áo",
+        "Không cần điện, dùng được cả khi mất điện",
+        "Nặng tay, phải châm than liên tục",
+        "Dễ lem tro bẩn lên áo quần nếu sơ ý"
+      ],
+      "image": "assets/images/ban_ui_than.jpg"
+    },
+    {
+      "id": "am_sanh",
+      "name": "Ấm sành",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "am_sanh"
+      },
+      "shortTrait": "Hãm trà nóng, giữ nhiệt lâu",
+      "traits": [
+        "Chất sành giữ nhiệt nên trà nóng được lâu",
+        "Hãm trà thơm, rót ra chén nhỏ từ tốn",
+        "Giòn nên dễ vỡ nếu va mạnh",
+        "Nặng và không giữ lạnh được đồ uống"
+      ],
+      "image": "assets/images/am_sanh.jpg"
+    },
+    {
+      "id": "can_dia",
+      "name": "Cân đĩa",
+      "tier": 4,
+      "unlockAt": 70,
+      "icon": {
+        "kind": "custom",
+        "value": "can_dia"
+      },
+      "shortTrait": "Cân hàng chuẩn nhờ bộ quả cân",
+      "traits": [
+        "Đặt hàng một đĩa, quả cân một đĩa, cân rất chuẩn",
+        "Cân được nhiều loại hàng khô ở chợ",
+        "Phải có bộ quả cân đi kèm mới cân được",
+        "Cồng kềnh, khó cân món hàng quá to"
+      ],
+      "image": "assets/images/can_dia.jpg"
     }
   ]
 }

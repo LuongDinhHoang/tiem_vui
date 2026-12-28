@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4h001",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_mat_khong_dien",
+      "customer": {
+        "name": "Bà Năm",
+        "emoji": "👵"
+      },
+      "dialogue": "Trời oi bức mà cúp điện, quạt máy không chạy. Món gì làm mát được một người?",
+      "choices": [
+        "quat_mo",
+        "den_dau",
+        "binh_xit_da_nang",
+        "khan_uot",
+        "o_che_mua",
+        "gao_dua"
+      ],
+      "correctItemId": "quat_mo",
+      "explanation": "Quạt mo phe phẩy bằng tay tạo gió mát, không cần đến điện.",
+      "wrongExplanations": {
+        "den_dau": "Đèn dầu thắp sáng và còn tỏa thêm nóng.",
+        "binh_xit_da_nang": "Bình xịt phun sương làm sạch, không quạt mát.",
+        "khan_uot": "Khăn ướt lau người, không tạo ra gió.",
+        "o_che_mua": "Ô che nắng, không làm mát.",
+        "gao_dua": "Gáo dừa để múc nước."
+      }
+    },
+    {
+      "id": "t4h002",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "t4_che_nang_di_xa",
+      "customer": {
+        "name": "Chú Bảy",
+        "emoji": "👨"
+      },
+      "dialogue": "Tôi đạp xe cả buổi ngoài nắng, cần món đội đầu che nắng thật nhẹ và thoáng.",
+      "choices": [
+        "non_la",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "khan_microfiber",
+        "gang_tay_cao_su",
+        "tui_vai"
+      ],
+      "correctItemId": "non_la",
+      "explanation": "Nón lá nhẹ và thoáng, đội cả buổi đạp xe che nắng mà không mỏi đầu.",
+      "wrongExplanations": {
+        "ao_mua_co_mu": "Áo mưa đội che mưa, bí nóng khi trời nắng.",
+        "o_che_mua": "Ô phải cầm tay, vướng khi đạp xe.",
+        "khan_microfiber": "Khăn lau chùi, không che nắng.",
+        "gang_tay_cao_su": "Găng tay chỉ che tay.",
+        "tui_vai": "Túi vải để đựng đồ."
+      }
+    },
+    {
+      "id": "t4h003",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "di_lam",
+      "intentKey": "t4_chan_sach_bun",
+      "customer": {
+        "name": "Cô Út",
+        "emoji": "👩"
+      },
+      "dialogue": "Đường tới chỗ làm lầy lội sau mưa. Món gì đi qua mà chân vẫn sạch bùn?",
+      "choices": [
+        "guoc_moc",
+        "gang_tay_cao_su",
+        "non_la",
+        "khan_uot",
+        "ao_mua_co_mu",
+        "day_thun"
+      ],
+      "correctItemId": "guoc_moc",
+      "explanation": "Guốc mộc nâng bàn chân lên khỏi mặt bùn nên đi qua vẫn sạch.",
+      "wrongExplanations": {
+        "gang_tay_cao_su": "Găng tay chỉ che tay.",
+        "non_la": "Nón lá chỉ che đầu.",
+        "khan_uot": "Khăn ướt để lau, không mang vào chân.",
+        "ao_mua_co_mu": "Áo mưa che thân, không che bàn chân.",
+        "day_thun": "Dây thun để buộc đồ."
+      }
+    },
+    {
+      "id": "t4h004",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_den_doc_sach",
+      "customer": {
+        "name": "Cụ Ông",
+        "emoji": "👴"
+      },
+      "dialogue": "Mất điện tối thui, tôi muốn ngồi đọc sách bên ánh sáng ấm. Món gì hợp nhất?",
+      "choices": [
+        "den_dau",
+        "quat_mo",
+        "can_dia",
+        "binh_xit_da_nang",
+        "am_sanh",
+        "ban_ui_than"
+      ],
+      "correctItemId": "den_dau",
+      "explanation": "Đèn dầu cho ánh sáng ấm, đặt bàn đọc sách được khi mất điện.",
+      "wrongExplanations": {
+        "quat_mo": "Quạt mo tạo gió, không phát sáng.",
+        "can_dia": "Cân đĩa để cân hàng, không sáng.",
+        "binh_xit_da_nang": "Bình xịt để làm sạch, không sáng.",
+        "am_sanh": "Ấm sành để pha trà, không sáng.",
+        "ban_ui_than": "Bàn ủi than để là đồ, không thắp sáng."
+      }
+    },
+    {
+      "id": "t4x003",
+      "tier": 4,
+      "difficulty": "hard",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4x_can_kho",
+      "customer": {
+        "name": "Anh Hai",
+        "emoji": "🧑"
+      },
+      "dialogue": "Khách mua hàng khô đòi cân đúng từng lạng, gian hàng tôi cần món cân chính xác. Món gì?",
+      "choices": [
+        "can_dia",
+        "thuong_day",
+        "ro_tre",
+        "tui_vai",
+        "keo_dan_giay",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "can_dia",
+      "explanation": "Cân đĩa so hàng với quả cân nên cân hàng khô chính xác từng lạng.",
+      "wrongExplanations": {
+        "thuong_day": "Thước dây đo chiều dài, không cân được nặng nhẹ.",
+        "ro_tre": "Rổ tre đựng hàng, không cân.",
+        "tui_vai": "Túi vải đựng đồ, không cân.",
+        "keo_dan_giay": "Keo dán giấy để dán, không cân.",
+        "binh_xit_da_nang": "Bình xịt để làm sạch, không cân."
+      }
+    }
+  ]
+}

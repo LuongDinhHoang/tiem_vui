@@ -1,0 +1,43 @@
+{
+  "intro": [
+    "Hurry up, I'm waiting!",
+    "This one's easy, give it a shot!",
+    "Guess what I need!",
+    "Whoever's quick gets a compliment!",
+    "What I need is right there on the shelf!",
+    "Please hurry, I've got things to do!",
+    "You got this, I believe you'll find it!",
+    "That shelf there, take a good look!"
+  ],
+  "hurry": [
+    "Uh oh, time's almost up!",
+    "Quick quick, only a few seconds left!",
+    "Time's up and I'm outta here!",
+    "Why are you staring so long?",
+    "Tick tock tick tock...",
+    "Blink and time's up!"
+  ],
+  "correct": [
+    "Nice one, so good!",
+    "Spot on, amazing!",
+    "That's right, sharp eyes!",
+    "Wonderful, I'll take this one!",
+    "Nice work, I like it!",
+    "Bullseye, ten points!"
+  ],
+  "wrong": [
+    "Oops, so close!",
+    "Almost a shame, it's a different one!",
+    "Getting close, but not quite!",
+    "Hmm, this one's not it!",
+    "No worries, you'll get the next one!",
+    "Try a bit more carefully!"
+  ],
+  "timeout": [
+    "Time's up, friend!",
+    "Just a beat too slow!",
+    "Too bad, time ran out!",
+    "I'll have to head off!",
+    "Be quicker next time!"
+  ]
+}

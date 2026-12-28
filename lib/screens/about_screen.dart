@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../game_theme.dart';
 import '../widgets/retro/gach_bong_background.dart';
+import '../l10n/strings.dart';
 
 class AboutScreen extends StatefulWidget {
   const AboutScreen({super.key});
@@ -11,11 +12,6 @@ class AboutScreen extends StatefulWidget {
 }
 
 class _AboutScreenState extends State<AboutScreen> {
-  @override
-  void initState() {
-    super.initState();
-    debugPrint('[PAGE] init: AboutScreen');
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -44,7 +40,7 @@ class _AboutScreenState extends State<AboutScreen> {
                       ),
                       onPressed: () => Navigator.of(context).pop(),
                       child: Text(
-                        'Về nhà',
+                        s.home,
                         style: TextStyle(
                             fontFamily: 'serif',
                             fontSize: 18 * scale,
@@ -77,7 +73,7 @@ class _AboutScreenState extends State<AboutScreen> {
         ],
       ),
       child: Text(
-        'Giới thiệu',
+        s.aboutTitle,
         style: TextStyle(
           fontFamily: 'serif',
           fontSize: 34 * scale,
@@ -100,31 +96,39 @@ class _AboutScreenState extends State<AboutScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _section('Tiệm Bà Tư', 'Trò chơi rèn cách chọn đồ đúng nhu cầu', scale,
+          _section(s.shopName, s.aboutShopSub, scale,
               big: true),
           SizedBox(height: 10 * scale),
           _body(
-            'Bạn là chủ một tiệm tạp hóa nhỏ. Mỗi khách ghé qua kể một câu '
-            'chuyện và cần đúng một món đồ phù hợp. Nghe kỹ, chọn đúng trên '
-            'kệ — càng nhanh, điểm càng cao!',
+            s.aboutIntro,
             scale,
           ),
           SizedBox(height: 14 * scale),
-          _section('Cách chơi', '', scale),
+          _section(s.aboutHowTo, '', scale),
           SizedBox(height: 6 * scale),
-          _bullet('Đọc lời kể của khách.', scale),
-          _bullet('Chọn món phù hợp trên kệ trong 30 giây.', scale),
-          _bullet('Đúng và nhanh → nhiều điểm, mở thêm món mới.', scale),
+          _bullet(s.aboutB1, scale),
+          _bullet(s.aboutB2, scale),
+          _bullet(s.aboutB3, scale),
+          _bullet(s.aboutB4, scale),
+          _bullet(s.aboutB5, scale),
+          _bullet(s.aboutB6, scale),
+          _bullet(s.aboutB7, scale),
+          _bullet(s.aboutB8, scale),
           SizedBox(height: 14 * scale),
-          _section('Trong tiệm có', '', scale),
+          _section(s.aboutInShop, '', scale),
           SizedBox(height: 6 * scale),
-          _bullet('30 món đồ tạp hóa quen thuộc.', scale),
-          _bullet('300 câu đố chia 4 cấp mở khóa.', scale),
-          _bullet('Chơi hoàn toàn ngoại tuyến.', scale),
+          _bullet(s.aboutS1, scale),
+          _bullet(s.aboutS2, scale),
+          _bullet(s.aboutS3, scale),
+          SizedBox(height: 14 * scale),
+          _section(s.aboutSources, '', scale),
+          SizedBox(height: 6 * scale),
+          _bullet(s.aboutR1, scale),
+          _bullet(s.aboutR2, scale),
           SizedBox(height: 16 * scale),
           Divider(color: GameColors.wood),
           SizedBox(height: 8 * scale),
-          _body('Phiên bản 1.0 · Gợi nhớ tuổi thơ 9x – 2000', scale,
+          _body(s.aboutVersion, scale,
               italic: true),
         ],
       ),

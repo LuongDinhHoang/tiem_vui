@@ -105,6 +105,46 @@ void drawSparkle(Canvas canvas, Offset center, double r, Color color) {
     ..close(), fill: color);
 }
 
+/// Ngôi sao lấp lánh: nhấp nháy sáng-tối rõ rệt, xoay nhẹ và có hào quang ở đỉnh sáng.
+void drawTwinkleStar(
+  Canvas canvas,
+  Offset center,
+  double baseRadius,
+  double phase,
+  double offset,
+) {
+  final wave = 0.5 + 0.5 * math.sin(phase * 4 * math.pi + offset);
+  final scale = 0.35 + 0.95 * wave;
+  final angle = (wave - 0.5) * 0.45;
+  final alpha = (0.25 + 0.75 * wave).clamp(0.0, 1.0);
+  if (wave > 0.55) {
+    canvas.drawCircle(
+      center,
+      baseRadius * (1.2 + 0.6 * wave),
+      Paint()
+        ..color = IconPalette.yellow.withValues(alpha: (wave - 0.5) * 0.55),
+    );
+  }
+  canvas.save();
+  canvas.translate(center.dx, center.dy);
+  canvas.rotate(angle);
+  drawSparkle(
+    canvas,
+    Offset.zero,
+    baseRadius * scale,
+    IconPalette.yellow.withValues(alpha: alpha),
+  );
+  if (wave > 0.65) {
+    drawSparkle(
+      canvas,
+      Offset.zero,
+      baseRadius * scale * 0.48,
+      IconPalette.pureWhite.withValues(alpha: ((wave - 0.65) / 0.35).clamp(0.0, 1.0)),
+    );
+  }
+  canvas.restore();
+}
+
 class ShopfrontPainter extends ScenePainter {
   const ShopfrontPainter();
   @override
@@ -115,13 +155,84 @@ class ShopfrontPainter extends ScenePainter {
   }
 }
 
-/// Home: cảnh tiệm có bà cụ đứng sau quầy bên phải.
+/// Home: cảnh tiệm có bà cụ đứng sau quầy bên phải, tiến hóa theo cấp nâng cấp
+/// và hiển thị thêm các món trang trí cosmetic (cây xanh, quạt, mèo thần tài, radio).
 class HomeShopPainter extends ScenePainter {
-  const HomeShopPainter();
+  final int shelfLevel;
+  final int signLevel;
+  final int counterLevel;
+  final Set<String> activeDecor;
+  final double phase;
+
+  const HomeShopPainter({
+    this.shelfLevel = 0,
+    this.signLevel = 0,
+    this.counterLevel = 0,
+    this.activeDecor = const {},
+    this.phase = 0.0,
+  });
+
   @override
   void draw(Canvas canvas) {
     const o = IconPalette.outline;
     drawShop(canvas);
+
+    // Nâng cấp biển hiệu: đèn lồng dưới mái hiên & viền vàng bảng hiệu
+    if (signLevel >= 1) {
+      for (final lx in const [52.0, 268.0]) {
+        line(canvas, Offset(lx, 44), Offset(lx, 50), o, width: 1.4);
+        oval(canvas, Rect.fromLTWH(lx - 7, 50, 14, 16),
+            fill: IconPalette.red, stroke: o);
+        line(canvas, Offset(lx - 5, 58), Offset(lx + 5, 58), IconPalette.yellow,
+            width: 1.5);
+        line(canvas, Offset(lx, 66), Offset(lx, 70), IconPalette.yellow,
+            width: 1.8);
+      }
+    }
+    if (signLevel >= 2) {
+      rr(canvas, const Rect.fromLTWH(115, 53, 90, 28), 4,
+          stroke: IconPalette.yellow, strokeWidth: 2.2);
+    }
+    if (signLevel >= 3) {
+      drawTwinkleStar(canvas, const Offset(104, 52), 6.0, phase, 0.0);
+      drawTwinkleStar(canvas, const Offset(216, 52), 6.0, phase, 2.1);
+    }
+
+    // Nâng cấp kệ hàng: sạp hàng bày đồ bên trái tiệm
+    if (shelfLevel >= 1) {
+      rr(canvas, const Rect.fromLTWH(16, 94, 96, 24), 3,
+          fill: IconPalette.wood, stroke: o);
+      rr(canvas, const Rect.fromLTWH(16, 94, 96, 4), 0,
+          fill: IconPalette.straw);
+      // hàng bày tầng 1
+      rr(canvas, const Rect.fromLTWH(22, 84, 14, 10), 2,
+          fill: IconPalette.orange, stroke: o);
+      rr(canvas, const Rect.fromLTWH(40, 82, 12, 12), 2,
+          fill: IconPalette.teal, stroke: o);
+      rr(canvas, const Rect.fromLTWH(56, 85, 16, 9), 2,
+          fill: IconPalette.red, stroke: o);
+      circle(canvas, const Offset(86, 88), 6,
+          fill: IconPalette.yellow, stroke: o);
+    }
+    if (shelfLevel >= 2) {
+      // tầng bày thêm trên sạp
+      rr(canvas, const Rect.fromLTWH(20, 74, 88, 5), 1,
+          fill: IconPalette.wood, stroke: o);
+      rr(canvas, const Rect.fromLTWH(26, 65, 11, 9), 2,
+          fill: IconPalette.blue, stroke: o);
+      rr(canvas, const Rect.fromLTWH(42, 66, 13, 8), 2,
+          fill: IconPalette.pink, stroke: o);
+      rr(canvas, const Rect.fromLTWH(60, 64, 12, 10), 2,
+          fill: IconPalette.green, stroke: o);
+      rr(canvas, const Rect.fromLTWH(78, 66, 14, 8), 2,
+          fill: IconPalette.amber, stroke: o);
+    }
+    if (shelfLevel >= 3) {
+      rr(canvas, const Rect.fromLTWH(16, 94, 96, 24), 3,
+          stroke: IconPalette.yellow, strokeWidth: 2);
+      drawTwinkleStar(canvas, const Offset(102, 74), 5.6, phase, 3.6);
+    }
+
     // bà cụ thu nhỏ, đứng bên phải (trước cửa chớp phải)
     canvas.save();
     canvas.translate(165, 19);
@@ -132,7 +243,7 @@ class HomeShopPainter extends ScenePainter {
     rr(canvas, const Rect.fromLTWH(150, 100, 170, 18), 0,
         fill: IconPalette.wood, stroke: o);
     rr(canvas, const Rect.fromLTWH(150, 100, 170, 4), 0,
-        fill: IconPalette.straw);
+        fill: counterLevel >= 2 ? IconPalette.yellow : IconPalette.straw);
     rr(canvas, const Rect.fromLTWH(150, 116, 170, 3), 0,
         fill: IconPalette.darkBrown);
     // đồ trên quầy
@@ -142,7 +253,154 @@ class HomeShopPainter extends ScenePainter {
     rr(canvas, const Rect.fromLTWH(174, 92, 11, 8), 1, fill: IconPalette.red);
     circle(canvas, const Offset(296, 92), 8,
         fill: IconPalette.amber, stroke: o);
+
+    // Nâng cấp quầy thu ngân: máy tính tiền / hũ xu vàng
+    if (counterLevel >= 1) {
+      rr(canvas, const Rect.fromLTWH(192, 86, 22, 14), 2,
+          fill: IconPalette.darkBrown, stroke: o);
+      rr(canvas, const Rect.fromLTWH(196, 80, 14, 6), 1,
+          fill: IconPalette.teal, stroke: o);
+    }
+    if (counterLevel >= 2) {
+      for (var x = 160.0; x <= 300; x += 28) {
+        rr(canvas, Rect.fromLTWH(x, 106, 18, 7), 1,
+            fill: IconPalette.darkBrown.withValues(alpha: 0.45));
+      }
+    }
+    if (counterLevel >= 3) {
+      // chồng xu vàng lấp lánh trên quầy
+      oval(canvas, const Rect.fromLTWH(270, 92, 14, 8),
+          fill: IconPalette.yellow, stroke: o);
+      oval(canvas, const Rect.fromLTWH(272, 88, 10, 6),
+          fill: IconPalette.amber, stroke: o);
+      drawTwinkleStar(canvas, const Offset(278, 82), 6.0, phase, 5.0);
+    }
+
+    // ---- Trang trí tiệm (cosmetics) có animation ----
+    if (activeDecor.contains('plant')) {
+      // Chậu cây xanh gốm bên trái hiên tiệm (tán lá đung đưa nhẹ theo gió).
+      shape(
+        canvas,
+        Path()
+          ..moveTo(4, 100)
+          ..lineTo(22, 100)
+          ..lineTo(19, 118)
+          ..lineTo(7, 118)
+          ..close(),
+        fill: IconPalette.deepOrange,
+        stroke: o,
+        strokeWidth: 1.5,
+      );
+      rr(canvas, const Rect.fromLTWH(2, 97, 22, 4), 1.5,
+          fill: IconPalette.orange, stroke: o, strokeWidth: 1.2);
+      final leafSway = math.sin(phase * 2 * math.pi) * 1.6;
+      circle(canvas, Offset(13 + leafSway, 86), 8,
+          fill: IconPalette.green, stroke: o, strokeWidth: 1.4);
+      circle(canvas, Offset(7 + leafSway * 0.8, 90), 5.5,
+          fill: IconPalette.teal, stroke: o, strokeWidth: 1.2);
+      circle(canvas, Offset(19 + leafSway * 0.8, 91), 5.5,
+          fill: IconPalette.green, stroke: o, strokeWidth: 1.2);
+    }
+
+    if (activeDecor.contains('fan')) {
+      // Quạt máy bàn xanh ngọc kiểu 90s (cánh quạt quay liên tục).
+      rr(canvas, const Rect.fromLTWH(118, 112, 18, 6), 2.5,
+          fill: IconPalette.teal, stroke: o, strokeWidth: 1.2);
+      line(canvas, const Offset(127, 99), const Offset(127, 112), o, width: 3);
+      circle(canvas, const Offset(127, 90), 10,
+          fill: IconPalette.lightBlue.withValues(alpha: 0.75),
+          stroke: o,
+          strokeWidth: 1.4);
+      final spin = phase * 2 * math.pi * 4;
+      for (final a in const [0.0, 2.094, 4.188]) {
+        final angle = a + spin;
+        final dx = math.cos(angle) * 6.2;
+        final dy = math.sin(angle) * 6.2;
+        line(canvas, const Offset(127, 90), Offset(127 + dx, 90 + dy),
+            IconPalette.deepBlue, width: 2.3);
+      }
+      circle(canvas, const Offset(127, 90), 2.8,
+          fill: IconPalette.teal, stroke: o, strokeWidth: 1.1);
+    }
+
+    if (activeDecor.contains('lucky_cat')) {
+      // Mèo thần tài trắng vẫy tay gọi khách trên quầy.
+      oval(canvas, const Rect.fromLTWH(286, 84, 15, 16),
+          fill: IconPalette.pureWhite, stroke: o);
+      circle(canvas, const Offset(293.5, 81), 6.5,
+          fill: IconPalette.pureWhite, stroke: o, strokeWidth: 1.4);
+      // Tai mèo + vòng cổ đỏ.
+      shape(
+        canvas,
+        Path()
+          ..moveTo(288.5, 76.5)
+          ..lineTo(287.5, 72.5)
+          ..lineTo(291.5, 75.5)
+          ..close(),
+        fill: IconPalette.red,
+        stroke: o,
+        strokeWidth: 1.0,
+      );
+      shape(
+        canvas,
+        Path()
+          ..moveTo(298.5, 76.5)
+          ..lineTo(299.5, 72.5)
+          ..lineTo(295.5, 75.5)
+          ..close(),
+        fill: IconPalette.red,
+        stroke: o,
+        strokeWidth: 1.0,
+      );
+      line(canvas, const Offset(289, 86.5), const Offset(298, 86.5),
+          IconPalette.red, width: 2);
+      circle(canvas, const Offset(293.5, 88), 2,
+          fill: IconPalette.yellow, stroke: o, strokeWidth: 0.9);
+      // Tay vẫy lên xuống.
+      final waveY = 82.0 + math.sin(phase * 4 * math.pi) * 3.8;
+      line(canvas, const Offset(300, 88), Offset(304, waveY), o, width: 4.5);
+      line(canvas, const Offset(300, 88), Offset(304, waveY),
+          IconPalette.pureWhite, width: 2.5);
+      circle(canvas, const Offset(291.5, 80.5), 0.9, fill: o);
+      circle(canvas, const Offset(295.5, 80.5), 0.9, fill: o);
+    }
+
+    if (activeDecor.contains('radio')) {
+      // Radio cassette 2 loa thập niên 90 (loa nhún + nốt nhạc bay lên).
+      final beat = math.sin(phase * 6 * math.pi).abs();
+      rr(canvas, const Rect.fromLTWH(236, 86, 30, 14), 2.5,
+          fill: IconPalette.charcoal, stroke: o, strokeWidth: 1.4);
+      line(canvas, const Offset(243, 83), const Offset(259, 83), o, width: 2);
+      circle(canvas, const Offset(242, 93), 3.9 + beat * 0.5,
+          fill: IconPalette.slate, stroke: IconPalette.silver, strokeWidth: 1);
+      circle(canvas, const Offset(260, 93), 3.9 + beat * 0.5,
+          fill: IconPalette.slate, stroke: IconPalette.silver, strokeWidth: 1);
+      rr(canvas, const Rect.fromLTWH(247.5, 90, 7, 6), 1,
+          fill: IconPalette.silver, stroke: o, strokeWidth: 0.8);
+      line(canvas, const Offset(263, 86), const Offset(270, 74),
+          IconPalette.steel, width: 1.4);
+      // Nốt nhạc ♪ trôi lên từ radio.
+      final noteT = (phase * 1.5) % 1.0;
+      final noteY = 78.0 - noteT * 14.0;
+      final noteX = 250.0 + math.sin(noteT * 2 * math.pi) * 4.0;
+      final noteAlpha = (1.0 - noteT).clamp(0.0, 1.0);
+      final noteColor = IconPalette.red.withValues(alpha: noteAlpha * 0.9);
+      circle(canvas, Offset(noteX, noteY), 1.6, fill: noteColor);
+      line(canvas, Offset(noteX + 1.4, noteY), Offset(noteX + 1.4, noteY - 5.5),
+          noteColor, width: 1.2);
+      line(canvas, Offset(noteX + 1.4, noteY - 5.5), Offset(noteX + 4.0, noteY - 4.2),
+          noteColor, width: 1.2);
+    }
   }
+
+  @override
+  bool shouldRepaint(covariant HomeShopPainter oldDelegate) =>
+      oldDelegate.shelfLevel != shelfLevel ||
+      oldDelegate.signLevel != signLevel ||
+      oldDelegate.counterLevel != counterLevel ||
+      oldDelegate.phase != phase ||
+      oldDelegate.activeDecor.length != activeDecor.length ||
+      !oldDelegate.activeDecor.containsAll(activeDecor);
 }
 
 class ClosingScenePainter extends ScenePainter {

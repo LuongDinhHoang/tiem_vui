@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4m001",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "mat_dien",
+      "intentKey": "t4_sang_bang_dau",
+      "customer": {
+        "name": "Ông Chín",
+        "emoji": "👴"
+      },
+      "dialogue": "Đêm qua cúp điện cả xóm tối om, may nhà tôi còn can dầu. Món gì thắp sáng được?",
+      "choices": [
+        "den_dau",
+        "quat_mo",
+        "ban_ui_than",
+        "am_sanh",
+        "ao_mua_co_mu",
+        "gao_dua"
+      ],
+      "correctItemId": "den_dau",
+      "explanation": "Đèn dầu cháy bằng dầu, đặt trên bàn thắp sáng được cả đêm khi mất điện.",
+      "wrongExplanations": {
+        "quat_mo": "Quạt mo tạo gió, không phát sáng.",
+        "ban_ui_than": "Bàn ủi than để là quần áo, không thắp sáng.",
+        "am_sanh": "Ấm sành để pha trà, không phát sáng.",
+        "ao_mua_co_mu": "Áo mưa để che mưa, không thắp sáng.",
+        "gao_dua": "Gáo dừa để múc nước, không phát sáng."
+      }
+    },
+    {
+      "id": "t4m002",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "t4_la_phang_ao",
+      "customer": {
+        "name": "Cô Tám",
+        "emoji": "👩"
+      },
+      "dialogue": "Mai đi đám giỗ mà áo quần tôi nhăn nhúm. Món gì là phẳng được áo?",
+      "choices": [
+        "ban_ui_than",
+        "den_dau",
+        "am_sanh",
+        "khan_microfiber",
+        "day_thun",
+        "can_dia"
+      ],
+      "correctItemId": "ban_ui_than",
+      "explanation": "Bàn ủi than nóng từ than hồng bên trong, là phẳng được quần áo nhăn.",
+      "wrongExplanations": {
+        "den_dau": "Đèn dầu để thắp sáng, không là phẳng đồ.",
+        "am_sanh": "Ấm sành để pha trà.",
+        "khan_microfiber": "Khăn lau bụi, không làm phẳng nếp nhăn.",
+        "day_thun": "Dây thun để buộc đồ.",
+        "can_dia": "Cân đĩa để cân hàng."
+      }
+    },
+    {
+      "id": "t4m003",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_ham_tra_nong",
+      "customer": {
+        "name": "Cụ Bà",
+        "emoji": "👵"
+      },
+      "dialogue": "Khách tới chơi, tôi muốn hãm ấm trà nóng giữ được lâu. Món gì hợp nhất?",
+      "choices": [
+        "am_sanh",
+        "binh_nuoc",
+        "gao_dua",
+        "ro_tre",
+        "den_dau",
+        "khan_uot"
+      ],
+      "correctItemId": "am_sanh",
+      "explanation": "Ấm sành giữ nhiệt tốt nên hãm trà nóng và giữ được hương lâu.",
+      "wrongExplanations": {
+        "binh_nuoc": "Bình nước để đựng nước lạnh, không hãm trà.",
+        "gao_dua": "Gáo dừa để múc nước.",
+        "ro_tre": "Rổ tre để đựng rau củ.",
+        "den_dau": "Đèn dầu để thắp sáng.",
+        "khan_uot": "Khăn ướt để lau."
+      }
+    },
+    {
+      "id": "t4m004",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4_can_hang_chuan",
+      "customer": {
+        "name": "Anh Hai",
+        "emoji": "🧑"
+      },
+      "dialogue": "Tôi bán hàng khô ở chợ, khách đòi cân đúng lượng. Món gì cân hàng cho chuẩn?",
+      "choices": [
+        "can_dia",
+        "thuong_day",
+        "ro_tre",
+        "tui_vai",
+        "keo_dan_giay",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "can_dia",
+      "explanation": "Cân đĩa so hàng với quả cân nên cân hàng khô rất chính xác.",
+      "wrongExplanations": {
+        "thuong_day": "Thước dây đo chiều dài, không cân nặng.",
+        "ro_tre": "Rổ tre để đựng hàng, không cân.",
+        "tui_vai": "Túi vải để đựng đồ.",
+        "keo_dan_giay": "Keo dán giấy để dán.",
+        "binh_xit_da_nang": "Bình xịt để làm sạch."
+      }
+    },
+    {
+      "id": "t4x002",
+      "tier": 4,
+      "difficulty": "medium",
+      "scenarioTag": "dong_goi_do_an",
+      "intentKey": "t4x_dung_rau",
+      "customer": {
+        "name": "Chú Tư",
+        "emoji": "👨"
+      },
+      "dialogue": "Tôi đi chợ về có nhiều rau củ còn dính nước. Món gì đựng cho ráo nước mà mang được?",
+      "choices": [
+        "ro_tre",
+        "tui_vai",
+        "hop_kin",
+        "tui_zip",
+        "gao_dua",
+        "choi_dot"
+      ],
+      "correctItemId": "ro_tre",
+      "explanation": "Rổ tre đan thưa vừa đựng rau củ vừa cho nước chảy ra, mang đi chợ tiện.",
+      "wrongExplanations": {
+        "tui_vai": "Túi vải kín, rau củ ướt sẽ đọng nước trong túi.",
+        "hop_kin": "Hộp kín giữ nước lại, rau không ráo được.",
+        "tui_zip": "Túi zip kín, nước không thoát.",
+        "gao_dua": "Gáo dừa chỉ múc được ít nước, không đựng được nhiều rau.",
+        "choi_dot": "Chổi đót để quét, không đựng rau."
+      }
+    }
+  ]
+}

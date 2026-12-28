@@ -1,0 +1,149 @@
+{
+  "puzzles": [
+    {
+      "id": "t4e001",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "t4_che_nang_mua",
+      "customer": {
+        "name": "Bà Sáu",
+        "emoji": "👵"
+      },
+      "dialogue": "Trời nắng chang chang mà tôi phải ra đồng cả buổi. Món gì đội đầu che nắng mà nhẹ?",
+      "choices": [
+        "non_la",
+        "guoc_moc",
+        "ao_mua_co_mu",
+        "o_che_mua",
+        "quat_mo",
+        "gang_tay_cao_su"
+      ],
+      "correctItemId": "non_la",
+      "explanation": "Nón lá vành rộng đội đầu che nắng, lại nhẹ và thoáng nên đội cả buổi không mỏi.",
+      "wrongExplanations": {
+        "guoc_moc": "Guốc chỉ đi dưới chân, không che nắng cho đầu.",
+        "ao_mua_co_mu": "Áo mưa để che mưa, đội nắng thì bí nóng.",
+        "o_che_mua": "Ô che nắng tốt nhưng phải cầm một tay, vướng khi làm đồng.",
+        "quat_mo": "Quạt mo tạo gió chứ không che nắng cho người.",
+        "gang_tay_cao_su": "Găng tay chỉ che đôi tay, không che đầu."
+      }
+    },
+    {
+      "id": "t4e002",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "di_mua",
+      "intentKey": "t4_giu_chan_kho",
+      "customer": {
+        "name": "Chú Tư",
+        "emoji": "👨"
+      },
+      "dialogue": "Sáng nay mưa, sân lầy bùn mà tôi phải đi chợ. Món gì giữ chân không lấm bùn?",
+      "choices": [
+        "guoc_moc",
+        "non_la",
+        "o_che_mua",
+        "khan_uot",
+        "tui_vai",
+        "day_thun"
+      ],
+      "correctItemId": "guoc_moc",
+      "explanation": "Guốc mộc xỏ vào chân, gót gỗ nâng bàn chân lên nên không lấm bùn.",
+      "wrongExplanations": {
+        "non_la": "Nón lá chỉ che đầu, không che chân.",
+        "o_che_mua": "Ô che phía trên, bùn dưới chân vẫn lấm.",
+        "khan_uot": "Khăn ướt để lau, không mang vào chân được.",
+        "tui_vai": "Túi vải để đựng đồ, không giữ chân sạch.",
+        "day_thun": "Dây thun buộc đồ, không đi được."
+      }
+    },
+    {
+      "id": "t4e003",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_quet_la",
+      "customer": {
+        "name": "Cô Hoa",
+        "emoji": "👩"
+      },
+      "dialogue": "Sân nhà tôi rụng đầy lá khô, gom mãi chưa hết. Món gì quét gom lá nhanh?",
+      "choices": [
+        "choi_dot",
+        "ro_tre",
+        "khan_microfiber",
+        "gao_dua",
+        "can_dia",
+        "quat_mo"
+      ],
+      "correctItemId": "choi_dot",
+      "explanation": "Chổi đót cán dài, quét gom lá khô và bụi bẩn trên sân rất nhanh.",
+      "wrongExplanations": {
+        "ro_tre": "Rổ để đựng đồ, không quét được.",
+        "khan_microfiber": "Khăn lau chùi, không gom lá rụng.",
+        "gao_dua": "Gáo dừa để múc nước.",
+        "can_dia": "Cân đĩa để cân hàng.",
+        "quat_mo": "Quạt mo tạo gió, không quét sân."
+      }
+    },
+    {
+      "id": "t4e004",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4_dai_gao",
+      "customer": {
+        "name": "Má Bảy",
+        "emoji": "👩‍🦳"
+      },
+      "dialogue": "Tôi vo gạo nấu cơm mà nước cứ đục. Món gì đựng gạo đãi cho ráo nước?",
+      "choices": [
+        "ro_tre",
+        "choi_dot",
+        "am_sanh",
+        "khan_uot",
+        "tui_zip",
+        "hop_kin"
+      ],
+      "correctItemId": "ro_tre",
+      "explanation": "Rổ tre đan thưa nên đãi gạo trôi cám và ráo nước nhanh.",
+      "wrongExplanations": {
+        "choi_dot": "Chổi để quét nhà, không đãi gạo.",
+        "am_sanh": "Ấm sành để hãm trà, không đãi gạo.",
+        "khan_uot": "Khăn ướt để lau, không đãi được gạo.",
+        "tui_zip": "Túi zip kín, nước không thoát ra được.",
+        "hop_kin": "Hộp kín giữ nước, không đãi gạo được."
+      }
+    },
+    {
+      "id": "t4x001",
+      "tier": 4,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "t4x_muc_nuoc",
+      "customer": {
+        "name": "Chị Lan",
+        "emoji": "👩"
+      },
+      "dialogue": "Tôi cần múc nước từ lu ra chậu mà không muốn ướt tay. Món gì múc nước cho gọn?",
+      "choices": [
+        "gao_dua",
+        "ro_tre",
+        "am_sanh",
+        "choi_dot",
+        "binh_nuoc",
+        "khan_uot"
+      ],
+      "correctItemId": "gao_dua",
+      "explanation": "Gáo dừa có cán cầm, múc nước từ lu ra chậu gọn gàng mà không ướt tay.",
+      "wrongExplanations": {
+        "ro_tre": "Rổ tre đan thưa, múc nước chảy hết ra ngoài.",
+        "am_sanh": "Ấm sành để hãm trà, không múc nước được.",
+        "choi_dot": "Chổi đót để quét nhà, không múc nước.",
+        "binh_nuoc": "Bình nước để đựng nước uống, không múc từ lu ra được.",
+        "khan_uot": "Khăn ướt để lau, không múc nước."
+      }
+    }
+  ]
+}

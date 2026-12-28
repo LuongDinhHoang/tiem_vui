@@ -1,0 +1,9 @@
+# Sao chép file này thành android/key.properties và điền thông tin keystore thật.
+# KHÔNG commit file key.properties hoặc file *.jks lên git!
+#
+# Tạo keystore mới (chạy trong thư mục android/):
+#   keytool -genkey -v -keystore upload-keystore.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=upload-keystore.jks

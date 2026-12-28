@@ -1,0 +1,207 @@
+{
+  "puzzles": [
+    {
+      "id": "t3e001",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "tighten_loose_screw",
+      "customer": {
+        "name": "Uncle Tư",
+        "emoji": "🧔"
+      },
+      "dialogue": "The screw on my cabinet door handle came loose. Give me something to take that screw out and tighten it back up.",
+      "choices": [
+        "tua_vit",
+        "bua_nho",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "day_thun"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A screwdriver is the right tool for loosening or tightening screws — you can take the screw out and tighten it right up.",
+      "wrongExplanations": {
+        "bua_nho": "A hammer is for driving and pulling nails, not for screws.",
+        "dao_roc_giay": "A utility knife only cuts thin materials, it can't turn a screw.",
+        "bang_keo_hai_mat": "Double-sided tape sticks two surfaces together, it can't take out and tighten the screw like the customer needs.",
+        "keo_dan_giay": "Paper glue only sticks light things, it can't tighten a loose screw.",
+        "day_thun": "A rubber band ties things together, it can't do anything to the screw."
+      }
+    },
+    {
+      "id": "t3e002",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "hammer_loose_nail",
+      "customer": {
+        "name": "Ms. Lan",
+        "emoji": "👩‍🦰"
+      },
+      "dialogue": "A nail slipped out of the picture frame on my wall. I need something to hammer that nail back in tight.",
+      "choices": [
+        "bua_nho",
+        "tua_vit",
+        "dao_roc_giay",
+        "bang_keo_hai_mat",
+        "keo_dan_giay",
+        "day_thun"
+      ],
+      "correctItemId": "bua_nho",
+      "explanation": "A small hammer is the right tool for driving and pulling nails — just the thing to hammer that picture-frame nail back in.",
+      "wrongExplanations": {
+        "tua_vit": "A screwdriver only turns screws, it can't drive a nail.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it can't drive a nail.",
+        "bang_keo_hai_mat": "Double-sided tape sticks two surfaces together, it can't drive the nail like the customer asked.",
+        "keo_dan_giay": "Paper glue only holds light things, it can't do the job of driving a nail.",
+        "day_thun": "A rubber band ties and binds things, it can't drive a nail into the wall."
+      }
+    },
+    {
+      "id": "t3e003",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "mat_dien",
+      "intentKey": "light_without_battery",
+      "customer": {
+        "name": "Mr. Sáu",
+        "emoji": "👴"
+      },
+      "dialogue": "My neighborhood just lost power and there's not a single battery left at home. Is there anything that lights up without batteries or electricity?",
+      "choices": [
+        "nen",
+        "den_pin",
+        "den_doi_dau",
+        "pin_tieu",
+        "hop_quet",
+        "binh_xit_da_nang"
+      ],
+      "correctItemId": "nen",
+      "explanation": "A candle burns bright during a blackout without batteries or electricity — exactly what the customer asked for.",
+      "wrongExplanations": {
+        "den_pin": "A flashlight lights well but needs batteries to work, and the customer is out of batteries.",
+        "den_doi_dau": "A headlamp needs batteries too to light up.",
+        "pin_tieu": "A battery is a power source for devices, it doesn't glow on its own.",
+        "hop_quet": "A matchbox makes a small flame to burn things, it doesn't glow on its own.",
+        "binh_xit_da_nang": "A multi-purpose spray bottle sprays cleaning solution, it can't give off light."
+      }
+    },
+    {
+      "id": "t3e004",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "da_ngoai",
+      "intentKey": "ignite_campfire_outdoors",
+      "customer": {
+        "name": "Mr. Khôi",
+        "emoji": "👨‍🦱"
+      },
+      "dialogue": "My group is going camping this weekend and I hear it's really windy out there. Give me something small and pocket-sized to get the campfire going.",
+      "choices": [
+        "hop_quet",
+        "nen",
+        "den_pin",
+        "binh_nuoc",
+        "dao_roc_giay",
+        "bua_nho"
+      ],
+      "correctItemId": "hop_quet",
+      "explanation": "A matchbox makes fire to start the campfire, tiny enough to slip in a pocket — just what the customer wants.",
+      "wrongExplanations": {
+        "nen": "A candle lights up when standing still and hates wind, it's not the thing for starting an outdoor campfire.",
+        "den_pin": "A flashlight shines in one direction, it doesn't make fire to start a fire.",
+        "binh_nuoc": "A water bottle holds drinking water, it can't start a fire.",
+        "dao_roc_giay": "A utility knife cuts thin materials, it doesn't make fire.",
+        "bua_nho": "A small hammer drives and pulls nails, it can't start a campfire."
+      }
+    },
+    {
+      "id": "t3e005",
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sinh_hoat_phong_chung",
+      "intentKey": "spray_glass_cleaner",
+      "customer": {
+        "name": "Ms. Yến",
+        "emoji": "👩‍🦱"
+      },
+      "dialogue": "The living-room glass door's been dusty all week. Give me something that sprays glass-cleaner onto the surface.",
+      "choices": [
+        "binh_xit_da_nang",
+        "khan_microfiber",
+        "tam_bong_hai",
+        "khan_uot",
+        "tui_zip",
+        "kep_tui"
+      ],
+      "correctItemId": "binh_xit_da_nang",
+      "explanation": "A multi-purpose spray bottle has a nozzle that sprays cleaning solution in an even mist over the glass surface.",
+      "wrongExplanations": {
+        "khan_microfiber": "A microfiber cloth wipes clean without streaks but can't spray solution onto the glass.",
+        "tam_bong_hai": "A sponge scrubs with water and makes foam, it can't spray solution.",
+        "khan_uot": "A wet wipe comes pre-soaked for one use, it can't spray extra solution onto the surface.",
+        "tui_zip": "A zip bag holds small things and keeps water out, nothing to do with spraying solution.",
+        "kep_tui": "A bag clip seals a bag's mouth, it can't spray anything."
+      }
+    },
+    {
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_tighten_door_hinge",
+      "customer": {
+        "name": "Mr. Đức",
+        "emoji": "🧑‍🔧"
+      },
+      "dialogue": "My room door creaks every time it opens, and looking at the hinge, a few screws are loose. Give me something to tighten the screws so the door goes quiet.",
+      "choices": [
+        "day_thun",
+        "tua_vit",
+        "keo_nho",
+        "bua_nho",
+        "dao_roc_giay",
+        "keo_dan_giay"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A screwdriver fits the screw heads — a few turns and the door stops creaking and opens smooth and silent.",
+      "wrongExplanations": {
+        "bua_nho": "A small hammer is fine for nails, but tightening a screw with it just chips the screw head.",
+        "keo_dan_giay": "Paper glue can't tighten a screw.",
+        "dao_roc_giay": "A utility knife can't tighten a screw.",
+        "day_thun": "A rubber band can't tighten a screw.",
+        "keo_nho": "Small scissors can't tighten a screw."
+      },
+      "id": "t3e006"
+    },
+    {
+      "tier": 3,
+      "difficulty": "easy",
+      "scenarioTag": "sua_do_nhe",
+      "intentKey": "screwdriver_open_toy_battery_lid",
+      "customer": {
+        "name": "Little Minh",
+        "emoji": "👦"
+      },
+      "dialogue": "My toy airplane ran out of battery, and the back cover is held by tiny little screws. Give me something to open the screws so I can change the battery, grandma.",
+      "choices": [
+        "dao_roc_giay",
+        "bua_nho",
+        "tua_vit",
+        "keo_dan_giay",
+        "day_thun",
+        "bang_keo_hai_mat"
+      ],
+      "correctItemId": "tua_vit",
+      "explanation": "A small-tipped screwdriver fits the toy's screws just right — open the cover and swap the battery easily.",
+      "wrongExplanations": {
+        "bua_nho": "Pounding with a small hammer doesn't budge the screw and cracks the toy too.",
+        "dao_roc_giay": "A utility knife can't open a screw.",
+        "keo_dan_giay": "Paper glue can't open a screw.",
+        "day_thun": "A rubber band can't open a screw.",
+        "bang_keo_hai_mat": "Double-sided tape can't open a screw."
+      },
+      "id": "t3e007"
+    }
+  ]
+}

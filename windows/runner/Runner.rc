@@ -89,11 +89,11 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "vn.vui" "\0"
+            VALUE "CompanyName", "vn.tiembatu" "\0"
             VALUE "FileDescription", "vui" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "vui" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 vn.vui. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 vn.tiembatu. All rights reserved." "\0"
             VALUE "OriginalFilename", "vui.exe" "\0"
             VALUE "ProductName", "vui" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
